@@ -2,9 +2,9 @@
 
 import React, { useEffect, useState } from "react";
 import { BrainCircuit, Database, MessageSquareCode, Play, Send, Sparkles } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { useAuth } from "@/context/AuthContext";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../components/AppShell";
+import { useAuth } from "../../context/AuthContext";
+import { apiFetch } from "../../lib/api";
 
 interface InterviewTurn {
   id: number;

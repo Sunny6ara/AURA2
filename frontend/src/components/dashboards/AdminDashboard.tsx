@@ -10,7 +10,7 @@ import {
   Users,
 } from "lucide-react";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { apiFetch } from "@/lib/api";
+import { apiFetch } from "../../lib/api";
 
 export interface AdminUserItem {
   id: number;

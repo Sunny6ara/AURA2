@@ -2,9 +2,9 @@
 
 import React, { useEffect, useState } from "react";
 import { Briefcase, CheckCircle2, Plus, Sparkles, XCircle } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { useAuth } from "@/context/AuthContext";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../components/AppShell";
+import { useAuth } from "../../context/AuthContext";
+import { apiFetch } from "../../lib/api";
 
 interface JobItem {
   id: number;

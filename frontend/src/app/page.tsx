@@ -20,8 +20,8 @@ import {
   Sparkles,
   Sun,
 } from "lucide-react";
-import { useAuth } from "@/context/AuthContext";
-import { useTheme } from "@/context/ThemeContext";
+import { useAuth } from "../context/AuthContext";
+import { useTheme } from "../context/ThemeContext";
 
 const WORKFLOW_STEPS = [
   { num: "01", title: "Resume Upload", desc: "Candidates upload PDF resumes into an isolated workspace." },

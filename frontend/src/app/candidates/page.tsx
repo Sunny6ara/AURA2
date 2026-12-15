@@ -4,9 +4,9 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AlertTriangle, FileText, Search, UserCheck } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { useAuth } from "@/context/AuthContext";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../components/AppShell";
+import { useAuth } from "../../context/AuthContext";
+import { apiFetch } from "../../lib/api";
 
 export interface CandidateProfile {
   id: number;

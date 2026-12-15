@@ -4,8 +4,8 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Cpu, Send, XCircle } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../../components/AppShell";
+import { apiFetch } from "../../../lib/api";
 
 interface EvalResponse {
   id: number;

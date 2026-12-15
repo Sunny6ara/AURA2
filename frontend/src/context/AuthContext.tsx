@@ -1,7 +1,7 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
-import { apiFetch, getToken, setToken } from "@/lib/api";
+import { apiFetch, getToken, setToken } from "../lib/api";
 
 export interface AuthUser {
   id: number;

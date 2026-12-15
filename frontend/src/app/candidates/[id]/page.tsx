@@ -15,9 +15,9 @@ import {
   Mail,
   Phone,
 } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { useAuth } from "@/context/AuthContext";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../../components/AppShell";
+import { useAuth } from "../../../context/AuthContext";
+import { apiFetch } from "../../../lib/api";
 
 interface CandidateDetail {
   id: number;

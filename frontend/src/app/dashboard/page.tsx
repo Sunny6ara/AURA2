@@ -1,12 +1,12 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { AppShell } from "@/components/AppShell";
-import { AdminDashboard, AdminOverviewPayload } from "@/components/dashboards/AdminDashboard";
-import { CandidateDashboard, CandidateOverviewPayload } from "@/components/dashboards/CandidateDashboard";
-import { RecruiterDashboard, RecruiterOverviewPayload } from "@/components/dashboards/RecruiterDashboard";
-import { useAuth } from "@/context/AuthContext";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../components/AppShell";
+import { AdminDashboard, AdminOverviewPayload } from "../../components/dashboards/AdminDashboard";
+import { CandidateDashboard, CandidateOverviewPayload } from "../../components/dashboards/CandidateDashboard";
+import { RecruiterDashboard, RecruiterOverviewPayload } from "../../components/dashboards/RecruiterDashboard";
+import { useAuth } from "../../context/AuthContext";
+import { apiFetch } from "../../lib/api";
 
 type OverviewUnion = CandidateOverviewPayload | RecruiterOverviewPayload | AdminOverviewPayload;
 

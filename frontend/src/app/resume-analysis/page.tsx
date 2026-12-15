@@ -3,9 +3,9 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { AlertTriangle, CheckCircle2, Database, FileUp, Search } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { useAuth } from "@/context/AuthContext";
-import { apiFetch } from "@/lib/api";
+import { AppShell } from "../../components/AppShell";
+import { useAuth } from "../../context/AuthContext";
+import { apiFetch } from "../../lib/api";
 
 interface ParsedCandidate {
   id: number;

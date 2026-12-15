@@ -2,9 +2,9 @@
 
 import React, { useEffect, useState } from "react";
 import { Download, FileText } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
-import { useAuth } from "@/context/AuthContext";
-import { API_BASE, apiFetch, getToken } from "@/lib/api";
+import { AppShell } from "../../components/AppShell";
+import { useAuth } from "../../context/AuthContext";
+import { API_BASE, apiFetch, getToken } from "../../lib/api";
 
 interface CandidateLite {
   id: number;
