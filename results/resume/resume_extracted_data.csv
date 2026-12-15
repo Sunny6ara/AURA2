@@ -1,0 +1,184 @@
+resume_id,filename,text,character_count,word_count,extraction_success,education,experience,skills,projects,certifications
+Resume_Khushi (1),Resume_Khushi (1).pdf,"KHUSHI
+khushi886987@gmail.com
+ 
++91-8869874847
+ 
+India
+ 
+GitHub
+ 
+LinkedIn
+ 
+PROFESSIONAL EXPERIENCE
+AIML Intern, Epsilon Creative Agency
+Mar 2025 – present
+•Developed a real-time image-to-avatar swapping system using computer vision and deep learning techniques.
+•Implemented face detection, segmentation, and style transfer models to generate high-quality avatar using 
+Stable Diffusion.
+•Optimized the pipeline for low-latency processing, ensuring smooth real-time performance.
+•Utilized Python, OpenCV, TensorFlow/PyTorch, and cloud computing to enhance scalability and accuracy.
+•Fine-tuned AI models for online interview evaluation, leveraging NLP and speech processing to deliver real-time 
+feedback and question generation.
+•Integrated audio/video recording and analysis pipelines using advanced APIs, enabling seamless data 
+collection and comprehensive candidate assessment.
+AIML Intern, Zipbolt Innovation Labs
+Jan 2025 – Mar 2025
+•Detected anomalies in EV sensor data using RPCA and Isolation Forest, optimizing models for higher accuracy.
+•Integrated Power BI for real-time visualization and trend analysis on Django Server.
+•Leveraged cloud platforms and streaming analytics for efficient data processing and faster anomaly detection.
+PROJECTS
+Malware Classification, Research
+Nov 2024 – Jan 2025
+•Achieved the highest accuracy to date: Malimg - 99.45%, Malevis - 98.72%, Blended - 97.86%.
+•Improved CNN models with batch normalization, focal loss, adaptive optimizers, L2 regularization, and Leaky ReLU,
+boosting accuracy by 3-5% across datasets.
+•Tech stack: ResNet50, EfficientNet, DenseNet, TensorFlow/Keras, CNN, OpenCV, NumPy, Matplotlib, Python
+Indian Sign Language to Text/Speech
+Sep 2024 – Jan 2025
+•Developed an AI-powered application to translate 20 Indian Sign Language (ISL) gestures into text and speech in
+real-time, enabling seamless communication for the deaf and hard-of-hearing community.
+•Recognizes 20 gestures using TensorFlow and advanced CNN architectures, ensuring real-time translation.
+•Tech Stack: TensorFlow, LSTM, OpenCV, Keras, 3D Animation, AI/ML, Natural Language Processing
+Early Forest Fire Prediction
+Dec 2023 – Aug 2024
+•Integrated IoT sensors, ML algorithms, and real-time communication for swift forest fire response, achieving 85%
+accuracy in identifying fire-prone areas.
+•Implemented real-time alerts with a response time less than 10 seconds, ensuring rapid actions.
+•Tech Stack: OpenCV, IoT, Machine Learning (ML), CNN, Android, Django, Firebase, UI/UX
+SKILLS
+•Programming Languages: Python, Java, C, C++
+•Machine Learning & AI: ML, AI, Deep Learning, NLP, TensorFlow, PyTorch, OpenCV, Keras, LLM
+•Data & Analytics: Data Science, Data Analytics, EDA, Power BI, Tableau, Google Analytics, Google Data Studio, MySQL
+•Soft Skills: Problem-Solving, Teamwork, Leadership, Market Research, Communication
+EDUCATION
+Bachelor of Technology, KIET Group of Institutions
+Sep 2022 – Aug 2026
+Current GPA: 8.2/10
+POSITION OF RESPONSIBILITY
+Machine Learning Mentor, School of AI, ML & DS
+Sep 2023 – Aug 2024
+•Mentored 20 students in Python, libraries, EDA, and data preprocessing, improving their technical skills by 30%.
+•Guided students in applying ML/DL algorithms leading to a 20% improvement in their project execution.
+•Assisted in project development and presentation, increasing the effectiveness of showcasing work by 25%.
+ACHIEVEMENTS AND EXTRA CURRICULAR ACTIVITIES
+•Selected as Top 5 finalist of Smart India Hackathon 2024.
+•Holds 2 patents for ""Early Forest Fire Prediction"" and ""Signify"".
+•Won IdeaSurge 2024 (Sharda University, Noida) and secured Runner-up in Won
+•Certified as a Junior Software Developer by NASSCOM with an 82% score.",3693,499,True,True,True,True,True,False
+resu,resu.pdf,"ROHIT PARASHAR 
++91-9770344601   parasharrohit250@gmail.com   
+ LinkedIn: www.linkedin.com/in/rohit-parashar-a71b67328 
+ GitHub: https://github.com/pie250 
+SUMMARY 
+Computer Science undergraduate (2028) with a specialization in Machine Learning. 
+Developed real-world AI solutions, including an OMR evaluation system and an LLM-
+based text generator. AWS-certified with expertise in Python, deep learning, 
+Computer Vision, data analytics (Power BI, Tableau), and full-stack development. 
+TECHNICAL SKILLS 
+MACHINE LEARNING:  Python, TensorFlow, PyTorch, Scikit-learn 
+CLOUD & SCRIPTING:  AWS Services, Shell Scripting 
+DATABASE:  SQL, Oracle, MongoDB 
+PROGRAMMING LANGUAGE:  Python, Java, C 
+FULL STACK DEVELOPMENT:  HTML, CSS, JavaScript, Node.js 
+PROJECTS 
+OMR EVALUATION SYSTEM:  Developed a Computer Vision-based OMR system 
+using OpenCV to detect and score answer sheets. (https://github.com/pie250/OMR) 
+TEXT GENERATION USING LLM:  worked on a large language model (LLM) based 
+text generation system for contextual human-like content creation. 
+(https://github.com/pie250/LLM) 
+HUNTING OF EXOPLANETS:   Developed a machine learning model to detect 
+exoplanets from astronomical light curve data using classification techniques. 
+Utilized publicly available datasets (e.g., NASA Kepler data) for training and 
+validation. (https://github.com/pie250/Hunting-of-Exoplanets) 
+CERTIFICATIONS 
+- 
+AWS Certified Machine Learning Engineer - Associate (MLA-C01) 
+- 
+AWS Certified Ai Practitioner (AIF-C01) 
+- 
+AWS Certified Cloud Practitioner (CLF-C02) 
+EDUCATION 
+Bachelor of Technology in computer science and engineering  
+KIET GROUP OF INSTITUTIONS [2024-2028]",1663,190,True,True,False,True,True,True
+resume_final,resume_final.pdf,"[ RESUME ]
+STUDENT
+ROHIT
+PARASHAR
++91 9770344601
+PHONE
+GMAIL
+PARASHARROHIT250@GMAIL.COM
+PROFILE SUMMARY
+PROJECTS
+TECHNICAL SKILLS
+OMR EVALUATION SYSTEM
+ COMPUTER VISION SYSTEM TO DETECT AND SCORE OMR SHEETS, REDUCING MANUAL EVALUATION EFFORT.
+TEXT GENERATION USING LLM
+WORKING ON A LARGE LANGUAGE MODEL (LLM) BASED TEXT GENERATION SYSTEM FOR CONTEXTUAL 
+HUMAN-LIKE CONTENT CREATION
+COMPUTER SCIENCE UNDERGRADUATE (2028 BATCH) SPECIALIZING IN MACHINE
+LEARNING AND COMPUTER VISION. EXPERIENCED IN BUILDING AI MODELS INCLUDING
+OMR EVALUATION SYSTEMS, GANS, AND REAL-TIME PREDICTION SYSTEMS. AWS
+CERTIFIED WITH STRONG FOUNDATIONS IN PYTHON, JAVA, AND DATA STRUCTURES.
+PASSIONATE ABOUT GENERATIVE AI AND SCALABLE INTELLIGENT SYSTEM.
+PYTHON | JAVA | C/C++ | MACHINE LEARNING | COMPUTER VISION | GANS | LLMS | AWS |
+DATA STRUCTURES
+EDUCATION
+KIET GROUP OF INSTITUTIONS[2024-2028]
+BACHELOR OF TECHNOLOGY IN
+COMPUTER SCIENCE AND ENGINEERING
+CERTIFICATIONS
+AWS 
+CLOUD 
+PRACTITIONER
+CERTIFICATE(CLF-C02)
+AWS 
+CERTIFIED 
+AI
+PRACTITIONER(AIF-C01 )
+INFOSYS 
+SPRINGBOARD
+ARTIFICIAL 
+INTELLIGENCE
+PRIMER CERTIFICATION
+Linked in
+www.linkedin.com/in/rohit-parashar-a71b67328
+Github
+https://github.com/pie250
+COLLEGE LIBRARY DATABASE SYSTEM
+BUILT A LIBRARY MANAGEMENT SYSTEM USING JAVA (OOP) AND MYSQL TO MANAGE BOOK INVENTORY, USER .
+RECORDS, AND ISSUE/RETURN WORKFLOWS.
+DEVELOPING A REAL-TIME STOCK PRICE PREDICTION SYSTEM INTEGRATING MARKET DATA WITH NLP-BASED 
+sentiment analysis from news and social media sources.
+REAL-TIME STOCK PREDICTION WITH SENTIMENT ANALYSIS",1551,201,True,True,False,True,True,True
+updated Resume (4),updated Resume (4).pdf,"Rajat Sharma 
+                                                                       [ Full Stack Developer ] 
+📞 +91-8077270261                 ✉ rajatsharma7599@gmail.com                 www.linkedin.com/in/rajat-sharma-1b212b329   
+Professional Summary 
+AWS Certified Solutions Architect and AI Practitioner with hands-on experience building scalable web applications using 
+Java, React, and Node.js. Proficient in relational databases, backend logic development, and cloud architecture. Proven 
+track record of designing and deploying full-stack projects from conceptualization to execution. Strong foundational 
+programmer eager to leverage technical skills and cloud expertise in a Software Engineering or Full-Stack Developer role. 
+Skills 
+Programming Languages: Java, C , Python 
+Web & Full-Stack Development: HTML5, CSS, JavaScript (ES6+), React.js, Node.js 
+Databases: Oracle SQL , PL/SQL, MongoDB 
+Cloud & DevOps:  AWS Services (EC2, S3, IAM), Shell Scripting 
+Projects 
+HOUSE RENT APPLICATION  
+Developed a House Rent web application for listing and browsing rental properties and designed an intuitive interface 
+with property search and filtering features. (https://github.com/rajatsh1788/house_rent) 
+STORE MANAGEMENT APPLICATION  
+Deployed a backend server for store product management, enabling efficient handling of product data through complete 
+CRUD operations, including creation, retrieval, updating, and deletion, to support smooth and scalable inventory 
+management. (https://github.com/rajatsh1788/Rajat_Sharma_202401100400151_Store-Management) 
+LOCAL FARMER MARKET WEBSITE 
+Designed and developed a responsive web platform using HTML, CSS, and JavaScript to connect local farmers with 
+customers, featuring product listings and user interactions while enhancing the digital presence of local businesses. 
+CERTIFICATIONS 
+- AWS CERTIFIED SOLUTIONS ARCHITECT - ASSOCIATE 
+- AWS CERTIFIED AI PRACTITIONER(AIF-C01)  
+- INFOSYS SPRINGBOARD JAVA PROGRAMMING COURSE 
+EDUCATION  
+BACHELOR OF TECHNOLOGY IN COMPUTER SCIENCE AND ENGINEERING (KIET GROUP OF INSTITUTIONS [2024-2028])",2097,240,True,True,True,True,True,True

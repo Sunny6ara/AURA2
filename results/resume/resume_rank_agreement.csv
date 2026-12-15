@@ -1,0 +1,7 @@
+method_1,method_2,spearman_correlation,kendall_correlation
+Exact matching,Semantic matching,0.9487,0.9129
+Exact matching,Validated matching,0.9487,0.9129
+Exact matching,Weighted screening,0.6,0.3333
+Semantic matching,Validated matching,1.0,1.0
+Semantic matching,Weighted screening,0.7379,0.5477
+Validated matching,Weighted screening,0.7379,0.5477

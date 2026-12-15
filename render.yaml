@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: aura-backend
+    runtime: python
+    plan: free
+    healthCheckPath: /api/health
+    buildCommand: >-
+      pip install --upgrade pip &&
+      pip install -r backend/requirements-render.txt &&
+      cd backend &&
+      python build_render.py
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: AURA_ENV
+        value: production
+      - key: AURA_SECRET_KEY
+        generateValue: true
+      - key: HF_HOME
+        value: /opt/render/project/src/backend/.hf_cache
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      - key: TOKENIZERS_PARALLELISM
+        value: "false"
+
+  - type: web
+    name: aura-frontend
+    runtime: node
+    plan: free
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_API_URL
+        fromService:
+          type: web
+          name: aura-backend
+          property: host

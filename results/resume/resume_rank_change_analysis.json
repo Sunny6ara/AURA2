@@ -1,0 +1,46 @@
+[
+  {
+    "candidate_id":"CAND_001",
+    "candidate_name":"KHUSHI",
+    "exact_rank":2,
+    "semantic_rank":1,
+    "validated_rank":1,
+    "weighted_screening_rank":1,
+    "semantic_rank_change":-1,
+    "validated_rank_change":-1,
+    "weighted_screening_rank_change":-1
+  },
+  {
+    "candidate_id":"CAND_002",
+    "candidate_name":"ROHIT PARASHAR",
+    "exact_rank":1,
+    "semantic_rank":1,
+    "validated_rank":1,
+    "weighted_screening_rank":2,
+    "semantic_rank_change":0,
+    "validated_rank_change":0,
+    "weighted_screening_rank_change":1
+  },
+  {
+    "candidate_id":"CAND_004",
+    "candidate_name":"Rajat Sharma",
+    "exact_rank":4,
+    "semantic_rank":4,
+    "validated_rank":4,
+    "weighted_screening_rank":3,
+    "semantic_rank_change":0,
+    "validated_rank_change":0,
+    "weighted_screening_rank_change":-1
+  },
+  {
+    "candidate_id":"CAND_003",
+    "candidate_name":"[ RESUME ]",
+    "exact_rank":3,
+    "semantic_rank":3,
+    "validated_rank":3,
+    "weighted_screening_rank":4,
+    "semantic_rank_change":0,
+    "validated_rank_change":0,
+    "weighted_screening_rank_change":1
+  }
+]

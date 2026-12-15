@@ -1,0 +1,111 @@
+[
+  {
+    "candidate_id": "CAND_001",
+    "source_resume": "Resume_Khushi (1).pdf",
+    "personal_information": {
+      "name": "KHUSHI",
+      "email": "khushi886987@gmail.com",
+      "phone": "+91-8869874847"
+    },
+    "education": "Bachelor of Technology, KIET Group of Institutions\nSep 2022 – Aug 2026\nCurrent GPA: 8.2/10\nPOSITION OF RESPONSIBILITY\nMachine Learning Mentor, School of AI, ML & DS\nSep 2023 – Aug 2024\n•Mentored 20 students in Python, libraries, EDA, and data preprocessing, improving their technical skills by 30%.\n•Guided students in applying ML/DL algorithms leading to a 20% improvement in their project execution.\n•Assisted in project development and presentation, increasing the effectiveness of showcasing work by 25%.\nACHIEVEMENTS AND EXTRA CURRICULAR ACTIVITIES\n•Selected as Top 5 finalist of Smart India Hackathon 2024.\n•Holds 2 patents for \"Early Forest Fire Prediction\" and \"Signify\".\n•Won IdeaSurge 2024 (Sharda University, Noida) and secured Runner-up in Won\n•Certified as a Junior Software Developer by NASSCOM with an 82% score.",
+    "skills": [
+      "c++",
+      "computer vision",
+      "deep learning",
+      "github",
+      "java",
+      "machine learning",
+      "mysql",
+      "natural language processing",
+      "numpy",
+      "opencv",
+      "power bi",
+      "python",
+      "pytorch",
+      "tableau",
+      "tensorflow"
+    ],
+    "experience": "AIML Intern, Epsilon Creative Agency\nMar 2025 – present\n•Developed a real-time image-to-avatar swapping system using computer vision and deep learning techniques.\n•Implemented face detection, segmentation, and style transfer models to generate high-quality avatar using\nStable Diffusion.\n•Optimized the pipeline for low-latency processing, ensuring smooth real-time performance.\n•Utilized Python, OpenCV, TensorFlow/PyTorch, and cloud computing to enhance scalability and accuracy.\n•Fine-tuned AI models for online interview evaluation, leveraging NLP and speech processing to deliver real-time\nfeedback and question generation.\n•Integrated audio/video recording and analysis pipelines using advanced APIs, enabling seamless data\ncollection and comprehensive candidate assessment.\nAIML Intern, Zipbolt Innovation Labs\nJan 2025 – Mar 2025\n•Detected anomalies in EV sensor data using RPCA and Isolation Forest, optimizing models for higher accuracy.\n•Integrated Power BI for real-time visualization and trend analysis on Django Server.\n•Leveraged cloud platforms and streaming analytics for efficient data processing and faster anomaly detection.",
+    "projects": "Malware Classification, Research\nNov 2024 – Jan 2025\n•Achieved the highest accuracy to date: Malimg - 99.45%, Malevis - 98.72%, Blended - 97.86%.\n•Improved CNN models with batch normalization, focal loss, adaptive optimizers, L2 regularization, and Leaky ReLU,\nboosting accuracy by 3-5% across datasets.\n•Tech stack: ResNet50, EfficientNet, DenseNet, TensorFlow/Keras, CNN, OpenCV, NumPy, Matplotlib, Python\nIndian Sign Language to Text/Speech\nSep 2024 – Jan 2025\n•Developed an AI-powered application to translate 20 Indian Sign Language (ISL) gestures into text and speech in\nreal-time, enabling seamless communication for the deaf and hard-of-hearing community.\n•Recognizes 20 gestures using TensorFlow and advanced CNN architectures, ensuring real-time translation.\n•Tech Stack: TensorFlow, LSTM, OpenCV, Keras, 3D Animation, AI/ML, Natural Language Processing\nEarly Forest Fire Prediction\nDec 2023 – Aug 2024\n•Integrated IoT sensors, ML algorithms, and real-time communication for swift forest fire response, achieving 85%\naccuracy in identifying fire-prone areas.\n•Implemented real-time alerts with a response time less than 10 seconds, ensuring rapid actions.\n•Tech Stack: OpenCV, IoT, Machine Learning (ML), CNN, Android, Django, Firebase, UI/UX",
+    "certifications": ""
+  },
+  {
+    "candidate_id": "CAND_002",
+    "source_resume": "resu.pdf",
+    "personal_information": {
+      "name": "ROHIT PARASHAR",
+      "email": "parasharrohit250@gmail.com",
+      "phone": "+91-9770344601"
+    },
+    "education": "Bachelor of Technology in computer science and engineering\nKIET GROUP OF INSTITUTIONS [2024-2028]",
+    "skills": [
+      "aws",
+      "computer vision",
+      "deep learning",
+      "github",
+      "java",
+      "javascript",
+      "machine learning",
+      "mongodb",
+      "node.js",
+      "opencv",
+      "power bi",
+      "python",
+      "pytorch",
+      "scikit-learn",
+      "sql",
+      "tableau",
+      "tensorflow"
+    ],
+    "experience": "",
+    "projects": "OMR EVALUATION SYSTEM: Developed a Computer Vision-based OMR system\nusing OpenCV to detect and score answer sheets. (https://github.com/pie250/OMR)\nTEXT GENERATION USING LLM: worked on a large language model (LLM) based\ntext generation system for contextual human-like content creation.\n(https://github.com/pie250/LLM)\nHUNTING OF EXOPLANETS: Developed a machine learning model to detect\nexoplanets from astronomical light curve data using classification techniques.\nUtilized publicly available datasets (e.g., NASA Kepler data) for training and\nvalidation. (https://github.com/pie250/Hunting-of-Exoplanets)",
+    "certifications": "-\nAWS Certified Machine Learning Engineer - Associate (MLA-C01)\n-\nAWS Certified Ai Practitioner (AIF-C01)\n-\nAWS Certified Cloud Practitioner (CLF-C02)"
+  },
+  {
+    "candidate_id": "CAND_003",
+    "source_resume": "resume_final.pdf",
+    "personal_information": {
+      "name": "[ RESUME ]",
+      "email": "PARASHARROHIT250@GMAIL.COM",
+      "phone": "+91 9770344601"
+    },
+    "education": "KIET GROUP OF INSTITUTIONS[2024-2028]\nBACHELOR OF TECHNOLOGY IN\nCOMPUTER SCIENCE AND ENGINEERING",
+    "skills": [
+      "aws",
+      "c++",
+      "computer vision",
+      "github",
+      "java",
+      "machine learning",
+      "mysql",
+      "python"
+    ],
+    "experience": "",
+    "projects": "",
+    "certifications": "AWS\nCLOUD\nPRACTITIONER\nCERTIFICATE(CLF-C02)\nAWS\nCERTIFIED\nAI\nPRACTITIONER(AIF-C01 )\nINFOSYS\nSPRINGBOARD\nARTIFICIAL\nINTELLIGENCE\nPRIMER CERTIFICATION\nLinked in\nwww.linkedin.com/in/rohit-parashar-a71b67328\nGithub\nhttps://github.com/pie250\nCOLLEGE LIBRARY DATABASE SYSTEM\nBUILT A LIBRARY MANAGEMENT SYSTEM USING JAVA (OOP) AND MYSQL TO MANAGE BOOK INVENTORY, USER .\nRECORDS, AND ISSUE/RETURN WORKFLOWS.\nDEVELOPING A REAL-TIME STOCK PRICE PREDICTION SYSTEM INTEGRATING MARKET DATA WITH NLP-BASED\nsentiment analysis from news and social media sources.\nREAL-TIME STOCK PREDICTION WITH SENTIMENT ANALYSIS"
+  },
+  {
+    "candidate_id": "CAND_004",
+    "source_resume": "updated Resume (4).pdf",
+    "personal_information": {
+      "name": "Rajat Sharma",
+      "email": "rajatsharma7599@gmail.com",
+      "phone": "+91-8077270261"
+    },
+    "education": "BACHELOR OF TECHNOLOGY IN COMPUTER SCIENCE AND ENGINEERING (KIET GROUP OF INSTITUTIONS [2024-2028])",
+    "skills": [
+      "aws",
+      "github",
+      "java",
+      "javascript",
+      "mongodb",
+      "node.js",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": "",
+    "projects": "HOUSE RENT APPLICATION\nDeveloped a House Rent web application for listing and browsing rental properties and designed an intuitive interface\nwith property search and filtering features. (https://github.com/rajatsh1788/house_rent)\nSTORE MANAGEMENT APPLICATION\nDeployed a backend server for store product management, enabling efficient handling of product data through complete\nCRUD operations, including creation, retrieval, updating, and deletion, to support smooth and scalable inventory\nmanagement. (https://github.com/rajatsh1788/Rajat_Sharma_202401100400151_Store-Management)\nLOCAL FARMER MARKET WEBSITE\nDesigned and developed a responsive web platform using HTML, CSS, and JavaScript to connect local farmers with\ncustomers, featuring product listings and user interactions while enhancing the digital presence of local businesses.",
+    "certifications": "- AWS CERTIFIED SOLUTIONS ARCHITECT - ASSOCIATE\n- AWS CERTIFIED AI PRACTITIONER(AIF-C01)\n- INFOSYS SPRINGBOARD JAVA PROGRAMMING COURSE"
+  }
+]

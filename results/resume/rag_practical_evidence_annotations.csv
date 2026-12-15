@@ -1,0 +1,121 @@
+candidate_id,requirement,retrieved_section,retrieval_similarity,retrieved_evidence,human_relevance_label,annotator_notes
+CAND_001,ml_project,experience,0.3412,"AIML Intern, Epsilon Creative Agency
+Mar 2025 – present
+•Developed a real-time image-to-avatar swapping system using computer vision and deep learning techniques.
+•Implemented face detection, segmentation, and style transfer models to generate high-quality avatar using
+Stable Diffusion.
+•Optimized the pipeline for low-latency processing, ensuring smooth real-time performance.
+•Utilized Python, OpenCV, TensorFlow/PyTorch, and cloud computing to enhance scalability and accuracy.
+•Fine-tuned AI models for online interview evaluation, leveraging NLP and speech processing to deliver real-time
+feedback and question generation.
+•Integrated audio/video recording and analysis pipelines using advanced APIs, enabling seamless data
+collection and comprehensive candidate assessment.
+AIML Intern, Zipbolt Innovation Labs
+Jan 2025 – Mar 2025
+•Detected anomalies in EV sensor data using RPCA and Isolation Forest, optimizing models for higher accuracy.
+•Integrated Power BI for real-time visualization and trend analysis on Django Server.
+•Leveraged cloud platforms and streaming analytics for efficient data processing and faster anomaly detection.",,
+CAND_001,cv_project,projects,0.3505,"Malware Classification, Research
+Nov 2024 – Jan 2025
+•Achieved the highest accuracy to date: Malimg - 99.45%, Malevis - 98.72%, Blended - 97.86%.
+•Improved CNN models with batch normalization, focal loss, adaptive optimizers, L2 regularization, and Leaky ReLU,
+boosting accuracy by 3-5% across datasets.
+•Tech stack: ResNet50, EfficientNet, DenseNet, TensorFlow/Keras, CNN, OpenCV, NumPy, Matplotlib, Python
+Indian Sign Language to Text/Speech
+Sep 2024 – Jan 2025
+•Developed an AI-powered application to translate 20 Indian Sign Language (ISL) gestures into text and speech in
+real-time, enabling seamless communication for the deaf and hard-of-hearing community.
+•Recognizes 20 gestures using TensorFlow and advanced CNN architectures, ensuring real-time translation.
+•Tech Stack: TensorFlow, LSTM, OpenCV, Keras, 3D Animation, AI/ML, Natural Language Processing
+Early Forest Fire Prediction
+Dec 2023 – Aug 2024
+•Integrated IoT sensors, ML algorithms, and real-time communication for swift forest fire response, achieving 85%
+accuracy in identifying fire-prone areas.
+•Implemented real-time alerts with a response time less than 10 seconds, ensuring rapid actions.
+•Tech Stack: OpenCV, IoT, Machine Learning (ML), CNN, Android, Django, Firebase, UI/UX",,
+CAND_001,model_framework,projects,0.4319,"Malware Classification, Research
+Nov 2024 – Jan 2025
+•Achieved the highest accuracy to date: Malimg - 99.45%, Malevis - 98.72%, Blended - 97.86%.
+•Improved CNN models with batch normalization, focal loss, adaptive optimizers, L2 regularization, and Leaky ReLU,
+boosting accuracy by 3-5% across datasets.
+•Tech stack: ResNet50, EfficientNet, DenseNet, TensorFlow/Keras, CNN, OpenCV, NumPy, Matplotlib, Python
+Indian Sign Language to Text/Speech
+Sep 2024 – Jan 2025
+•Developed an AI-powered application to translate 20 Indian Sign Language (ISL) gestures into text and speech in
+real-time, enabling seamless communication for the deaf and hard-of-hearing community.
+•Recognizes 20 gestures using TensorFlow and advanced CNN architectures, ensuring real-time translation.
+•Tech Stack: TensorFlow, LSTM, OpenCV, Keras, 3D Animation, AI/ML, Natural Language Processing
+Early Forest Fire Prediction
+Dec 2023 – Aug 2024
+•Integrated IoT sensors, ML algorithms, and real-time communication for swift forest fire response, achieving 85%
+accuracy in identifying fire-prone areas.
+•Implemented real-time alerts with a response time less than 10 seconds, ensuring rapid actions.
+•Tech Stack: OpenCV, IoT, Machine Learning (ML), CNN, Android, Django, Firebase, UI/UX",,
+CAND_001,data_work,experience,0.2061,"AIML Intern, Epsilon Creative Agency
+Mar 2025 – present
+•Developed a real-time image-to-avatar swapping system using computer vision and deep learning techniques.
+•Implemented face detection, segmentation, and style transfer models to generate high-quality avatar using
+Stable Diffusion.
+•Optimized the pipeline for low-latency processing, ensuring smooth real-time performance.
+•Utilized Python, OpenCV, TensorFlow/PyTorch, and cloud computing to enhance scalability and accuracy.
+•Fine-tuned AI models for online interview evaluation, leveraging NLP and speech processing to deliver real-time
+feedback and question generation.
+•Integrated audio/video recording and analysis pipelines using advanced APIs, enabling seamless data
+collection and comprehensive candidate assessment.
+AIML Intern, Zipbolt Innovation Labs
+Jan 2025 – Mar 2025
+•Detected anomalies in EV sensor data using RPCA and Isolation Forest, optimizing models for higher accuracy.
+•Integrated Power BI for real-time visualization and trend analysis on Django Server.
+•Leveraged cloud platforms and streaming analytics for efficient data processing and faster anomaly detection.",,
+CAND_002,ml_project,projects,0.4561,"HUNTING OF EXOPLANETS: Developed a machine learning model to detect
+exoplanets from astronomical light curve data using classification techniques.
+Utilized publicly available datasets (e.g., NASA Kepler data) for training and
+validation. (https://github.com/pie250/Hunting-of-Exoplanets)",,
+CAND_002,cv_project,projects,0.336,"HUNTING OF EXOPLANETS: Developed a machine learning model to detect
+exoplanets from astronomical light curve data using classification techniques.
+Utilized publicly available datasets (e.g., NASA Kepler data) for training and
+validation. (https://github.com/pie250/Hunting-of-Exoplanets)",,
+CAND_002,model_framework,projects,0.2414,"OMR EVALUATION SYSTEM: Developed a Computer Vision-based OMR system
+using OpenCV to detect and score answer sheets. (https://github.com/pie250/OMR)",,
+CAND_002,data_work,projects,0.2436,"OMR EVALUATION SYSTEM: Developed a Computer Vision-based OMR system
+using OpenCV to detect and score answer sheets. (https://github.com/pie250/OMR)",,
+CAND_004,ml_project,projects,0.235,"HOUSE RENT APPLICATION
+Developed a House Rent web application for listing and browsing rental properties and designed an intuitive interface
+with property search and filtering features. (https://github.com/rajatsh1788/house_rent)
+STORE MANAGEMENT APPLICATION
+Deployed a backend server for store product management, enabling efficient handling of product data through complete
+CRUD operations, including creation, retrieval, updating, and deletion, to support smooth and scalable inventory
+management. (https://github.com/rajatsh1788/Rajat_Sharma_202401100400151_Store-Management)
+LOCAL FARMER MARKET WEBSITE
+Designed and developed a responsive web platform using HTML, CSS, and JavaScript to connect local farmers with
+customers, featuring product listings and user interactions while enhancing the digital presence of local businesses.",,
+CAND_004,cv_project,projects,0.1077,"HOUSE RENT APPLICATION
+Developed a House Rent web application for listing and browsing rental properties and designed an intuitive interface
+with property search and filtering features. (https://github.com/rajatsh1788/house_rent)
+STORE MANAGEMENT APPLICATION
+Deployed a backend server for store product management, enabling efficient handling of product data through complete
+CRUD operations, including creation, retrieval, updating, and deletion, to support smooth and scalable inventory
+management. (https://github.com/rajatsh1788/Rajat_Sharma_202401100400151_Store-Management)
+LOCAL FARMER MARKET WEBSITE
+Designed and developed a responsive web platform using HTML, CSS, and JavaScript to connect local farmers with
+customers, featuring product listings and user interactions while enhancing the digital presence of local businesses.",,
+CAND_004,model_framework,projects,0.1497,"HOUSE RENT APPLICATION
+Developed a House Rent web application for listing and browsing rental properties and designed an intuitive interface
+with property search and filtering features. (https://github.com/rajatsh1788/house_rent)
+STORE MANAGEMENT APPLICATION
+Deployed a backend server for store product management, enabling efficient handling of product data through complete
+CRUD operations, including creation, retrieval, updating, and deletion, to support smooth and scalable inventory
+management. (https://github.com/rajatsh1788/Rajat_Sharma_202401100400151_Store-Management)
+LOCAL FARMER MARKET WEBSITE
+Designed and developed a responsive web platform using HTML, CSS, and JavaScript to connect local farmers with
+customers, featuring product listings and user interactions while enhancing the digital presence of local businesses.",,
+CAND_004,data_work,projects,0.2299,"HOUSE RENT APPLICATION
+Developed a House Rent web application for listing and browsing rental properties and designed an intuitive interface
+with property search and filtering features. (https://github.com/rajatsh1788/house_rent)
+STORE MANAGEMENT APPLICATION
+Deployed a backend server for store product management, enabling efficient handling of product data through complete
+CRUD operations, including creation, retrieval, updating, and deletion, to support smooth and scalable inventory
+management. (https://github.com/rajatsh1788/Rajat_Sharma_202401100400151_Store-Management)
+LOCAL FARMER MARKET WEBSITE
+Designed and developed a responsive web platform using HTML, CSS, and JavaScript to connect local farmers with
+customers, featuring product listings and user interactions while enhancing the digital presence of local businesses.",,

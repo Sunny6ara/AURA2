@@ -1,0 +1,38 @@
+[
+  {
+    "method_1":"Exact matching",
+    "method_2":"Semantic matching",
+    "spearman_correlation":0.9487,
+    "kendall_correlation":0.9129
+  },
+  {
+    "method_1":"Exact matching",
+    "method_2":"Validated matching",
+    "spearman_correlation":0.9487,
+    "kendall_correlation":0.9129
+  },
+  {
+    "method_1":"Exact matching",
+    "method_2":"Weighted screening",
+    "spearman_correlation":0.6,
+    "kendall_correlation":0.3333
+  },
+  {
+    "method_1":"Semantic matching",
+    "method_2":"Validated matching",
+    "spearman_correlation":1.0,
+    "kendall_correlation":1.0
+  },
+  {
+    "method_1":"Semantic matching",
+    "method_2":"Weighted screening",
+    "spearman_correlation":0.7379,
+    "kendall_correlation":0.5477
+  },
+  {
+    "method_1":"Validated matching",
+    "method_2":"Weighted screening",
+    "spearman_correlation":0.7379,
+    "kendall_correlation":0.5477
+  }
+]

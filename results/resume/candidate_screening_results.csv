@@ -1,0 +1,5 @@
+rank,candidate_id,candidate_name,required_skills_score,preferred_skills_score,projects_evidence,experience_evidence,certifications_evidence,screening_score
+1,CAND_001,KHUSHI,75.0,60.0,100.0,100.0,0.0,73.25
+2,CAND_002,ROHIT PARASHAR,75.0,80.0,100.0,0.0,100.0,72.25
+3,CAND_004,Rajat Sharma,25.0,20.0,100.0,0.0,100.0,42.75
+4,CAND_003,[ RESUME ],50.0,20.0,0.0,0.0,100.0,31.5

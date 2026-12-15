@@ -1,0 +1,3241 @@
+answer_id,question_id,qwen_correctness,qwen_concept_coverage,qwen_relevance,qwen_completeness,raw_response,qwen_overall_score,candidate_answer,human_correctness,human_concept_coverage,human_relevance,human_completeness,human_overall_score
+ANS_001,PY_DS_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A list is mutable, which means we can modify its elements after creation, while a tuple is immutable and cannot be changed after creation.",5,5,5,5,5.0
+ANS_002,PY_DS_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Lists and tuples are both collection types in Python. Lists can be modified after they are created, whereas tuples cannot be modified.",5,5,5,5,5.0
+ANS_003,PY_DS_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The main difference is mutability. A list can be changed, while a tuple remains fixed after it is created.",5,5,5,4,4.85
+ANS_004,PY_DS_001,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"A list is mutable, so its elements can be changed. Both lists and tuples are Python sequences.",4,3,5,3,3.75
+ANS_005,PY_DS_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Lists and tuples are both used to store multiple values, but lists can be modified.",4,3,5,3,3.75
+ANS_006,PY_DS_001,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,A list uses square brackets and a tuple uses parentheses. They are both collections used to store data.,4,3,5,3,3.75
+ANS_007,PY_DS_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"A tuple is mutable, while a list is immutable.",0,0,5,0,1.0
+ANS_008,PY_DS_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Lists and tuples are exactly the same in Python and there is no difference between them.,0,0,5,0,1.0
+ANS_009,PY_DS_001,1.0,3.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.55,"A list cannot be modified after creation, whereas a tuple can be modified whenever we want.",0,0,5,0,1.0
+ANS_010,PY_OOP_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Polymorphism means one interface or method can have different implementations depending on the object using it.,5,5,5,4,4.85
+ANS_011,PY_OOP_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Polymorphism allows objects of different classes to respond to the same method call in their own way.,5,5,5,5,5.0
+ANS_012,PY_OOP_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"In polymorphism, the same operation can behave differently for different objects. For example, different classes can provide their own implementation of the same method.",5,5,5,5,5.0
+ANS_013,PY_OOP_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,Polymorphism allows the same method to be used with different objects.,4,3,5,3,3.75
+ANS_014,PY_OOP_001,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"It means different classes can use the same method name, but I am not sure how their behavior differs.",4,3,5,3,3.75
+ANS_015,PY_OOP_001,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Polymorphism is when a program has many objects and they can be used together.,2,1,4,1,1.95
+ANS_016,PY_OOP_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Polymorphism means that a class can only have one method with a particular name.,0,0,5,0,1.0
+ANS_017,PY_OOP_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Polymorphism is the process of hiding the internal data of a class from other classes.,0,0,4,0,0.8
+ANS_018,PY_OOP_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"Polymorphism means creating multiple objects from one class, and those objects always behave exactly the same.",0,0,4,0,0.8
+ANS_019,ML_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Supervised learning uses labeled data, where the model learns from input-output examples. Unsupervised learning uses unlabeled data to discover patterns or structures in the data.",5,5,5,5,5.0
+ANS_020,ML_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"In supervised learning, we provide the correct target or label during training. In unsupervised learning, there are no target labels and the algorithm tries to find useful patterns by itself.",5,5,5,5,5.0
+ANS_021,ML_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The main difference is that supervised learning learns from labeled examples, such as predicting whether an email is spam, while unsupervised learning works with unlabeled data, such as grouping similar customers.",5,5,5,5,5.0
+ANS_022,ML_BASIC_001,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"Supervised learning has labels, while unsupervised learning does not.",4,4,5,3,4.05
+ANS_023,ML_BASIC_001,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,Supervised learning is used when we already know what we want to predict. Unsupervised learning is used to analyze the data without a known prediction.,4,4,5,3,4.05
+ANS_024,ML_BASIC_001,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"Supervised learning is when the computer learns from examples, whereas unsupervised learning finds groups in the data.",4,4,5,3,4.05
+ANS_025,ML_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"Supervised learning does not require labels, while unsupervised learning always requires labeled training data.",0,0,5,0,1.0
+ANS_026,ML_BASIC_001,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Supervised learning is only used for classification, while unsupervised learning is only used for regression.",0,0,5,0,1.0
+ANS_027,ML_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,There is no real difference. Both supervised and unsupervised learning require the model to be trained using labeled answers.,0,0,5,0,1.0
+ANS_028,ML_EVAL_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Overfitting occurs when a model learns the training data too closely, including noise and specific patterns, so it performs very well on training data but poorly on unseen data. It can be reduced using regularization, more training data, data augmentation, simpler models, or early stopping.",5,5,5,5,5.0
+ANS_029,ML_EVAL_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A model is overfitting when it has high performance on the training set but fails to generalize to validation or test data. Techniques such as regularization, dropout, cross-validation, and early stopping can help prevent it.",5,5,5,5,5.0
+ANS_030,ML_EVAL_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Overfitting means the model memorizes the training examples instead of learning patterns that generalize. We can reduce it by simplifying the model, adding more data, applying regularization, or stopping training earlier.",5,5,5,5,5.0
+ANS_031,ML_EVAL_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Overfitting happens when the model performs very well on training data but not as well on new data.,5,4,5,3,4.4
+ANS_032,ML_EVAL_001,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,It means the model learns the training dataset very closely and therefore has difficulty with unseen examples. Using regularization can help reduce it.,5,4,5,4,4.55
+ANS_033,ML_EVAL_001,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,Overfitting occurs when a model is too complex for the available data. One way to solve it is to use more training data.,4,3,5,3,3.75
+ANS_034,ML_EVAL_001,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"Overfitting means the model is not trained enough, so it performs badly on both training and test data.",1,1,5,1,1.8
+ANS_035,ML_EVAL_001,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,Overfitting happens when the model gives poor results on the training data but very high accuracy on unseen data.,0,0,5,0,1.0
+ANS_036,ML_EVAL_001,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,Overfitting is when a model always produces the same prediction for every input. It can be fixed by increasing the learning rate.,0,0,5,0,1.0
+ANS_037,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Activation functions introduce non-linearity into neural networks. Without them, multiple layers would behave like a single linear transformation, limiting the types of patterns the network can learn.",5,5,5,5,5.0
+ANS_038,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,They allow a neural network to learn non-linear relationships in data. This is important because real-world problems usually cannot be represented effectively using only linear operations.,5,5,5,5,5.0
+ANS_039,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Activation functions decide how strongly a neuron should respond and, more importantly, add non-linearity so that deep networks can learn complex patterns.",5,5,5,4,4.85
+ANS_040,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Activation functions help neural networks learn complex patterns instead of only simple linear relationships.,4,4,5,3,4.05
+ANS_041,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,They are used after neurons calculate their values and help determine the output of the neuron. They also make the network capable of learning more complicated patterns.,4,3,5,3,3.75
+ANS_042,DL_BASIC_001,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,Activation functions convert the output of a neuron into another value and are useful for making predictions.,4,3,5,3,3.75
+ANS_043,DL_BASIC_001,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,Activation functions are used to increase the number of neurons in a neural network.,0,0,5,0,1.0
+ANS_044,DL_BASIC_001,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,They are mainly used to store the training data inside the neural network.,0,0,5,0,1.0
+ANS_045,DL_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Activation functions remove non-linearity from the network so that the model becomes easier to train.,0,0,5,0,1.0
+ANS_046,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Tokenization is the process of breaking text into smaller units called tokens, such as words, subwords, or characters, so that an NLP model can process the text.",5,5,5,5,5.0
+ANS_047,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Tokenization converts a piece of text into a sequence of tokens. Depending on the tokenizer, these tokens can represent words, subwords, or individual characters.",5,5,5,5,5.0
+ANS_048,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"In NLP, tokenization means splitting a sentence or document into meaningful pieces that can be given as input to a language model.",5,5,5,4,4.85
+ANS_049,NLP_BASIC_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,Tokenization is basically splitting text into words or smaller parts.,4,4,5,3,4.05
+ANS_050,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,It breaks a sentence into separate tokens so that the computer can work with the text.,4,3,5,3,3.75
+ANS_051,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Tokenization is the first step where the text is divided into smaller units, usually words, before applying other NLP techniques.",4,3,5,3,3.75
+ANS_052,NLP_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Tokenization means converting words into numerical values using an embedding model.,0,0,5,0,1.0
+ANS_053,NLP_BASIC_001,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Tokenization is the process of translating an entire document from one language to another language.,0,0,5,0,1.0
+ANS_054,NLP_BASIC_001,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"Tokenization means removing all the unnecessary words from a sentence, such as stop words, before processing it.",0,0,5,0,1.0
+ANS_055,NLP_SEM_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,TF-IDF represents text using word importance based on how frequently a word appears in a document and how rare it is across documents. Semantic embeddings represent text as dense vectors that capture meaning and relationships between words or sentences.,5,5,5,5,5.0
+ANS_056,NLP_SEM_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"TF-IDF is mainly a lexical representation based on word frequency, whereas semantic embeddings encode text into vectors that can capture contextual or semantic similarity.",5,5,5,5,5.0
+ANS_057,NLP_SEM_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"TF-IDF focuses on how important individual words are in documents, while embeddings represent text in a vector space where semantically similar texts can be close to each other.",5,5,5,4,4.85
+ANS_058,NLP_SEM_001,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"TF-IDF gives numerical weights to words based on their frequency, while embeddings convert text into vectors.",4,4,5,3,4.05
+ANS_059,NLP_SEM_001,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,"TF-IDF looks at the importance of words in documents, whereas semantic embeddings are useful for comparing the meaning of texts.",4,3,5,3,3.75
+ANS_060,NLP_SEM_001,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,"TF-IDF and embeddings both turn text into numbers, but embeddings are generally better at understanding semantic relationships between words.",4,3,5,3,3.75
+ANS_061,NLP_SEM_001,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,TF-IDF understands the meaning of sentences better than semantic embeddings because it uses word frequency.,0,0,5,0,1.0
+ANS_062,NLP_SEM_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"TF-IDF is an embedding model that creates deep semantic representations, while semantic embeddings only count how many times words appear.",0,0,5,0,1.0
+ANS_063,NLP_SEM_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,There is no meaningful difference between TF-IDF and semantic embeddings. Both use exactly the same method to represent text.,0,0,5,0,1.0
+ANS_064,SQL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A primary key uniquely identifies each row in a table and cannot contain duplicate values. A foreign key is a column that references a primary key or another unique key in another table to establish a relationship between tables.,5,5,5,5,5.0
+ANS_065,SQL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The primary key identifies records uniquely within its own table, while a foreign key refers to a key in another table and is used to connect related records.",5,5,5,5,5.0
+ANS_066,SQL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A primary key uniquely identifies a row. A foreign key stores a reference to a key in another table, allowing tables to have relationships.",5,5,5,5,5.0
+ANS_067,SQL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A primary key is used to uniquely identify records, while a foreign key is used to connect tables.",4,4,5,3,4.05
+ANS_068,SQL_BASIC_001,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A primary key identifies a row in a table. A foreign key is related to another table, but I am not sure exactly how it works.",4,4,5,3,4.05
+ANS_069,SQL_BASIC_001,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"The primary key is a unique column, and the foreign key is used when we want to join two tables.",4,3,5,3,3.75
+ANS_070,SQL_BASIC_001,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"A primary key can contain duplicate values, while a foreign key must always be unique.",0,0,5,0,1.0
+ANS_071,SQL_BASIC_001,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"A foreign key uniquely identifies every row in its table, while a primary key is used to connect two different tables.",0,0,5,0,1.0
+ANS_072,SQL_BASIC_001,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,"Primary keys are used for storing passwords, while foreign keys are used for storing usernames.",0,0,5,0,1.0
+ANS_073,DSA_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Binary search has O(log n) time complexity because it divides the sorted search space into half after each comparison.,5,5,5,5,5.0
+ANS_074,DSA_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The time complexity of binary search is logarithmic, O(log n). At every step, approximately half of the remaining elements are eliminated, so the number of elements to check decreases exponentially.",5,5,5,5,5.0
+ANS_075,DSA_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Binary search runs in O(log n) time on a sorted array because each comparison lets us discard one half of the current search range.,5,5,5,5,5.0
+ANS_076,DSA_BASIC_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,Binary search is O(log n) because it searches through the elements by repeatedly reducing the search area.,4,4,5,3,4.05
+ANS_077,DSA_BASIC_001,2.0,2.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",2.2499999999999996,Binary search is faster than linear search because it checks the middle element and then continues searching in the appropriate half.,4,4,5,3,4.05
+ANS_078,DSA_BASIC_001,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"It has logarithmic complexity since the array is divided into smaller parts during the search, although I don't remember the exact complexity.",4,3,5,3,3.75
+ANS_079,DSA_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Binary search has O(n) time complexity because it may need to check every element in the array.,0,0,5,0,1.0
+ANS_080,DSA_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Binary search has O(1) complexity because it always finds the answer by checking the middle element only.,0,0,5,0,1.0
+ANS_081,DSA_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Binary search has O(n²) complexity because the array is divided into two parts at every step.,0,0,5,0,1.0
+ANS_082,ML_SCENARIO_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The model is likely overfitting because it performs well on training data but fails to generalize to validation data. We can reduce overfitting using regularization, dropout, early stopping, data augmentation, more training data, or a simpler model.",5,5,5,5,5.0
+ANS_083,ML_SCENARIO_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"This is a typical sign of overfitting. The model has learned the training examples too closely instead of learning patterns that generalize. Techniques such as regularization, reducing model complexity, and collecting more data can help.",5,5,5,5,5.0
+ANS_084,ML_SCENARIO_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,The model is probably memorizing the training data. I would check the validation process and try regularization or early stopping to improve its ability to generalize to unseen examples.,5,5,5,5,5.0
+ANS_085,ML_SCENARIO_001,5.0,4.0,5.0,3.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.4,It is probably overfitting because the training performance is much better than the validation performance.,4,4,5,3,4.05
+ANS_086,ML_SCENARIO_001,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,The model may be too complex and may have learned the training data too specifically. Reducing the complexity or using regularization could help.,4,4,5,3,4.05
+ANS_087,ML_SCENARIO_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,This can happen because the model is overtrained on the training dataset. We can try stopping the training earlier or adding more data.,4,3,5,3,3.75
+ANS_088,ML_SCENARIO_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,The model is underfitting because it has learned too much from the training data. We should train it for more epochs.,0,0,5,0,1.0
+ANS_089,ML_SCENARIO_001,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,"The model is performing badly because the training dataset is too small, so the solution is always to increase the learning rate.",0,0,5,0,1.0
+ANS_090,ML_SCENARIO_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"This means the model is perfectly generalized. Since the training accuracy is high, we only need to increase the number of epochs to make validation accuracy high too.",0,0,5,0,1.0
+ANS_091,PY_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The == operator compares the values of objects, while the is operator checks whether two references point to the same object.",5,5,5,4,4.85
+ANS_092,PY_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"I use == when I want to compare equality, and is when I want to check whether two variables refer to the exact same object.",4,5,5,4,4.5
+ANS_093,PY_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The == operator tests equality of values, whereas is tests whether both names refer to one object.",4,4,5,4,4.2
+ANS_094,PY_001,2.0,2.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.4499999999999997,"The == operator compares values, but I am not sure about the difference between == and is.",3,2,5,2,2.95
+ANS_095,PY_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"== compares whether values are equal, but I am not sure when two references would make is true.",3,2,5,2,2.95
+ANS_096,PY_001,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"The == operator compares values, while I am less certain about object identity and the is operator.",3,4,5,2,3.55
+ANS_097,PY_001,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"The == operator checks whether two variables refer to the same object, while is compares their values.",1,2,5,0,1.95
+ANS_098,PY_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,== and is are interchangeable in Python; both mainly compare the contents of two objects.,1,1,5,0,1.65
+ANS_099,PY_001,1.0,2.0,4.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",1.9,is should normally be used for comparing strings and numbers because it checks whether their values are equal.,1,1,5,0,1.65
+ANS_100,PY_002,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Mutable objects can be changed after they are created, while immutable objects cannot be changed in place. For example, lists and dictionaries are mutable, whereas strings, tuples, and integers are immutable.",5,5,5,5,5.0
+ANS_101,PY_002,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A list is mutable, so an item can be changed without replacing the list. A string is immutable, so an operation that appears to change it creates a new string instead.",5,5,5,5,5.0
+ANS_102,PY_002,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"An object is mutable if its contents can be changed after creation; immutable objects cannot be changed in place. Lists are mutable, while strings and tuples are immutable.",5,5,5,4,4.85
+ANS_103,PY_002,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Lists and dictionaries are mutable, so their contents can be changed after creation.",3,2,5,2,2.95
+ANS_104,PY_002,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"Lists can be changed after creation, while strings cannot, although I am unsure about all the common immutable types.",3,4,5,2,3.55
+ANS_105,PY_002,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Mutable objects can be changed after creation, while immutable objects cannot; I mainly remember lists as a mutable example.",3,4,5,2,3.55
+ANS_106,PY_002,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Immutable objects can be modified after creation, whereas mutable objects such as strings and tuples cannot be changed in place.",1,2,5,1,2.1
+ANS_107,PY_002,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Strings and integers are mutable, whereas lists and dictionaries are immutable.",1,2,5,1,2.1
+ANS_108,PY_002,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Changing an immutable object modifies the same object in memory rather than creating a new object.,1,2,5,1,2.1
+ANS_109,PY_003,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A shallow copy duplicates only the outer container, so nested objects may still be shared. A deep copy recursively creates independent copies of nested objects.",5,5,5,5,5.0
+ANS_110,PY_003,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A shallow copy creates a new outer container but can share nested objects, so changes to a nested mutable object may affect the original. A deep copy recursively copies nested objects, so the nested data is independent.",5,5,5,5,5.0
+ANS_111,PY_003,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"With a shallow copy, the top-level container is new but references inside it can point to the same nested objects. deepcopy() instead copies those nested objects as well.",4,5,5,5,4.65
+ANS_112,PY_003,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,A shallow copy creates a new outer container.,3,2,5,2,2.95
+ANS_113,PY_003,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A shallow copy copies the outer structure, whereas a deep copy also deals with nested structures, but I cannot explain the sharing behavior precisely.",3,4,5,2,3.55
+ANS_114,PY_003,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,A shallow copy and deep copy differ when nested objects are involved; a shallow copy can keep references to the same nested objects.,4,4,5,2,3.9
+ANS_115,PY_003,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,"A shallow copy recursively duplicates every nested object, while a deep copy only creates a new outer container.",1,2,5,2,2.25
+ANS_116,PY_003,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Shallow and deep copies behave the same for nested lists because nested objects are always copied automatically.,1,1,5,1,1.8
+ANS_117,PY_003,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,"deepcopy() only copies references to nested objects, so changes to nested data affect both copies.",1,1,5,1,1.8
+ANS_118,PY_004,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Lists are ordered and mutable, tuples are ordered and immutable, sets store unique elements, and dictionaries store key-value pairs.",5,5,5,5,5.0
+ANS_119,PY_004,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A list is an ordered mutable sequence, a tuple is an ordered immutable sequence, a set stores unique elements, and a dictionary maps keys to values.",5,5,5,5,5.0
+ANS_120,PY_004,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,Lists can be changed and can contain duplicates; tuples are immutable; sets contain unique elements; and dictionaries associate keys with values.,5,5,5,4,4.85
+ANS_121,PY_004,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,Lists are ordered and mutable sequences.,3,2,5,2,2.95
+ANS_122,PY_004,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"Lists are mutable and tuples are immutable, while sets and dictionaries are different collection types; I am not sure how to describe the dictionary part.",3,4,5,2,3.55
+ANS_123,PY_004,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"Sets are used for unique elements, while I would use a dictionary for key-value data.",4,2,5,2,3.3
+ANS_124,PY_004,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Lists and tuples store key-value pairs, sets allow duplicate values, and dictionaries are ordered sequences.",1,2,5,2,2.25
+ANS_125,PY_004,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"A set is mainly used when duplicate elements need to be preserved, while a dictionary stores only individual values.",1,1,5,1,1.8
+ANS_126,PY_004,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"Lists, tuples, sets, and dictionaries all behave essentially the same; the main difference is their syntax.",1,2,5,0,1.95
+ANS_127,PY_005,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"List comprehension is a concise way to create a list by applying an expression to elements of an iterable, optionally using a condition.",5,5,5,5,5.0
+ANS_128,PY_005,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For example, [x * 2 for x in numbers if x > 0] builds a new list while transforming and filtering the input.",4,4,5,4,4.2
+ANS_129,PY_005,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"List comprehensions provide a compact way to build a list from an iterable, including optional filtering with an if condition.",4,5,5,4,4.5
+ANS_130,PY_005,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,List comprehension is a concise way to create lists.,3,2,5,2,2.95
+ANS_131,PY_005,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"List comprehension is a compact syntax for making a list from another sequence, but I am not sure how conditions are placed in the expression.",3,2,5,2,2.95
+ANS_132,PY_005,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,List comprehensions can create a list from an iterable and can include a condition to filter elements.,4,4,5,3,4.05
+ANS_133,PY_005,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A list comprehension is mainly used to sort an existing list and cannot apply conditions.,1,1,5,0,1.65
+ANS_134,PY_005,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,List comprehensions are loops that modify the original iterable directly instead of creating a new list.,1,2,5,1,2.1
+ANS_135,PY_005,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A list comprehension can only copy elements and cannot transform or filter them.,1,1,5,1,1.8
+ANS_136,PY_006,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Slicing uses sequence[start:stop:step] to extract part of a sequence. It works with lists and strings, the stop index is excluded, and the step controls how positions are selected.",5,5,5,5,5.0
+ANS_137,PY_006,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For a list, values[1:4] returns indexes 1 through 3; for a string, text[1:4] works the same way on characters. The syntax is sequence[start:stop:step].",5,5,5,5,5.0
+ANS_138,PY_006,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Slicing selects a range from lists and strings using start, stop, and optionally step. The stop position is excluded, and negative indexes or a negative step can also be used.",5,5,5,5,5.0
+ANS_139,PY_006,5.0,3.0,5.0,3.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.1,"Slicing extracts part of a sequence using start, stop, and optional step values, but I have not explained all of the details for lists and strings.",3,4,5,2,3.55
+ANS_140,PY_006,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Slicing extracts part of a list or string using indexes, but I mainly remember the start and end positions and not the full step behavior.",3,3,5,2,3.25
+ANS_141,PY_006,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"The stop position is excluded in a slice, and a step can also be specified.",3,3,5,2,3.25
+ANS_142,PY_006,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Slicing uses only a start index and always includes the stop index.,1,2,5,0,1.95
+ANS_143,PY_006,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,"Negative indices cannot be used in slices, and slicing cannot reverse a sequence.",1,0,5,1,1.5
+ANS_144,PY_006,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,"The slicing syntax is sequence[stop:start], so the first value is the ending position.",1,2,5,0,1.95
+ANS_145,PY_007,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"append() places a single object at the end of a list, extend() consumes an iterable and adds its elements, and insert() places one object at a chosen index.",5,5,5,5,5.0
+ANS_146,PY_007,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"append() adds its argument as one object to the end, extend() adds the elements of an iterable, and insert() places one object at a specified index.",5,5,5,5,5.0
+ANS_147,PY_007,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"append is for adding one item, extend is for adding the contents of another iterable, and insert lets you add one item before a specified position.",5,5,5,4,4.85
+ANS_148,PY_007,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"append() adds one object to the end and extend() adds elements from another iterable, but I am not sure how insert() differs in terms of position.",3,4,5,2,3.55
+ANS_149,PY_007,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"append adds an element and extend adds several elements, while insert also adds an element but I am not sure exactly how its position is specified.",3,4,5,2,3.55
+ANS_150,PY_007,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"append() adds one item, while insert() can place an item at a chosen position.",4,3,5,3,3.75
+ANS_151,PY_007,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"append() adds every element of an iterable separately, extend() adds the iterable as one object, and insert() always adds at the end.",1,2,5,2,2.25
+ANS_152,PY_007,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"append(), extend(), and insert() all add elements to the end of a list and differ only in return value.",1,2,5,1,2.1
+ANS_153,PY_007,1.0,2.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.7,insert() removes an existing element and replaces it with the supplied object.,1,1,5,0,1.65
+ANS_154,PY_008,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"del removes using an index or slice, remove deletes the first matching value, and pop removes and returns an element.",5,5,5,5,5.0
+ANS_155,PY_008,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,"del can remove a selected position or range, remove() looks for a value, and pop() can remove an item and give it back to the caller.",5,5,5,5,5.0
+ANS_156,PY_008,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,"For del, I can remove a position or slice; remove() looks for a value, while pop() removes an item by index and returns that item.",5,5,5,5,5.0
+ANS_157,PY_008,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"pop() removes and returns an item by index, while remove() deletes a matching value; I am not fully sure how del differs from both.",3,4,5,3,3.7
+ANS_158,PY_008,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"remove() deletes a matching value and pop() deletes by position, but I am not sure how del differs from both.",3,4,5,2,3.55
+ANS_159,PY_008,3.0,2.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.0999999999999996,"pop() removes an element and returns it, and it can be given an index.",3,3,5,2,3.25
+ANS_160,PY_008,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"del searches for a value, remove() deletes by index, and pop() only deletes without returning anything.",1,2,5,2,2.25
+ANS_161,PY_008,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"remove() deletes every occurrence of a value, while pop() can only remove the first element.",1,2,5,1,2.1
+ANS_162,PY_008,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,del can only delete one value by searching for it; it cannot work with indexes or slices.,1,1,5,1,1.8
+ANS_163,PY_009,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,*args collects additional positional arguments and **kwargs collects additional keyword arguments.,5,5,5,4,4.85
+ANS_164,PY_009,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"*args lets a function accept extra positional arguments, which are collected as a tuple, while **kwargs accepts extra keyword arguments, collected as a dictionary.",5,5,5,5,5.0
+ANS_165,PY_009,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"*args collects extra positional arguments into a tuple, while **kwargs collects extra keyword arguments into a dictionary.",5,5,5,4,4.85
+ANS_166,PY_009,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"*args collects extra positional arguments and **kwargs collects extra keyword arguments, but I have not explained why they are stored as a tuple and dictionary.",3,4,5,2,3.55
+ANS_167,PY_009,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"*args and **kwargs are used when functions can receive a variable number of arguments, but I do not remember which one is for positional arguments.",3,4,5,3,3.7
+ANS_168,PY_009,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,"Both allow a function to accept a variable number of arguments, but they handle different kinds of arguments.",3,2,5,2,2.95
+ANS_169,PY_009,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"*args stores keyword arguments in a dictionary, while **kwargs stores positional arguments in a tuple.",1,2,5,1,2.1
+ANS_170,PY_009,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,*args and **kwargs are required parameters that every Python function must use.,1,2,5,1,2.1
+ANS_171,PY_009,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,*args accepts only one positional argument and **kwargs accepts only one keyword argument.,1,2,5,1,2.1
+ANS_172,PY_010,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Python evaluates a default parameter once when the function is defined. If that default is mutable, such as a list, mutations can remain available to later calls that omit the argument.",4,4,5,4,4.2
+ANS_173,PY_010,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Default arguments are used when a caller omits an argument. If the default is a mutable object such as a list, changes can persist and be visible in later calls.",4,4,5,4,4.2
+ANS_174,PY_010,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A default value is created at function definition time rather than afresh on every call. Using a mutable default like {} can therefore make state persist between calls.,4,4,5,4,4.2
+ANS_175,PY_010,3.0,2.0,4.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.75,"Default argument values are evaluated when the function is defined, but I am not fully clear on why a mutable default can retain changes between calls.",3,2,5,2,2.95
+ANS_176,PY_010,3.0,2.0,4.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.75,"Default arguments are used when the caller does not provide a value, but I am not sure why using a list as a default can cause unexpected behavior.",3,2,5,2,2.95
+ANS_177,PY_010,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Using a mutable object as a default argument can cause unexpected shared state across calls.,3,2,5,2,2.95
+ANS_178,PY_010,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"Mutable default arguments are recreated every time the function is called, so they never retain state.",1,2,5,1,2.1
+ANS_179,PY_010,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Python evaluates default arguments every time a function executes.,1,1,5,1,1.8
+ANS_180,PY_010,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,Using [] as a default argument is always equivalent to using None because Python creates a fresh list for every call.,1,0,5,1,1.5
+ANS_181,PY_011,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A lambda is a small anonymous function expression commonly used for short operations or callbacks.,5,5,5,4,4.85
+ANS_182,PY_011,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"I would use a lambda for a small one-expression operation, for example as the key argument to sorted().",4,4,5,4,4.2
+ANS_183,PY_011,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A lambda is a small anonymous function containing an expression, useful for short operations such as a key function or callback.",5,5,5,5,5.0
+ANS_184,PY_011,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,A lambda is an anonymous function.,3,4,5,2,3.55
+ANS_185,PY_011,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"A lambda is a short function without the usual def syntax, but I am mainly familiar with using it for simple operations.",4,2,5,3,3.45
+ANS_186,PY_011,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Lambda functions are useful for small callbacks, such as passing a simple function to another function.",4,2,5,3,3.45
+ANS_187,PY_011,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A lambda function can contain multiple independent statements and is mainly intended for large programs.,1,1,5,1,1.8
+ANS_188,PY_011,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Lambda functions must always be named before they can be used.,1,1,5,1,1.8
+ANS_189,PY_011,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,A lambda is a special loop construct used to repeat an operation over a collection.,1,1,5,1,1.8
+ANS_190,PY_012,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"map() applies a function to each input item, filter() keeps items for which a condition is true, and reduce() combines the sequence cumulatively into one result.",5,5,5,5,5.0
+ANS_191,PY_012,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"map applies a transformation, filter keeps matching elements, and reduce repeatedly combines elements into one value.",5,5,5,5,5.0
+ANS_192,PY_012,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The three functions serve different purposes: map transforms, filter removes items that fail a test, and reduce folds multiple values into an accumulated value.",4,5,5,4,4.5
+ANS_193,PY_012,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,map() applies a function to each element.,3,2,5,2,2.95
+ANS_194,PY_012,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"map changes elements and filter selects elements, while reduce is used to combine values, but I am not clear about the exact inputs and outputs of each.",3,4,5,2,3.55
+ANS_195,PY_012,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"map() transforms values and filter() selects values, while reduce() combines values; I remember the general roles but not the exact behavior of all three.",3,4,5,2,3.55
+ANS_196,PY_012,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"map() selects matching elements, filter() transforms every element, and reduce() returns a list of transformed values.",1,2,5,0,1.95
+ANS_197,PY_012,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"map(), filter(), and reduce() all perform the same operation and differ only in syntax.",1,2,5,0,1.95
+ANS_198,PY_012,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,reduce() is a built-in list method that always returns another iterable.,1,1,5,0,1.65
+ANS_199,PY_013,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A class defines the structure and behavior of objects, while an object is an instance created from that class.",5,5,5,4,4.85
+ANS_200,PY_013,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"When I write class Car:, that defines the class; car = Car() then creates an object, or instance, of that class.",5,5,5,4,4.85
+ANS_201,PY_013,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A class defines the structure and behavior of objects, and calling the class creates an instance of it.",5,5,5,4,4.85
+ANS_202,PY_013,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,A class acts as a blueprint for objects.,3,4,5,2,3.55
+ANS_203,PY_013,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"A class defines something that objects can be based on, and calling the class creates an object, but I am not sure about the terminology of instance and blueprint.",3,4,5,2,3.55
+ANS_204,PY_013,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Objects are commonly created by calling the class, which produces an instance.",4,4,5,3,4.05
+ANS_205,PY_013,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"A class is a single object, while an instance is the blueprint used to create classes.",1,2,5,2,2.25
+ANS_206,PY_013,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,Objects are created by importing the class rather than by calling it.,1,2,5,1,2.1
+ANS_207,PY_013,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,A class cannot have more than one object because each class represents exactly one instance.,1,2,5,1,2.1
+ANS_208,PY_014,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,self refers to the current instance and allows instance methods to access instance attributes and methods.,5,5,5,5,5.0
+ANS_209,PY_014,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Inside an instance method, self lets me write things such as self.name to access data belonging to the current object.",5,5,5,5,5.0
+ANS_210,PY_014,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,self is the reference to the current instance and lets an instance method access that object's attributes and methods.,5,5,5,5,5.0
+ANS_211,PY_014,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,self refers to the current object.,3,2,5,2,2.95
+ANS_212,PY_014,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"self represents the current object in a method, but I have not fully understood why it has to be written in the method definition.",3,2,5,2,2.95
+ANS_213,PY_014,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,self is written in instance method definitions so the method can work with the current instance.,4,4,5,3,4.05
+ANS_214,PY_014,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,self refers to the class itself and is used mainly to access class-level attributes.,1,1,5,0,1.65
+ANS_215,PY_014,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,self is automatically a global variable available in every Python function.,1,1,5,0,1.65
+ANS_216,PY_014,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,self is a required Python keyword that cannot be replaced by another parameter name.,1,1,5,0,1.65
+ANS_217,PY_015,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Inheritance allows a class to derive attributes and behavior from another class, supporting reuse and specialization.",4,4,5,4,4.2
+ANS_218,PY_015,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A child class can inherit common functionality from a parent and then add its own features, which avoids repeating shared code.",4,5,5,4,4.5
+ANS_219,PY_015,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Inheritance lets a child class reuse and extend attributes or methods from a parent class.,5,5,5,4,4.85
+ANS_220,PY_015,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,A child class can inherit from a parent class.,3,4,5,2,3.55
+ANS_221,PY_015,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"Inheritance allows one class to use features from another class, but I am not sure how the child can change or extend those features.",3,2,5,2,2.95
+ANS_222,PY_015,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A child class can inherit behavior and then add or override behavior of its own.,4,3,5,4,3.9
+ANS_223,PY_015,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Inheritance means a parent class automatically receives methods from its child class.,1,2,5,1,2.1
+ANS_224,PY_015,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Inheritance prevents a child class from adding or changing any behavior inherited from its parent.,1,1,5,2,1.95
+ANS_225,PY_015,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Inheritance is mainly used to copy unrelated classes into one file and has no effect on code reuse.,1,1,5,1,1.8
+ANS_226,PY_016,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Method overriding occurs when a child class provides its own implementation of a method inherited from its parent.,4,5,5,4,4.5
+ANS_227,PY_016,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"If a parent has speak() and a child defines its own speak(), the child's version overrides the inherited implementation for that child object.",4,4,5,4,4.2
+ANS_228,PY_016,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Overriding lets a subclass replace an inherited method with behavior that is specific to the subclass.,4,4,5,4,4.2
+ANS_229,PY_016,3.0,4.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.7,A child class can define a method with the same name as one in its parent.,3,2,5,2,2.95
+ANS_230,PY_016,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Method overriding is when a subclass has a method with the same name as one in its parent, but I am not sure how Python chooses between them.",3,2,5,2,2.95
+ANS_231,PY_016,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,Method overriding lets different classes provide different implementations of the same method.,3,2,5,2,2.95
+ANS_232,PY_016,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Method overriding means changing a method's name in the child class so that it becomes unrelated to the parent method.,1,1,5,1,1.8
+ANS_233,PY_016,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Overriding occurs only when two methods have different names but perform similar tasks.,0,0,5,0,1.0
+ANS_234,PY_016,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A parent class always overrides the implementation provided by its child class.,1,0,5,1,1.5
+ANS_235,PY_017,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Instance methods operate on instances, class methods receive the class, and static methods do not automatically receive an instance or class reference.",5,5,5,4,4.85
+ANS_236,PY_017,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A class method receives cls and can work with class-level state, a static method receives no automatic instance or class reference, and an instance method receives self.",5,5,5,5,5.0
+ANS_237,PY_017,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Instance methods operate on an object through self, class methods operate on the class through cls, and static methods do not receive either automatically.",5,5,5,5,5.0
+ANS_238,PY_017,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,Instance methods operate on a particular object.,3,2,5,2,2.95
+ANS_239,PY_017,2.0,2.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",2.2499999999999996,"Instance and class methods work differently, and static methods are another option, but I am not confident about which arguments Python supplies automatically.",3,3,5,2,3.25
+ANS_240,PY_017,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,Static methods do not automatically receive self or cls and are useful for functions logically grouped inside a class.,4,4,5,3,4.05
+ANS_241,PY_017,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"Instance, class, and static methods all automatically receive self and can directly access any instance.",1,1,5,1,1.8
+ANS_242,PY_017,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"A class method uses self, while an instance method uses cls and a static method must use both.",1,2,5,2,2.25
+ANS_243,PY_017,1.0,2.0,4.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",1.9,Static methods cannot be called through a class and always require an object instance.,1,1,5,0,1.65
+ANS_244,PY_018,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Encapsulation keeps data and the operations on that data together while controlling access to internal state. In Python, it is commonly supported with naming conventions, name mangling, and properties.",4,4,5,4,4.2
+ANS_245,PY_018,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Python does not enforce private fields in the same way as some languages, but naming conventions, name mangling, and properties are commonly used to control access.",4,4,5,4,4.2
+ANS_246,PY_018,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,Encapsulation means keeping data and the operations on it together and controlling access; Python commonly uses conventions and properties for this.,4,4,5,4,4.2
+ANS_247,PY_018,3.0,2.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.0999999999999996,Encapsulation combines data and behavior inside a class.,3,2,5,2,2.95
+ANS_248,PY_018,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Encapsulation means keeping related data and behavior together and limiting direct access, but I am not sure which Python features are normally used for it.",3,2,5,2,2.95
+ANS_249,PY_018,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,Properties can be used to control how attributes are accessed or modified.,3,2,4,2,2.75
+ANS_250,PY_018,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Encapsulation means making every class attribute completely inaccessible from outside the class.,1,1,5,0,1.65
+ANS_251,PY_018,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,"A single underscore creates a compiler-enforced private variable, while a double underscore has no special behavior.",0,0,4,0,0.8
+ANS_252,PY_018,2.0,2.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.4499999999999997,Python automatically prevents all external access to attributes marked with a single underscore.,0,0,5,0,1.0
+ANS_253,PY_019,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"super() provides access to methods or attributes from the next class in the method resolution order, commonly used to invoke inherited implementations.",5,5,5,5,5.0
+ANS_254,PY_019,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"super() lets a subclass call an inherited implementation without hard-coding the parent class name, and it is especially useful in cooperative inheritance.",5,5,5,5,5.0
+ANS_255,PY_019,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"super() provides access to behavior from a parent class according to the method resolution order, especially in inherited methods.",5,5,5,5,5.0
+ANS_256,PY_019,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,super() is commonly used with inheritance.,3,4,5,2,3.55
+ANS_257,PY_019,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"super() can be used in a child class to access inherited behavior, but I am not sure how it behaves when there are several parent classes.",3,4,5,2,3.55
+ANS_258,PY_019,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"super() follows Python's method resolution order, but I am not sure how that relates to calling an inherited method.",3,4,5,2,3.55
+ANS_259,PY_019,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,super() always refers directly to the parent class and ignores Python's method resolution order.,1,1,5,0,1.65
+ANS_260,PY_019,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,super() creates a new parent-class object rather than accessing an inherited implementation.,1,2,5,0,1.95
+ANS_261,PY_019,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,super() can only be used in classes with exactly one parent.,1,1,5,0,1.65
+ANS_262,PY_020,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"Multiple inheritance allows a class to inherit from multiple base classes, while Python's method resolution order determines the order in which classes are searched for methods.",4,4,5,4,4.2
+ANS_263,PY_020,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"If class C inherits from A and B, Python calculates an MRO so method lookup follows a consistent order when both parents provide the same method.",4,4,5,4,4.2
+ANS_264,PY_020,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Multiple inheritance lets a class inherit from more than one base class, and Python uses method resolution order to determine which implementation is searched first.",4,4,5,5,4.35
+ANS_265,PY_020,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,A class in Python can inherit from more than one base class.,3,2,5,2,2.95
+ANS_266,PY_020,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Multiple inheritance allows more than one parent class, and Python has an order for searching them, but I do not remember the details of that order.",3,2,5,2,2.95
+ANS_267,PY_020,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"MRO helps decide which class Python searches first when methods conflict in multiple inheritance, but I do not remember how the MRO is constructed.",3,4,5,2,3.55
+ANS_268,PY_020,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"Multiple inheritance allows only one base class to provide methods, and Python chooses the first method alphabetically.",1,1,5,0,1.65
+ANS_269,PY_020,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Python resolves multiple inheritance by randomly choosing one parent when two parents define the same method.,1,1,5,0,1.65
+ANS_270,PY_020,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,MRO is only used for importing modules and does not affect method lookup in inherited classes.,1,1,5,0,1.65
+ANS_271,PY_021,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Local names are tied to a function call, global names live at module level, and nonlocal refers to a binding in an enclosing function scope.",4,5,5,4,4.5
+ANS_272,PY_021,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A local variable is normally available inside its function, a global is at module scope, and nonlocal lets a nested function modify a variable from an enclosing function.",5,5,5,5,5.0
+ANS_273,PY_021,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The key distinction is scope: local variables belong to the current function, global variables belong to the module, and nonlocal targets an enclosing function variable.",5,5,5,5,5.0
+ANS_274,PY_021,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Local variables belong to the current function.,3,2,5,2,2.95
+ANS_275,PY_021,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Local variables are associated with a function and global variables with the module, but I am not fully sure how nonlocal differs from global.",3,4,5,2,3.55
+ANS_276,PY_021,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,The nonlocal keyword lets a nested function refer to a variable in an enclosing function scope.,3,3,5,2,3.25
+ANS_277,PY_021,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,"Global variables exist only inside the current function, while local variables are shared across the whole module.",1,1,5,0,1.65
+ANS_278,PY_021,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,nonlocal creates a new global variable that can be accessed by every function in the program.,1,2,5,0,1.95
+ANS_279,PY_021,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"LEGB means Local, External, Global, Built-in and Python always searches global scope first.",1,1,5,0,1.65
+ANS_280,PY_022,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A closure occurs when an inner function keeps using a value from an outer function even after the outer function has returned.,4,4,5,4,4.2
+ANS_281,PY_022,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For example, an inner function can remember a value such as a counter from the outer function even after the outer call has finished.",4,4,4,4,4.0
+ANS_282,PY_022,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"When a nested function captures a variable from its enclosing function, that retained reference forms a closure that can outlive the outer call.",4,4,5,5,4.35
+ANS_283,PY_022,2.0,2.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.4499999999999997,A closure can contain a nested function.,3,2,5,2,2.95
+ANS_284,PY_022,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A closure is created when a nested function uses something from an outer function, but I am not sure exactly how that value remains available later.",3,2,5,2,2.95
+ANS_285,PY_022,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A closure can preserve access to enclosing variables even after the outer function has finished.,4,2,5,3,3.45
+ANS_286,PY_022,2.0,1.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 1,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",1.95,A closure is simply any function that accepts another function as an argument.,1,1,5,0,1.65
+ANS_287,PY_022,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A closure destroys variables from its enclosing function as soon as that function returns.,1,1,5,1,1.8
+ANS_288,PY_022,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Closures can only access global variables and cannot retain state from an enclosing function.,1,1,5,2,1.95
+ANS_289,PY_023,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,An iterator is an object that produces values one at a time and follows Python's iteration protocol using __iter__() and __next__().,5,5,5,4,4.85
+ANS_290,PY_023,3.0,4.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.7,"An iterator is an object that produces the next item when next() is called; internally, __next__() supplies the value and __iter__() returns an iterator.",5,5,5,4,4.85
+ANS_291,PY_023,3.0,4.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.7,"An iterator produces one item at a time using __next__(), while __iter__() returns an iterator and StopIteration signals that iteration is finished.",5,5,5,5,5.0
+ANS_292,PY_023,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,An iterator produces values one at a time.,3,2,5,2,2.95
+ANS_293,PY_023,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"An iterator gives values one by one and uses next(), but I am not sure when __iter__() is called or what happens at the end.",3,3,5,2,3.25
+ANS_294,PY_023,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"An iterator uses __next__() to produce values and eventually raises StopIteration, but I am not sure what __iter__() should return.",3,4,5,2,3.55
+ANS_295,PY_023,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,An iterator stores all values in memory before iteration begins and does not use __next__().,1,1,5,0,1.65
+ANS_296,PY_023,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,__iter__() returns the next value and __next__() creates a new iterator.,1,2,5,1,2.1
+ANS_297,PY_023,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,An iterator signals the end by returning None rather than raising StopIteration.,1,1,5,1,1.8
+ANS_298,PY_024,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A generator is a function that produces values lazily using yield, preserving its execution state between iterations.",4,5,5,5,4.65
+ANS_299,PY_024,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"Unlike a normal function that usually returns once, a generator can pause at yield and continue later from the same execution state.",4,5,5,4,4.5
+ANS_300,PY_024,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A generator is a function that uses yield to produce values lazily, preserving its state between produced values.",4,5,5,5,4.65
+ANS_301,PY_024,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,A generator produces values lazily.,3,2,5,2,2.95
+ANS_302,PY_024,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"A generator is a function that can produce values one at a time, but I have not explained how it differs internally from an ordinary function.",3,2,5,2,2.95
+ANS_303,PY_024,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"A generator keeps its execution state between yields, but I am not completely sure how that makes its evaluation lazy.",3,3,5,2,3.25
+ANS_304,PY_024,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A generator immediately creates and stores the entire result in a list when the function is called.,1,1,5,0,1.65
+ANS_305,PY_024,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Generators use return instead of yield and cannot preserve their execution state.,1,1,5,1,1.8
+ANS_306,PY_024,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,A generator must calculate all its values before the first value can be requested.,1,1,5,0,1.65
+ANS_307,PY_025,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A decorator is a callable that modifies or extends the behavior of another function or class without changing its source code directly.,4,4,5,5,4.35
+ANS_308,PY_025,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,A decorator can be used to add behavior such as logging around a function by passing the original function through a wrapper.,4,4,5,4,4.2
+ANS_309,PY_025,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A decorator takes a function or class and wraps it to add or modify behavior without changing the original definition directly.,4,4,5,4,4.2
+ANS_310,PY_025,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,A decorator can wrap a function to add behavior.,3,2,5,2,2.95
+ANS_311,PY_025,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"A decorator is something placed around a function to add behavior, but I am not sure how the original function is passed to the decorator.",3,2,5,2,2.95
+ANS_312,PY_025,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Decorators can add behavior around a function without editing its original body, but I am not sure how the wrapping mechanism works.",3,2,5,2,2.95
+ANS_313,PY_025,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,A decorator permanently rewrites the original function's source code before the program runs.,1,1,5,0,1.65
+ANS_314,PY_025,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Decorators can only be applied to classes and cannot wrap functions.,1,1,5,0,1.65
+ANS_315,PY_025,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,The @ syntax creates a copy of the decorated function without adding or changing behavior.,1,1,5,0,1.65
+ANS_316,PY_026,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"An iterable can provide an iterator through __iter__(), while an iterator maintains iteration state and provides values through __next__().",5,5,5,5,5.0
+ANS_317,PY_026,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,"A list is iterable because I can obtain an iterator from it, but the iterator itself keeps track of where it currently is.",5,5,5,4,4.85
+ANS_318,PY_026,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"An iterable can provide an iterator, while an iterator itself keeps iteration state and implements __next__().",5,5,5,5,5.0
+ANS_319,PY_026,2.0,2.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",2.2499999999999996,A list is an iterable that can be used in a for loop.,4,4,5,2,3.9
+ANS_320,PY_026,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"An iterable is something that can be looped over, while an iterator gives the values, but I have not explained the protocol that separates them.",3,4,5,2,3.55
+ANS_321,PY_026,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"iter() can obtain an iterator from an iterable, and the iterator remembers its current position, but I am not sure what protocol methods are involved.",3,4,5,2,3.55
+ANS_322,PY_026,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Every iterable is already an iterator and therefore always implements __next__().,1,2,5,1,2.1
+ANS_323,PY_026,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"An iterable can be used only once, while an iterator can always be restarted from the beginning.",1,2,5,0,1.95
+ANS_324,PY_026,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,iter() converts an iterator into a list rather than returning an iterator.,1,2,5,1,2.1
+ANS_325,PY_027,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Python uses try and except to handle exceptions, else for code that runs when no exception occurs, and finally for cleanup that should execute regardless of success or failure.",5,5,5,5,5.0
+ANS_326,PY_027,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"If code inside try raises an exception, Python looks for a matching except; else is used when no exception occurs, and finally is used for cleanup.",5,5,5,5,5.0
+ANS_327,PY_027,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"try contains code that may fail, except handles an exception, else runs when no exception occurs, and finally runs whether an exception occurs or not.",5,5,5,5,5.0
+ANS_328,PY_027,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,The try block contains code that may raise an exception.,3,3,5,2,3.25
+ANS_329,PY_027,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"try and except handle errors and finally is related to cleanup, but I am not sure when else executes.",3,4,5,2,3.55
+ANS_330,PY_027,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"The finally block is normally used for cleanup and runs after the try/except processing, but I am not sure about all of its exception behavior.",3,4,5,2,3.55
+ANS_331,PY_027,1.0,2.0,4.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",1.9,"The except block always runs first, while try runs only when an exception has already occurred.",1,1,5,0,1.65
+ANS_332,PY_027,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,finally executes only when an exception occurs and is skipped after successful execution.,1,1,5,0,1.65
+ANS_333,PY_027,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,else runs when an exception is raised and is used to handle the error.,1,1,5,1,1.8
+ANS_334,PY_028,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Raising an exception signals an error condition, while handling an exception catches and responds to that error.",4,4,5,4,4.2
+ANS_335,PY_028,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For example, a function can use raise ValueError(...) to report invalid input, while a caller can use except ValueError to handle that problem.",4,4,5,4,4.2
+ANS_336,PY_028,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"raise is used to signal an exception, while exception handling catches that exception and decides how the program should respond.",5,5,5,4,4.85
+ANS_337,PY_028,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,The raise statement can explicitly trigger an exception.,3,2,5,2,2.95
+ANS_338,PY_028,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Raising an exception reports a problem, while handling an exception responds to it, but I am not sure how an uncaught exception moves through the program.",3,2,5,2,2.95
+ANS_339,PY_028,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"If an exception is not handled where it occurs, it can propagate to callers, but I am not sure how Python searches for a matching handler.",3,2,5,2,2.95
+ANS_340,PY_028,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,"raise catches an exception, while except creates and throws a new exception automatically.",1,1,5,1,1.8
+ANS_341,PY_028,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,An unhandled exception is silently ignored and the program always continues from the next statement.,0,0,5,0,1.0
+ANS_342,PY_028,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,Exception handling means preventing exceptions from ever being raised in the first place.,1,2,5,1,2.1
+ANS_343,PY_029,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Python uses open() for file access, and the with statement is recommended because it automatically closes the file.",4,5,5,4,4.5
+ANS_344,PY_029,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"I would normally use with open(path, 'r') as f: so the file is closed automatically when the block finishes.",4,5,5,4,4.5
+ANS_345,PY_029,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Using open() with a with statement is the usual safe approach because the file is closed automatically after the block.,5,5,5,4,4.85
+ANS_346,PY_029,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"open() is used to access a file, and using it with a with statement helps close the file, but I am not sure about the different read and write modes.",3,4,5,2,3.55
+ANS_347,PY_029,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Files can be opened for reading or writing, and using with is safer, but I am not sure about the different modes.",3,4,5,2,3.55
+ANS_348,PY_029,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,"File modes such as r, w, and a select different kinds of file access, but I am not sure which mode is safest for each situation.",3,2,5,2,2.95
+ANS_349,PY_029,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,open() automatically closes every file immediately after the first read or write operation.,1,1,5,1,1.8
+ANS_350,PY_029,1.0,1.0,2.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 2,
+  ""completeness"": 1
+}",1.1999999999999997,"The w mode always appends data without deleting existing contents, while a mode overwrites the file.",1,1,5,0,1.65
+ANS_351,PY_029,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,The with statement is unnecessary for files because Python never needs to release file resources.,1,1,5,1,1.8
+ANS_352,PY_030,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A context manager controls setup and cleanup around a block of code, and the with statement uses its context management protocol.",4,5,5,4,4.5
+ANS_353,PY_030,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A context manager supplies __enter__() and __exit__() behavior so a resource can be acquired and then reliably released around a with block.,4,5,5,4,4.5
+ANS_354,PY_030,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A context manager defines setup and cleanup behavior for a resource, and with uses that protocol to ensure cleanup.",5,5,5,4,4.85
+ANS_355,PY_030,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,A context manager controls setup and cleanup around a block of code.,3,2,5,2,2.95
+ANS_356,PY_030,2.0,2.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",2.2499999999999996,"A context manager is used with with to manage a resource, but I do not remember exactly what happens when entering and leaving the block.",3,4,5,2,3.55
+ANS_357,PY_030,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"__enter__() and __exit__() are involved when a context manager is used with with, but I am not sure exactly which one performs setup and which performs cleanup.",3,4,5,2,3.55
+ANS_358,PY_030,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,"A context manager is only a special type of loop, and with is used to repeat a block of code.",1,2,5,0,1.95
+ANS_359,PY_030,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,__exit__ performs setup before the with block and __enter__ performs cleanup afterward.,1,1,5,1,1.8
+ANS_360,PY_030,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,The with statement prevents exceptions from occurring inside the managed block.,1,1,5,0,1.65
+ANS_361,PY_031,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A module is a Python file containing code, while a package organizes related modules into a directory structure.",5,5,5,5,5.0
+ANS_362,PY_031,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A module is an importable unit such as a .py file, while a package is used to organize related modules into a larger namespace.",5,5,5,5,5.0
+ANS_363,PY_031,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A module is generally a Python file containing code, while a package is a directory structure used to organize related modules.",5,5,5,5,5.0
+ANS_364,PY_031,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,A module is commonly a Python file containing code.,3,2,5,2,2.95
+ANS_365,PY_031,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A module is a piece of Python code and a package contains related code, but I am not sure where the boundary between them is.",3,4,5,2,3.55
+ANS_366,PY_031,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Modules and packages can both be imported, and packages are useful for organizing related modules, but I am not sure how Python identifies the package structure.",3,4,5,2,3.55
+ANS_367,PY_031,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"A module is always a directory containing multiple packages, while a package is a single .py file.",1,2,5,2,2.25
+ANS_368,PY_031,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Packages cannot contain modules and are used only to store configuration files.,1,2,5,1,2.1
+ANS_369,PY_031,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Modules and packages are identical concepts and Python does not distinguish between them.,1,2,5,1,2.1
+ANS_370,PY_032,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"import module binds the module name in the local namespace, while from module import name directly binds a selected name.",4,5,5,4,4.5
+ANS_371,PY_032,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"With import math I would write math.sqrt(16), while from math import sqrt lets me call sqrt(16) directly.",4,5,5,4,4.5
+ANS_372,PY_032,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"import module keeps the module name as the access path, while from module import name brings the selected name directly into the current namespace.",5,5,5,4,4.85
+ANS_373,PY_032,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,import module lets me refer to names through the module name.,3,4,5,2,3.55
+ANS_374,PY_032,2.0,2.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",2.2499999999999996,"import and from ... import both get names from another module, but I am not fully clear about how the names are referenced afterward.",3,4,5,2,3.55
+ANS_375,PY_032,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"With import module I normally use module.name, while from module import name gives direct access to the selected name, but I am not sure about namespace differences in larger programs.",3,4,5,2,3.55
+ANS_376,PY_032,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"import module copies every name from the module into the local namespace, while from module import name imports the whole module.",1,2,5,0,1.95
+ANS_377,PY_032,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Both statements require module.name syntax because neither one binds a selected name directly.,0,0,5,0,1.0
+ANS_378,PY_032,1.0,2.0,4.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.05,"from module import name can only be used with built-in modules, not user-created modules.",1,2,5,0,1.95
+ANS_379,PY_033,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Duck typing focuses on whether an object supports the required behavior rather than requiring it to belong to a specific type or class.,4,5,5,4,4.5
+ANS_380,PY_033,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For example, a function may accept any object that provides a read() method instead of requiring the object to belong to a specific class.",4,4,4,4,4.0
+ANS_381,PY_033,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,Duck typing focuses on whether an object supports the operations needed by the code rather than requiring a particular declared type.,4,4,5,4,4.2
+ANS_382,PY_033,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,Duck typing focuses on what an object can do rather than its explicit type.,3,2,5,2,2.95
+ANS_383,PY_033,5.0,4.0,5.0,3.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.4,"Duck typing means an object's supported behavior matters more than its declared type, but I cannot give a precise example.",4,4,5,2,3.9
+ANS_384,PY_033,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Different object types can work with the same code when they provide the required behavior, but I am not sure how this differs from checking an object's type explicitly.",3,2,5,2,2.95
+ANS_385,PY_033,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Duck typing requires every object to inherit from a common parent class before it can be used.,1,1,5,0,1.65
+ANS_386,PY_033,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Duck typing means Python checks the exact class name before allowing a method call.,1,1,5,0,1.65
+ANS_387,PY_033,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Duck typing is a form of static typing where object behavior is ignored.,1,2,5,0,1.95
+ANS_388,PY_034,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"In a GIL-enabled CPython build, the Global Interpreter Lock allows only one thread at a time to execute Python bytecode within a process, which can limit CPU-bound multithreading; modern CPython also has free-threaded builds where the GIL can be disabled.",5,5,5,4,4.85
+ANS_389,PY_034,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The GIL can prevent multiple threads from executing Python bytecode simultaneously in a standard GIL-enabled CPython build, which matters mainly for CPU-bound Python code.",4,5,5,4,4.5
+ANS_390,PY_034,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"In CPython, the GIL has traditionally allowed only one thread to execute Python bytecode at a time in a process, affecting CPU-bound threading; modern CPython also has free-threaded builds where the GIL can be disabled.",4,5,5,4,4.5
+ANS_391,PY_034,2.0,1.0,3.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.75,The GIL is associated with CPython.,3,3,5,2,3.25
+ANS_392,PY_034,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"The GIL affects threads in CPython and can matter for CPU-heavy programs, but I am not sure how it differs from ordinary thread scheduling.",3,4,5,2,3.55
+ANS_393,PY_034,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"The GIL can make CPU-bound multithreading less effective, but I am not sure how threads behave for I/O-bound work.",3,3,5,2,3.25
+ANS_394,PY_034,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,The GIL allows all Python threads to execute Python bytecode simultaneously on different CPU cores within one CPython process.,1,2,5,1,2.1
+ANS_395,PY_034,2.0,3.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.8999999999999995,The GIL mainly prevents I/O-bound programs from using threads and has no connection to CPU-bound work.,1,1,5,0,1.65
+ANS_396,PY_034,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,The GIL is a database lock used to protect Python files from being accessed by multiple processes.,1,1,5,0,1.65
+ANS_397,PY_035,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Multithreading uses multiple threads within a process, while multiprocessing uses multiple processes; the choice depends on workload and Python implementation constraints.",4,5,5,4,4.5
+ANS_398,PY_035,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Threads are lighter and share memory inside one process, while processes are isolated and can achieve CPU parallelism without sharing the same Python interpreter state.",4,4,5,4,4.2
+ANS_399,PY_035,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Multithreading uses multiple threads within one process and shares memory, while multiprocessing uses separate processes with separate memory spaces.",4,5,5,4,4.5
+ANS_400,PY_035,4.0,5.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.35,"Multithreading uses multiple threads in one process and multiprocessing uses separate processes, but I am not fully sure when one is preferable for I/O-bound versus CPU-bound work.",3,4,5,2,3.55
+ANS_401,PY_035,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Multithreading uses threads and multiprocessing uses processes, but I am not sure why processes can be better for CPU-heavy work.",3,4,5,2,3.55
+ANS_402,PY_035,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Threads are often useful for I/O-bound work and processes can provide CPU parallelism, but I am not sure how memory sharing differs between them.",3,2,5,2,2.95
+ANS_403,PY_035,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Multithreading always creates separate memory spaces, while multiprocessing makes all variables automatically shared.",1,2,5,0,1.95
+ANS_404,PY_035,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"Multiprocessing is mainly useful for lightweight I/O tasks, while threads are required for CPU parallelism.",1,1,5,0,1.65
+ANS_405,PY_035,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Threads and processes have identical memory and scheduling behavior; the choice does not depend on workload.,1,0,4,1,1.3
+ANS_406,PY_036,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"In CPython, objects are primarily tracked with reference counting, while the cyclic garbage collector finds unreachable reference cycles that reference counting alone cannot reclaim.",4,4,5,5,4.35
+ANS_407,PY_036,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Python handles object lifetime automatically; in CPython, reference counts help release objects and a separate cyclic GC deals with groups of objects that reference one another.",4,4,5,4,4.2
+ANS_408,PY_036,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,Python manages objects through its memory-management system; CPython uses reference counting and also has cyclic garbage collection for reference cycles.,4,5,5,4,4.5
+ANS_409,PY_036,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,CPython uses reference counting as an important part of its memory management.,3,3,5,2,3.25
+ANS_410,PY_036,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"Python automatically manages memory and has garbage collection, but I am not clear about the difference between reference counting and cyclic garbage collection.",4,3,5,2,3.6
+ANS_411,PY_036,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Cyclic garbage collection helps with reference cycles, but I am not sure why reference counting alone cannot reclaim those objects.",3,3,5,2,3.25
+ANS_412,PY_036,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,"Python relies only on manual memory management, so programmers must explicitly free every object.",1,1,5,0,1.65
+ANS_413,PY_036,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Reference counting can always reclaim every unreachable object, so cyclic garbage collection is unnecessary.",1,1,5,1,1.8
+ANS_414,PY_036,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Garbage collection immediately releases every object as soon as any reference to it disappears.,1,1,5,0,1.65
+ANS_415,PY_037,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A set stores unique elements, while a dictionary stores key-value pairs with unique keys.",5,5,5,4,4.85
+ANS_416,PY_037,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,"A set answers membership questions over unique values, while a dictionary associates each key with a corresponding value.",5,5,5,4,4.85
+ANS_417,PY_037,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A set stores unique values, whereas a dictionary stores key-value pairs and uses its keys for lookup.",5,5,5,5,5.0
+ANS_418,PY_037,4.0,5.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.35,"A set stores unique values and a dictionary stores key-value pairs, but I am not sure about the differences in how their lookups are implemented.",3,4,5,2,3.55
+ANS_419,PY_037,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"A set is useful for testing membership among unique elements, while a dictionary associates keys with values; I am not sure about the implementation details.",3,4,5,2,3.55
+ANS_420,PY_037,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Sets and dictionaries both use hashing ideas, but a set stores elements while a dictionary stores key-value pairs; I am not sure about their exact lookup behavior.",3,4,5,2,3.55
+ANS_421,PY_037,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"A set maps keys to values, while a dictionary stores only unique values without keys.",1,2,5,2,2.25
+ANS_422,PY_037,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,"Sets allow duplicate elements, while dictionaries require duplicate keys to store the same value multiple times.",1,2,5,2,2.25
+ANS_423,PY_037,1.0,2.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.7,Dictionary keys do not need to be hashable because dictionaries search keys sequentially.,1,1,5,0,1.65
+ANS_424,PY_038,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Dictionary lookup is average-case O(1) because dictionaries use hash-based indexing, although worst-case behavior can degrade due to collisions.",4,5,5,4,4.5
+ANS_425,PY_038,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"Hashing lets Python locate a dictionary key without scanning every entry, giving average O(1) lookup under normal conditions.",4,5,5,4,4.5
+ANS_426,PY_038,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Dictionary lookup is average-case O(1) because hashing is used to locate keys, although collisions can make individual operations slower.",4,5,5,4,4.5
+ANS_427,PY_038,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Dictionary lookup is usually O(1) on average because hashing is involved, but I am not sure why hashing gives that average-case complexity.",3,4,5,2,3.55
+ANS_428,PY_038,4.0,3.0,5.0,2.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.5999999999999996,"Dictionary lookup is usually O(1), but I only know that hashing is involved and cannot explain the reason in detail.",3,4,5,2,3.55
+ANS_429,PY_038,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Dictionary lookup is usually O(1) on average and collisions can affect performance, but I am not sure why hashing gives constant-time average behavior.",3,4,5,2,3.55
+ANS_430,PY_038,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Dictionary lookup is always O(n) because Python checks every key sequentially.,1,1,5,0,1.65
+ANS_431,PY_038,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"Hashing guarantees O(1) lookup in every possible case, including all collision-heavy situations.",1,1,5,0,1.65
+ANS_432,PY_038,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Dictionary lookup is O(log n) because Python sorts all keys before searching.,1,1,5,0,1.65
+ANS_433,PY_039,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,A common approach is to maintain a set of seen elements while iterating through the list and append an element only when it has not been seen before.,4,4,5,5,4.35
+ANS_434,PY_039,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"For example, [3, 1, 3, 2] can become [3, 1, 2] by tracking which values have already been seen while scanning from left to right.",4,4,4,4,4.0
+ANS_435,PY_039,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A common order-preserving approach is to keep a set of values already seen and append each value to a result only the first time it appears.,4,4,4,4,4.0
+ANS_436,PY_039,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,A set can be used to keep track of values that have already appeared.,3,2,4,2,2.75
+ANS_437,PY_039,3.0,2.0,4.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.75,"I can use a set to detect duplicates while going through a list, but I am not sure how to keep the elements in their original order.",3,2,5,2,2.95
+ANS_438,PY_039,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"When a value is not already in the seen set, it can be added to the result and marked as seen, but I am not describing the complete process for preserving order.",3,2,5,2,2.95
+ANS_439,PY_039,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Converting a list to a set is the only reliable way to preserve duplicates and their original order.,1,0,5,1,1.5
+ANS_440,PY_039,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,The best approach is to sort the list first and then remove repeated adjacent values.,0,0,5,0,1.0
+ANS_441,PY_039,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Duplicate removal while preserving order requires reversing the list before checking each element.,1,1,5,0,1.65
+ANS_442,PY_040,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"list.sort() sorts a list in place and returns None, while sorted() returns a new sorted list and can accept any iterable.",5,5,5,5,5.0
+ANS_443,PY_040,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,"If I need to modify the existing list, I use sort(); if I want a separate sorted result, I use sorted().",4,5,5,4,4.5
+ANS_444,PY_040,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The key difference is that list.sort() mutates the existing list, whereas sorted() leaves the original unchanged and returns a sorted result.",5,5,5,5,5.0
+ANS_445,PY_040,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,sort() sorts a list in place.,3,4,5,2,3.55
+ANS_446,PY_040,2.0,2.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.4499999999999997,"sort() and sorted() both arrange values, but I am not sure which one changes the existing list and which one creates another result.",3,3,5,2,3.25
+ANS_447,PY_040,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,"sort() returns None after changing a list, while sorted() returns a sorted list and can accept an iterable, but I am not sure how the original object is affected in every case.",3,3,5,3,3.4
+ANS_448,PY_040,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,"sort() always creates a new list, while sorted() changes the original list in place.",1,2,5,1,2.1
+ANS_449,PY_040,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"sorted() works only with lists, while sort() can be called directly on any iterable.",1,1,5,1,1.8
+ANS_450,PY_040,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Both sort() and sorted() always return the sorted list and leave the original list unchanged.,1,1,5,2,1.95
+ANS_451,PY_041,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"/ performs true division, // performs floor division, and % returns the remainder.",5,5,5,5,5.0
+ANS_452,PY_041,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,"For positive values, / produces a possibly fractional quotient, // gives the floor-division result, and % gives the remainder.",4,5,5,4,4.5
+ANS_453,PY_041,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The single slash operator gives ordinary division, double slash gives the floor of the quotient, and percent gives the remainder from division.",4,4,5,4,4.2
+ANS_454,PY_041,2.0,1.0,3.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.75,"The /, //, and % operators are all related to division, but I am not completely sure how their results differ.",3,4,5,2,3.55
+ANS_455,PY_041,2.0,2.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.4499999999999997,"These operators are all connected to division, but I am not completely sure how // differs from / and %.",3,4,5,2,3.55
+ANS_456,PY_041,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"The % operator gives a remainder and // gives a floor-division result, but I am not fully sure how / differs from both.",3,4,5,2,3.55
+ANS_457,PY_041,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"/ performs floor division, // returns the remainder, and % performs normal division.",1,2,5,2,2.25
+ANS_458,PY_041,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,// always rounds toward zero rather than toward negative infinity.,1,1,5,0,1.65
+ANS_459,PY_041,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,% returns a decimal quotient rather than the remainder of a division.,1,1,5,0,1.65
+ANS_460,PY_042,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"pass is an intentional no-op, break terminates the nearest loop, and continue abandons the current iteration so the loop can proceed with the next one.",5,5,5,4,4.85
+ANS_461,PY_042,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,"Inside a loop, pass leaves execution in place, continue moves to the next iteration, and break exits the loop completely.",5,5,5,4,4.85
+ANS_462,PY_042,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"pass is used when syntactically valid code is needed but no action should occur; break stops the loop, whereas continue skips to its next iteration.",5,5,5,4,4.85
+ANS_463,PY_042,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"pass does nothing, while break and continue affect loop execution, but I am not fully clear on the exact difference between break and continue.",3,4,5,2,3.55
+ANS_464,PY_042,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"pass does not perform an operation and break stops a loop, while continue changes the loop flow, but I am not fully clear on the exact difference.",3,4,5,2,3.55
+ANS_465,PY_042,3.0,2.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.0999999999999996,"continue skips the rest of the current loop iteration, but I am not sure how pass and break differ from it.",3,4,5,2,3.55
+ANS_466,PY_042,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,"pass exits the loop, break skips one iteration, and continue does nothing.",1,2,5,1,2.1
+ANS_467,PY_042,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,break skips the current iteration while continue terminates the entire loop.,1,1,5,1,1.8
+ANS_468,PY_042,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,pass can only be used inside loops and always causes the next iteration to be skipped.,1,1,5,1,1.8
+ANS_469,PY_043,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Recursion uses a function calling itself on smaller instances of a problem, while iteration uses loops. Recursion is useful for naturally recursive structures such as trees, and it requires a base case to stop.",5,5,5,5,5.0
+ANS_470,PY_043,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"Recursion can make a tree traversal natural because a function can solve a node and recursively solve its children, whereas iteration uses explicit loops or a stack.",4,5,5,4,4.5
+ANS_471,PY_043,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,"Recursion solves a problem through function calls to itself, while iteration uses loops; recursion is useful for naturally recursive structures such as trees.",4,5,5,4,4.5
+ANS_472,PY_043,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Recursion uses a function calling itself and iteration uses loops, but I am not sure when recursion is preferable or what trade-offs it has.",3,3,5,2,3.25
+ANS_473,PY_043,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Recursion means a function calls itself and iteration uses loops, but I am not sure when recursion is the better choice.",3,3,5,2,3.25
+ANS_474,PY_043,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Iteration uses loops, while recursion can be convenient for problems such as tree traversal, but I am not sure about the trade-offs between the two.",3,3,5,2,3.25
+ANS_475,PY_043,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Recursion never requires a base case because Python automatically stops repeated function calls.,1,1,5,0,1.65
+ANS_476,PY_043,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,"Iteration creates a new function call for every repetition, while recursion always uses less memory.",1,1,5,1,1.8
+ANS_477,PY_043,1.0,2.0,2.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 2,
+  ""completeness"": 1
+}",1.5,Recursive functions cannot be used for tree or divide-and-conquer problems because loops are required.,1,1,5,1,1.8
+ANS_478,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A deque is designed for efficient insertion and removal from both ends, while removing from the front of a list generally requires shifting elements.",4,5,5,4,4.5
+ANS_479,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For queue behavior, deque supports efficient removal from the left, whereas list.pop(0) has to shift the remaining elements.",4,5,5,4,4.5
+ANS_480,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"deque supports efficient insertion and removal at both ends, making it generally better than a list for queue operations that repeatedly remove from the front.",4,5,5,4,4.5
+ANS_481,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A deque supports efficient insertion and removal at both ends, while a list is efficient at the end but removing from the front with pop(0) requires shifting elements.",4,3,5,2,3.6
+ANS_482,PY_044,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A deque is another sequence structure that can be used as a queue, but I am not sure why it is more suitable than a list for removing from the front.",3,4,5,2,3.55
+ANS_483,PY_044,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"collections.deque is often a better choice than a list for queue-like operations, but I am not sure which end operations make it more efficient.",3,4,5,2,3.55
+ANS_484,PY_044,1.0,2.0,4.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.05,list.pop(0) is constant time because Python can move the first element without shifting the others.,1,1,5,0,1.65
+ANS_485,PY_044,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,deque is slower than a list for adding and removing elements from both ends.,1,1,5,0,1.65
+ANS_486,PY_044,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,A list is specifically optimized for queue operations and is generally preferred over deque for FIFO behavior.,1,2,5,0,1.95
+ANS_487,PY_045,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Type hints annotate expected types for variables, parameters, and return values, improving readability and enabling static analysis tools.",5,5,5,5,5.0
+ANS_488,PY_045,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Type hints such as def add(a: int, b: int) -> int communicate intended types and allow tools such as static type checkers to detect some mistakes.",5,5,5,4,4.85
+ANS_489,PY_045,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Type hints describe expected types for humans and static analysis tools, improving readability and tooling without normally enforcing types at runtime.",5,5,5,5,5.0
+ANS_490,PY_045,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Type hints describe expected types and can help tools, but I am not sure how they benefit Python programs during development.",3,2,5,2,2.95
+ANS_491,PY_045,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Type hints describe expected types and can help tools, but I am not sure whether Python itself enforces them during execution.",3,2,5,2,2.95
+ANS_492,PY_045,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"Type hints generally do not enforce types at runtime by themselves, but I am not sure what practical benefits static analysis provides.",3,4,5,2,3.55
+ANS_493,PY_045,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,Type hints force Python to reject every value whose type does not exactly match the annotation at runtime.,1,1,5,0,1.65
+ANS_494,PY_045,2.0,1.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.15,Type hints are required for Python functions to execute correctly.,1,1,5,0,1.65
+ANS_495,PY_045,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Static analysis tools ignore type hints because they are only comments for human readers.,1,2,5,1,2.1
+ANS_496,PY_046,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,A dataclass provides a convenient way to define classes primarily used for storing data while automatically generating methods such as __init__ and __repr__.,4,4,5,5,4.35
+ANS_497,PY_046,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,I would use a dataclass for a data-oriented object where automatically generated methods can reduce repetitive constructor and representation code.,4,4,5,5,4.35
+ANS_498,PY_046,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"A dataclass is a class decorated with @dataclass that can automatically provide methods such as an initializer and representation, reducing boilerplate for data-focused classes.",4,4,5,5,4.35
+ANS_499,PY_046,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A dataclass is useful for classes that mainly store data, but I am not sure which methods or behaviors the decorator provides automatically.",3,2,5,2,2.95
+ANS_500,PY_046,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,"A dataclass is a convenient way to define a class for storing data, but I am not sure which methods it creates automatically.",3,2,5,2,2.95
+ANS_501,PY_046,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"Dataclasses can reduce boilerplate for structured data objects and can generate methods such as __repr__, but I am not sure which methods are generated by default.",3,2,5,2,2.95
+ANS_502,PY_046,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,A dataclass is mainly designed for running database queries and cannot automatically generate class methods.,1,1,5,0,1.65
+ANS_503,PY_046,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,The @dataclass decorator prevents automatic creation of __init__ and repr methods.,1,1,5,0,1.65
+ANS_504,PY_046,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,Dataclasses are mandatory whenever a Python class contains more than one attribute.,1,1,5,0,1.65
+ANS_505,PY_047,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The application should process the file incrementally instead of loading the entire file into memory, using techniques such as iteration, generators, or chunked reads.",4,4,5,5,4.35
+ANS_506,PY_047,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Instead of calling read() on the entire file, I can iterate over the file or process chunks so only a smaller portion needs to be in memory at once.",4,4,5,4,4.2
+ANS_507,PY_047,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For very large files, process the data incrementally instead of loading everything into memory, using iteration, generators, or chunks where appropriate.",4,4,5,4,4.2
+ANS_508,PY_047,2.0,1.0,3.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.75,Loading a very large file all at once can use a lot of memory.,3,2,5,2,2.95
+ANS_509,PY_047,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"A large file can use too much memory if everything is loaded at once, so reading smaller pieces should help, but I have not considered the different approaches.",3,2,5,2,2.95
+ANS_510,PY_047,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"Generators or chunked reads can reduce memory use for large files, but I am not sure when one approach is preferable to the other.",3,2,5,2,2.95
+ANS_511,PY_047,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,The best approach is to load the entire file into a list first so Python can process it faster.,0,0,5,0,1.0
+ANS_512,PY_047,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Generators increase memory usage because they store every generated value before processing.,0,0,5,0,1.0
+ANS_513,PY_047,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Reading a huge file in one operation is preferable because chunked processing always duplicates the data.,0,0,5,0,1.0
+ANS_514,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"Because the workload is I/O-bound, concurrency can improve throughput by allowing other work to proceed while requests are waiting, using approaches such as asyncio or appropriate threading.",4,5,5,4,4.5
+ANS_515,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"If requests are independent, I could overlap their waiting time with asyncio or suitable threads rather than handling every request strictly one after another.",4,4,5,4,4.2
+ANS_516,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"For a program waiting on many API or database responses, I would consider concurrency such as asyncio or suitable threads so waiting periods can overlap.",4,4,5,4,4.2
+ANS_517,PY_048,4.0,3.0,5.0,2.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.5999999999999996,The workload is mainly I/O-bound because the program spends much of its time waiting for responses.,3,2,5,2,2.95
+ANS_518,PY_048,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,"For many requests, doing them concurrently may reduce waiting time, but I am not sure when to use asyncio instead of threads.",3,2,5,2,2.95
+ANS_519,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"asyncio or threading can improve throughput for suitable I/O workloads, but the appropriate choice depends on the libraries and execution model.",3,2,5,2,2.95
+ANS_520,PY_048,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"Because the workload is I/O-bound, multiprocessing should always be used instead of any form of concurrency.",1,2,5,0,1.95
+ANS_521,PY_048,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Adding more CPU-intensive calculations is the best way to reduce time spent waiting for network responses.,0,0,5,0,1.0
+ANS_522,PY_048,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,The program should perform requests sequentially so that each response is fully processed before another request starts.,0,0,5,0,1.0
+ANS_523,PY_049,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The developer should profile the program to locate the bottleneck, analyze the algorithm's complexity, and optimize the dominant operation rather than guessing.",4,5,5,4,4.5
+ANS_524,PY_049,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"I would first profile the function to find the slow operation, then check whether its algorithm has poor complexity before changing the implementation.",4,4,5,4,4.2
+ANS_525,PY_049,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"I would profile the function first, find the bottleneck, examine its algorithmic complexity, optimize the expensive operation, and benchmark the change.",4,5,5,4,4.5
+ANS_526,PY_049,5.0,4.0,5.0,3.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.4,The first step is to measure where the program is spending its time.,3,2,4,2,2.75
+ANS_527,PY_049,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,"I would look for the slow part of the function and optimize it, but I have not described how profiling and complexity analysis would identify the problem.",3,2,5,2,2.95
+ANS_528,PY_049,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"After finding the bottleneck, examining the algorithm and its time complexity can guide the optimization, but I would need more analysis to choose the exact fix.",3,3,5,2,3.25
+ANS_529,PY_049,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,The best way to fix the problem is to guess which function is slow and rewrite it without measuring performance.,0,0,5,0,1.0
+ANS_530,PY_049,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Profiling is unnecessary because input size cannot affect algorithmic complexity in Python.,1,1,5,0,1.65
+ANS_531,PY_049,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,Adding more print statements is sufficient to identify every performance bottleneck accurately.,1,1,5,0,1.65
+ANS_532,PY_050,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,"The choice should consider access patterns, time complexity, memory consumption, data volume, and whether data can be processed incrementally.",4,4,5,4,4.2
+ANS_533,PY_050,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"For a large dataset, I would consider whether I need fast membership, ordered access, or key lookup, then choose structures and processing methods that meet those needs without unnecessary memory copies.",4,4,5,4,4.2
+ANS_534,PY_050,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,"For millions of records, I would choose structures based on access patterns and complexity, control memory usage, process data incrementally, and avoid unnecessary copies.",4,4,5,4,4.2
+ANS_535,PY_050,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,Data structures should be chosen according to how the application needs to access and update data.,3,2,5,2,2.95
+ANS_536,PY_050,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,"With millions of records I would avoid unnecessary memory use and choose suitable structures, but I have not worked out which structure is best for each access pattern.",3,2,5,2,2.95
+ANS_537,PY_050,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,"Incremental processing such as generators or streaming can reduce memory usage, but the best approach depends on the operations required on the records.",3,2,5,2,2.95
+ANS_538,PY_050,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,The best data structure is always a list because lists are the most general-purpose Python collection.,0,0,5,0,1.0
+ANS_539,PY_050,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,Memory consumption and time complexity do not matter when processing millions of records because Python automatically optimizes them.,1,1,5,0,1.65
+ANS_540,PY_050,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,"For large datasets, loading everything into memory at once is preferable to streaming because it always improves performance.",0,0,4,0,0.8

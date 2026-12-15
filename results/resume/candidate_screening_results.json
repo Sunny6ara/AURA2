@@ -1,0 +1,46 @@
+[
+  {
+    "rank":1,
+    "candidate_id":"CAND_001",
+    "candidate_name":"KHUSHI",
+    "required_skills_score":75.0,
+    "preferred_skills_score":60.0,
+    "projects_evidence":100.0,
+    "experience_evidence":100.0,
+    "certifications_evidence":0.0,
+    "screening_score":73.25
+  },
+  {
+    "rank":2,
+    "candidate_id":"CAND_002",
+    "candidate_name":"ROHIT PARASHAR",
+    "required_skills_score":75.0,
+    "preferred_skills_score":80.0,
+    "projects_evidence":100.0,
+    "experience_evidence":0.0,
+    "certifications_evidence":100.0,
+    "screening_score":72.25
+  },
+  {
+    "rank":3,
+    "candidate_id":"CAND_004",
+    "candidate_name":"Rajat Sharma",
+    "required_skills_score":25.0,
+    "preferred_skills_score":20.0,
+    "projects_evidence":100.0,
+    "experience_evidence":0.0,
+    "certifications_evidence":100.0,
+    "screening_score":42.75
+  },
+  {
+    "rank":4,
+    "candidate_id":"CAND_003",
+    "candidate_name":"[ RESUME ]",
+    "required_skills_score":50.0,
+    "preferred_skills_score":20.0,
+    "projects_evidence":0.0,
+    "experience_evidence":0.0,
+    "certifications_evidence":100.0,
+    "screening_score":31.5
+  }
+]

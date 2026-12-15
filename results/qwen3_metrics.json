@@ -1,0 +1,11 @@
+{
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "dataset_size": 540,
+    "test_questions": 12,
+    "test_answers": 108,
+    "mae": 0.4819,
+    "pearson": 0.9008,
+    "spearman": 0.901,
+    "pearson_p_value": 3.361785249435343e-40,
+    "spearman_p_value": 3.0547611185107553e-40
+}

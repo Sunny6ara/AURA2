@@ -1,0 +1,25 @@
+# Python & ML runtime artifacts
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+backend/.pytest_cache/
+backend/aura.db
+backend/uploads/
+backend/vector_store/
+backend/.hf_cache/
+backend/.env
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env

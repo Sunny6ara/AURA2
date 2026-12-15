@@ -1,0 +1,5 @@
+rubric,MAE,Pearson,Spearman
+correctness,0.5037,0.9156,0.9015
+concept_coverage,0.65,0.8439,0.85
+relevance,0.2833,-0.0201,-0.0172
+completeness,0.7241,0.8866,0.8768

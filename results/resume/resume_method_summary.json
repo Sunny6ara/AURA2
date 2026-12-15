@@ -1,0 +1,26 @@
+[
+  {
+    "method":"Exact matching",
+    "top_rank":1,
+    "top_candidates":"ROHIT PARASHAR",
+    "mean_score":50.0
+  },
+  {
+    "method":"Semantic matching",
+    "top_rank":1,
+    "top_candidates":"KHUSHI, ROHIT PARASHAR",
+    "mean_score":58.34
+  },
+  {
+    "method":"Validated matching",
+    "top_rank":1,
+    "top_candidates":"KHUSHI, ROHIT PARASHAR",
+    "mean_score":55.56
+  },
+  {
+    "method":"Weighted screening",
+    "top_rank":1,
+    "top_candidates":"KHUSHI",
+    "mean_score":54.94
+  }
+]

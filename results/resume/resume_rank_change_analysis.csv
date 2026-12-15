@@ -1,0 +1,5 @@
+candidate_id,candidate_name,exact_rank,semantic_rank,validated_rank,weighted_screening_rank,semantic_rank_change,validated_rank_change,weighted_screening_rank_change
+CAND_001,KHUSHI,2,1,1,1,-1,-1,-1
+CAND_002,ROHIT PARASHAR,1,1,1,2,0,0,1
+CAND_004,Rajat Sharma,4,4,4,3,0,0,-1
+CAND_003,[ RESUME ],3,3,3,4,0,0,1

@@ -1,0 +1,30 @@
+[
+    {
+        "candidate_id":"CAND_001",
+        "name":"KHUSHI",
+        "exact_match_percentage":66.67,
+        "semantic_match_percentage":77.78,
+        "validated_match_percentage":77.78
+    },
+    {
+        "candidate_id":"CAND_002",
+        "name":"ROHIT PARASHAR",
+        "exact_match_percentage":77.78,
+        "semantic_match_percentage":77.78,
+        "validated_match_percentage":77.78
+    },
+    {
+        "candidate_id":"CAND_003",
+        "name":"[ RESUME ]",
+        "exact_match_percentage":33.33,
+        "semantic_match_percentage":55.56,
+        "validated_match_percentage":44.44
+    },
+    {
+        "candidate_id":"CAND_004",
+        "name":"Rajat Sharma",
+        "exact_match_percentage":22.22,
+        "semantic_match_percentage":22.22,
+        "validated_match_percentage":22.22
+    }
+]

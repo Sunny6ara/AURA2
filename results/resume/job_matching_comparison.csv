@@ -1,0 +1,5 @@
+candidate_id,name,exact_match_percentage,semantic_match_percentage,validated_match_percentage
+CAND_001,KHUSHI,66.67,77.78,77.78
+CAND_002,ROHIT PARASHAR,77.78,77.78,77.78
+CAND_003,[ RESUME ],33.33,55.56,44.44
+CAND_004,Rajat Sharma,22.22,22.22,22.22

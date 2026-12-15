@@ -1,0 +1,649 @@
+answer_id,question_id,qwen_correctness,qwen_concept_coverage,qwen_relevance,qwen_completeness,raw_response,qwen_overall_score,human_overall_score
+ANS_001,PY_DS_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_002,PY_DS_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_003,PY_DS_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_004,PY_DS_001,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,3.75
+ANS_005,PY_DS_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,3.75
+ANS_006,PY_DS_001,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.75
+ANS_007,PY_DS_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.0
+ANS_008,PY_DS_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.0
+ANS_009,PY_DS_001,1.0,3.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.55,1.0
+ANS_037,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_038,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_039,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_040,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.05
+ANS_041,DL_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,3.75
+ANS_042,DL_BASIC_001,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.75
+ANS_043,DL_BASIC_001,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,1.0
+ANS_044,DL_BASIC_001,1.0,1.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.4,1.0
+ANS_045,DL_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.0
+ANS_046,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_047,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_048,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_049,NLP_BASIC_001,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,4.05
+ANS_050,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,3.75
+ANS_051,NLP_BASIC_001,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,3.75
+ANS_052,NLP_BASIC_001,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.0
+ANS_053,NLP_BASIC_001,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,1.0
+ANS_054,NLP_BASIC_001,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,1.0
+ANS_136,PY_006,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_137,PY_006,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_138,PY_006,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_139,PY_006,5.0,3.0,5.0,3.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.1,3.55
+ANS_140,PY_006,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,3.25
+ANS_141,PY_006,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.25
+ANS_142,PY_006,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,1.95
+ANS_143,PY_006,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,1.5
+ANS_144,PY_006,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,1.95
+ANS_145,PY_007,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_146,PY_007,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_147,PY_007,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_148,PY_007,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,3.55
+ANS_149,PY_007,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,3.55
+ANS_150,PY_007,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.75
+ANS_151,PY_007,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,2.25
+ANS_152,PY_007,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,2.1
+ANS_153,PY_007,1.0,2.0,3.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 3,
+  ""completeness"": 1
+}",1.7,1.65
+ANS_325,PY_027,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_326,PY_027,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_327,PY_027,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_328,PY_027,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.25
+ANS_329,PY_027,4.0,4.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",4.05,3.55
+ANS_330,PY_027,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,3.55
+ANS_331,PY_027,1.0,2.0,4.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",1.9,1.65
+ANS_332,PY_027,1.0,2.0,5.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.25,1.65
+ANS_333,PY_027,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,1.8
+ANS_352,PY_030,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.5
+ANS_353,PY_030,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.5
+ANS_354,PY_030,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_355,PY_030,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,2.95
+ANS_356,PY_030,2.0,2.0,4.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 1
+}",2.2499999999999996,3.55
+ANS_357,PY_030,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.55
+ANS_358,PY_030,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,1.95
+ANS_359,PY_030,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,1.8
+ANS_360,PY_030,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,1.65
+ANS_433,PY_039,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,4.35
+ANS_434,PY_039,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,4.0
+ANS_435,PY_039,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.0
+ANS_436,PY_039,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,2.75
+ANS_437,PY_039,3.0,2.0,4.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.75,2.95
+ANS_438,PY_039,3.0,3.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.3999999999999995,2.95
+ANS_439,PY_039,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,1.5
+ANS_440,PY_039,2.0,2.0,4.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.3999999999999995,1.0
+ANS_441,PY_039,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,1.65
+ANS_442,PY_040,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_443,PY_040,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,4.5
+ANS_444,PY_040,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,5.0
+ANS_445,PY_040,3.0,2.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.9499999999999997,3.55
+ANS_446,PY_040,2.0,2.0,5.0,1.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.4499999999999997,3.25
+ANS_447,PY_040,4.0,4.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 4,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.199999999999999,3.4
+ANS_448,PY_040,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,2.1
+ANS_449,PY_040,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,1.8
+ANS_450,PY_040,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.95
+ANS_460,PY_042,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_461,PY_042,4.0,5.0,5.0,4.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.5,4.85
+ANS_462,PY_042,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.85
+ANS_463,PY_042,4.0,3.0,5.0,3.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.75,3.55
+ANS_464,PY_042,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,3.55
+ANS_465,PY_042,3.0,2.0,5.0,3.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.0999999999999996,3.55
+ANS_466,PY_042,2.0,3.0,5.0,3.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 3
+}",3.05,2.1
+ANS_467,PY_042,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,1.8
+ANS_468,PY_042,2.0,2.0,5.0,2.0,"{
+  ""correctness"": 2,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",2.5999999999999996,1.8
+ANS_478,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.5
+ANS_479,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.5
+ANS_480,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.5
+ANS_481,PY_044,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,3.6
+ANS_482,PY_044,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,3.55
+ANS_483,PY_044,3.0,3.0,5.0,2.0,"{
+  ""correctness"": 3,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.2499999999999996,3.55
+ANS_484,PY_044,1.0,2.0,4.0,2.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 4,
+  ""completeness"": 2
+}",2.05,1.65
+ANS_485,PY_044,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,1.65
+ANS_486,PY_044,1.0,2.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 2,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",2.1,1.95
+ANS_514,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.5
+ANS_515,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.2
+ANS_516,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,4.2
+ANS_517,PY_048,4.0,3.0,5.0,2.0,"{
+  ""correctness"": 4,
+  ""concept_coverage"": 3,
+  ""relevance"": 5,
+  ""completeness"": 2
+}",3.5999999999999996,2.95
+ANS_518,PY_048,5.0,5.0,5.0,4.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 4
+}",4.85,2.95
+ANS_519,PY_048,5.0,5.0,5.0,5.0,"{
+  ""correctness"": 5,
+  ""concept_coverage"": 5,
+  ""relevance"": 5,
+  ""completeness"": 5
+}",5.0,2.95
+ANS_520,PY_048,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.95
+ANS_521,PY_048,1.0,1.0,1.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 1,
+  ""completeness"": 1
+}",0.9999999999999999,1.0
+ANS_522,PY_048,1.0,1.0,5.0,1.0,"{
+  ""correctness"": 1,
+  ""concept_coverage"": 1,
+  ""relevance"": 5,
+  ""completeness"": 1
+}",1.7999999999999998,1.0

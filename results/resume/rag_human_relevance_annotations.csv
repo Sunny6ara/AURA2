@@ -1,0 +1,13 @@
+candidate_id,candidate_name,requirement,requirement_description,retrieved_section,retrieved_evidence,retrieval_similarity,human_relevance_label,annotator_notes
+CAND_001,KHUSHI,ml_project,A project that develops or evaluates a machine learning model,skills,machine learning,0.6045,,
+CAND_001,KHUSHI,cv_project,A computer vision project using image processing or deep learning,skills,computer vision,0.6559,,
+CAND_001,KHUSHI,model_framework,A project implementing a model using TensorFlow or PyTorch,skills,tensorflow,0.7149,,
+CAND_001,KHUSHI,data_work,"A project involving data preprocessing, feature engineering, or SQL",skills,mysql,0.322,,
+CAND_002,ROHIT PARASHAR,ml_project,A project that develops or evaluates a machine learning model,skills,machine learning,0.6045,,
+CAND_002,ROHIT PARASHAR,cv_project,A computer vision project using image processing or deep learning,skills,computer vision,0.6559,,
+CAND_002,ROHIT PARASHAR,model_framework,A project implementing a model using TensorFlow or PyTorch,skills,tensorflow,0.7149,,
+CAND_002,ROHIT PARASHAR,data_work,"A project involving data preprocessing, feature engineering, or SQL",skills,sql,0.5018,,
+CAND_004,Rajat Sharma,ml_project,A project that develops or evaluates a machine learning model,skills,java,0.2642,,
+CAND_004,Rajat Sharma,cv_project,A computer vision project using image processing or deep learning,skills,python,0.2121,,
+CAND_004,Rajat Sharma,model_framework,A project implementing a model using TensorFlow or PyTorch,skills,python,0.3668,,
+CAND_004,Rajat Sharma,data_work,"A project involving data preprocessing, feature engineering, or SQL",skills,sql,0.5018,,

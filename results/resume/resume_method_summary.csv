@@ -1,0 +1,5 @@
+method,top_rank,top_candidates,mean_score
+Exact matching,1,ROHIT PARASHAR,50.0
+Semantic matching,1,"KHUSHI, ROHIT PARASHAR",58.34
+Validated matching,1,"KHUSHI, ROHIT PARASHAR",55.56
+Weighted screening,1,KHUSHI,54.94

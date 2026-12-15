@@ -1,0 +1,4 @@
+candidate_id,candidate_name,preferred_skill_coverage_pct,required_skill_coverage_pct,cv_project,data_work,ml_project,model_framework,baseline_score,baseline_rank
+CAND_001,KHUSHI,80.0,75.0,0.3505,0.2061,0.3412,0.4319,73.25,1
+CAND_002,ROHIT PARASHAR,80.0,75.0,0.336,0.2436,0.4561,0.2414,72.25,2
+CAND_004,Rajat Sharma,20.0,25.0,0.1077,0.2299,0.235,0.1497,42.75,3

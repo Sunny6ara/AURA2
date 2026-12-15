@@ -1,0 +1,5805 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "question_id": "PY_DS_001",
+      "question_text": "What is the difference between a list and a tuple in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Structures",
+      "concepts": [
+        "list",
+        "tuple",
+        "mutability"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "A list is mutable while a tuple is immutable.",
+        "key_points": [
+          "Lists are mutable",
+          "Tuples are immutable",
+          "Lists use square brackets",
+          "Tuples use parentheses"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "list",
+        "tuple",
+        "mutability"
+      ],
+
+      "optional_concepts": [
+        "memory efficiency",
+        "performance"
+      ],
+
+      "follow_up_questions": [
+        "Why are tuples immutable?",
+        "When would you prefer a tuple over a list?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "Python",
+        "Data Structures"
+      ],
+
+      "rag_tags": [
+        "python",
+        "data_structures"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_OOP_001",
+      "question_text": "What is polymorphism in object-oriented programming?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": [
+        "polymorphism",
+        "inheritance",
+        "method overriding"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "Polymorphism allows the same interface or method to behave differently depending on the object.",
+        "key_points": [
+          "Same interface can have different behavior",
+          "Objects can respond differently to the same method",
+          "Method overriding is a common example"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "polymorphism",
+        "different behavior"
+      ],
+
+      "optional_concepts": [
+        "inheritance",
+        "method overriding"
+      ],
+
+      "follow_up_questions": [
+        "Can you give a real-world example of polymorphism?",
+        "What is the difference between overriding and overloading?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "Python",
+        "OOP"
+      ],
+
+      "rag_tags": [
+        "python",
+        "oop",
+        "polymorphism"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "ML_BASIC_001",
+      "question_text": "What is the difference between supervised and unsupervised learning?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Machine Learning Fundamentals",
+      "concepts": [
+        "supervised learning",
+        "unsupervised learning",
+        "labeled data"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "Supervised learning uses labeled data while unsupervised learning works with unlabeled data to discover patterns.",
+        "key_points": [
+          "Supervised learning uses labeled data",
+          "Unsupervised learning uses unlabeled data",
+          "Supervised learning learns a target",
+          "Unsupervised learning discovers patterns"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "supervised learning",
+        "unsupervised learning",
+        "labeled data"
+      ],
+
+      "optional_concepts": [
+        "classification",
+        "regression",
+        "clustering"
+      ],
+
+      "follow_up_questions": [
+        "Give an example of a supervised learning problem.",
+        "Why is clustering considered unsupervised learning?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "Machine Learning"
+      ],
+
+      "rag_tags": [
+        "machine_learning",
+        "supervised_learning",
+        "unsupervised_learning"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "ML_EVAL_001",
+      "question_text": "What is overfitting in machine learning, and how can you reduce it?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Model Evaluation",
+      "concepts": [
+        "overfitting",
+        "training data",
+        "generalization"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "Overfitting occurs when a model learns the training data too closely and performs poorly on unseen data.",
+        "key_points": [
+          "Model performs very well on training data",
+          "Model performs poorly on unseen data",
+          "Poor generalization",
+          "Model may learn noise"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "overfitting",
+        "training data",
+        "unseen data"
+      ],
+
+      "optional_concepts": [
+        "noise",
+        "generalization",
+        "regularization"
+      ],
+
+      "follow_up_questions": [
+        "How can you reduce overfitting?",
+        "What is the difference between overfitting and underfitting?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "Machine Learning"
+      ],
+
+      "rag_tags": [
+        "machine_learning",
+        "overfitting",
+        "model_evaluation"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "DL_BASIC_001",
+      "question_text": "Why are activation functions used in neural networks?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Networks",
+      "concepts": [
+        "activation function",
+        "non-linearity",
+        "neural network"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "Activation functions introduce non-linearity, allowing neural networks to learn complex relationships.",
+        "key_points": [
+          "Activation functions introduce non-linearity",
+          "They allow networks to learn complex relationships",
+          "Without non-linearity, stacked linear layers remain equivalent to a linear transformation"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "activation function",
+        "non-linearity"
+      ],
+
+      "optional_concepts": [
+        "ReLU",
+        "sigmoid",
+        "tanh"
+      ],
+
+      "follow_up_questions": [
+        "Why is ReLU commonly used in hidden layers?",
+        "What problem can occur with sigmoid activation?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "Deep Learning",
+        "Neural Networks"
+      ],
+
+      "rag_tags": [
+        "deep_learning",
+        "neural_networks",
+        "activation_functions"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "NLP_BASIC_001",
+      "question_text": "What is the purpose of tokenization in natural language processing?",
+      "question_type": "technical",
+      "domain": "NLP",
+      "topic": "Text Preprocessing",
+      "concepts": [
+        "tokenization",
+        "tokens",
+        "text preprocessing"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "Tokenization divides text into smaller units called tokens that can be processed by NLP models.",
+        "key_points": [
+          "Text is divided into smaller units",
+          "The units are called tokens",
+          "Tokens can be words, subwords, or characters",
+          "Tokenization is part of NLP preprocessing"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "tokenization",
+        "tokens",
+        "text preprocessing"
+      ],
+
+      "optional_concepts": [
+        "subword tokenization",
+        "word tokenization"
+      ],
+
+      "follow_up_questions": [
+        "What is subword tokenization?",
+        "Why do modern language models often use subword tokens?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "NLP"
+      ],
+
+      "rag_tags": [
+        "nlp",
+        "tokenization",
+        "text_preprocessing"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "NLP_SEM_001",
+      "question_text": "What is the difference between TF-IDF and semantic embeddings?",
+      "question_type": "technical",
+      "domain": "NLP",
+      "topic": "Text Representation",
+      "concepts": [
+        "TF-IDF",
+        "semantic embeddings",
+        "word meaning",
+        "text representation"
+      ],
+      "difficulty": "medium",
+
+      "expected_answer": {
+        "summary": "TF-IDF represents text using word importance based on frequency, while semantic embeddings represent meaning and relationships in a continuous vector space.",
+        "key_points": [
+          "TF-IDF is based on term frequency and inverse document frequency",
+          "TF-IDF is largely lexical",
+          "Embeddings capture semantic relationships",
+          "Embeddings represent text as dense vectors"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "TF-IDF",
+        "semantic embeddings",
+        "text representation"
+      ],
+
+      "optional_concepts": [
+        "cosine similarity",
+        "dense vectors",
+        "sparse vectors"
+      ],
+
+      "follow_up_questions": [
+        "Why can embeddings identify semantically similar sentences?",
+        "Why is TF-IDF useful as a baseline?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "NLP",
+        "Machine Learning"
+      ],
+
+      "rag_tags": [
+        "nlp",
+        "tfidf",
+        "embeddings",
+        "semantic_similarity"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "SQL_BASIC_001",
+      "question_text": "What is the difference between a primary key and a foreign key?",
+      "question_type": "technical",
+      "domain": "SQL",
+      "topic": "Database Fundamentals",
+      "concepts": [
+        "primary key",
+        "foreign key",
+        "referential integrity"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "A primary key uniquely identifies a row in a table, while a foreign key references a key in another table.",
+        "key_points": [
+          "Primary key uniquely identifies records",
+          "Primary key values cannot be duplicated",
+          "Foreign key creates a relationship between tables",
+          "Foreign key references a key in another table"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "primary key",
+        "foreign key",
+        "unique identification"
+      ],
+
+      "optional_concepts": [
+        "referential integrity",
+        "relationships"
+      ],
+
+      "follow_up_questions": [
+        "Can a table have multiple foreign keys?",
+        "Can a foreign key contain NULL values?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "SQL",
+        "DBMS"
+      ],
+
+      "rag_tags": [
+        "sql",
+        "database",
+        "primary_key",
+        "foreign_key"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "DSA_BASIC_001",
+      "question_text": "What is the time complexity of binary search and why?",
+      "question_type": "technical",
+      "domain": "DSA",
+      "topic": "Searching",
+      "concepts": [
+        "binary search",
+        "time complexity",
+        "logarithmic complexity"
+      ],
+      "difficulty": "easy",
+
+      "expected_answer": {
+        "summary": "Binary search has O(log n) time complexity because it eliminates approximately half of the remaining search space at each step.",
+        "key_points": [
+          "Time complexity is O(log n)",
+          "Search space is divided approximately in half",
+          "Each step eliminates half of the remaining elements"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "binary search",
+        "O(log n)",
+        "halving search space"
+      ],
+
+      "optional_concepts": [
+        "sorted array",
+        "divide and conquer"
+      ],
+
+      "follow_up_questions": [
+        "What is the space complexity of iterative binary search?",
+        "Can binary search be used on an unsorted array?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "DSA",
+        "Algorithms"
+      ],
+
+      "rag_tags": [
+        "dsa",
+        "binary_search",
+        "complexity"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "ML_SCENARIO_001",
+      "question_text": "Your machine learning model performs very well on training data but poorly on validation data. What could be the reason and how would you address it?",
+      "question_type": "technical_scenario",
+      "domain": "Machine Learning",
+      "topic": "Model Generalization",
+      "concepts": [
+        "overfitting",
+        "validation data",
+        "regularization",
+        "generalization"
+      ],
+      "difficulty": "medium",
+
+      "expected_answer": {
+        "summary": "The model is likely overfitting the training data. Possible solutions include regularization, collecting more data, data augmentation, early stopping, or reducing model complexity.",
+        "key_points": [
+          "Training performance is much better than validation performance",
+          "This suggests overfitting",
+          "Regularization can help",
+          "More training data can help",
+          "Early stopping can help",
+          "Reducing model complexity can help"
+        ]
+      },
+
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+
+      "required_concepts": [
+        "overfitting",
+        "validation performance"
+      ],
+
+      "optional_concepts": [
+        "regularization",
+        "early stopping",
+        "data augmentation",
+        "model complexity"
+      ],
+
+      "follow_up_questions": [
+        "How would you determine whether regularization improved the model?",
+        "What is the difference between reducing model complexity and collecting more data?"
+      ],
+
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+
+      "skills": [
+        "Machine Learning",
+        "Model Evaluation"
+      ],
+
+      "rag_tags": [
+        "machine_learning",
+        "overfitting",
+        "generalization",
+        "model_evaluation"
+      ],
+
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    
+    {
+      "question_id": "PY_001",
+      "question_text": "What is the difference between == and is in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Python Fundamentals",
+      "concepts": ["equality", "identity", "object references"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "The == operator compares the values of objects, while the is operator checks whether two references point to the same object.",
+        "key_points": [
+          "== performs value comparison",
+          "is performs identity comparison",
+          "Two objects can have equal values without being the same object"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["equality", "identity"],
+      "optional_concepts": ["object references", "id()"],
+      "follow_up_questions": [
+        "Can two different objects have the same value but fail an is comparison?",
+        "How can you check the identity of an object?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Python Fundamentals"],
+      "rag_tags": ["python", "operators", "identity"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_002",
+      "question_text": "What are mutable and immutable objects in Python? Give examples of each.",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Objects and Mutability",
+      "concepts": ["mutability", "immutability", "objects"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Mutable objects can be changed after creation, while immutable objects cannot be modified after creation.",
+        "key_points": [
+          "Lists and dictionaries are mutable",
+          "Tuples, strings, and integers are immutable",
+          "Modifying an immutable object creates a new object"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["mutable", "immutable"],
+      "optional_concepts": ["object identity", "memory"],
+      "follow_up_questions": [
+        "Why can a list be modified while a string cannot?",
+        "How does immutability affect object identity?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Python Fundamentals"],
+      "rag_tags": ["python", "mutability", "objects"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_003",
+      "question_text": "What is the difference between a shallow copy and a deep copy in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Copying Objects",
+      "concepts": ["shallow copy", "deep copy", "nested objects", "references"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A shallow copy creates a new outer object but keeps references to nested objects, while a deep copy recursively copies nested objects.",
+        "key_points": [
+          "Shallow copy creates a new outer container",
+          "Nested objects can remain shared",
+          "Deep copy recursively copies nested objects",
+          "copy.copy and copy.deepcopy provide these operations"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["shallow copy", "deep copy", "nested objects"],
+      "optional_concepts": ["copy module", "references"],
+      "follow_up_questions": [
+        "What happens when a nested list is modified after a shallow copy?",
+        "When would you use deepcopy()?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Memory Management"],
+      "rag_tags": ["python", "copy", "references"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_004",
+      "question_text": "What is the difference between a list, tuple, set, and dictionary in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Structures",
+      "concepts": ["list", "tuple", "set", "dictionary"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Lists and tuples are ordered sequences, sets store unique elements, and dictionaries store key-value pairs.",
+        "key_points": [
+          "Lists are mutable and ordered",
+          "Tuples are immutable and ordered",
+          "Sets store unique elements",
+          "Dictionaries store key-value pairs"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["list", "tuple", "set", "dictionary"],
+      "optional_concepts": ["hashing", "ordering"],
+      "follow_up_questions": [
+        "When would you use a set instead of a list?",
+        "Why must dictionary keys generally be hashable?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures"],
+      "rag_tags": ["python", "data_structures"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_005",
+      "question_text": "What is list comprehension in Python, and why is it useful?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Comprehensions",
+      "concepts": ["list comprehension", "iteration", "filtering"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "List comprehension is a concise way to create a list by applying an expression to elements of an iterable, optionally using a condition.",
+        "key_points": [
+          "Creates lists concisely",
+          "Can transform elements",
+          "Can filter elements using conditions"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["list comprehension", "iterable"],
+      "optional_concepts": ["conditional filtering", "nested comprehension"],
+      "follow_up_questions": [
+        "How would you create a list of squares of even numbers?",
+        "When might a normal loop be preferable to a comprehension?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Programming"],
+      "rag_tags": ["python", "list_comprehension"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_006",
+      "question_text": "What is slicing in Python? Explain how slicing works with lists and strings.",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Sequences",
+      "concepts": ["slicing", "indexing", "sequences"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Slicing extracts a portion of a sequence using start, stop, and optional step values.",
+        "key_points": [
+          "Syntax follows sequence[start:stop:step]",
+          "The stop index is excluded",
+          "Negative indices can be used",
+          "A negative step can reverse a sequence"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["slicing", "start", "stop", "step"],
+      "optional_concepts": ["negative indexing", "negative step"],
+      "follow_up_questions": [
+        "How would you reverse a string using slicing?",
+        "What happens if the stop index is larger than the sequence length?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Sequences"],
+      "rag_tags": ["python", "slicing", "indexing"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_007",
+      "question_text": "What is the difference between append(), extend(), and insert() for Python lists?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Lists",
+      "concepts": ["append", "extend", "insert", "list mutation"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "append adds one object to the end, extend adds elements from an iterable, and insert adds one object at a specified position.",
+        "key_points": [
+          "append adds one object",
+          "extend adds elements from an iterable",
+          "insert places an object at a specified index"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["append", "extend", "insert"],
+      "optional_concepts": ["list mutation", "time complexity"],
+      "follow_up_questions": [
+        "What is the difference between append([1,2]) and extend([1,2])?",
+        "What is the time complexity of inserting into the middle of a list?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures"],
+      "rag_tags": ["python", "lists"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_008",
+      "question_text": "What is the difference between del, remove(), and pop() when working with Python lists?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Lists",
+      "concepts": ["del", "remove", "pop", "list deletion"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "del removes using an index or slice, remove deletes the first matching value, and pop removes and returns an element.",
+        "key_points": [
+          "del can remove by index or slice",
+          "remove searches for a value",
+          "pop removes and returns an element",
+          "pop can use an index"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["del", "remove", "pop"],
+      "optional_concepts": ["IndexError", "ValueError", "time complexity"],
+      "follow_up_questions": [
+        "What happens if remove() cannot find the value?",
+        "What value does pop() return?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures"],
+      "rag_tags": ["python", "lists", "deletion"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_009",
+      "question_text": "What are *args and **kwargs in Python functions?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Functions",
+      "concepts": ["args", "kwargs", "variable arguments"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "*args collects additional positional arguments and **kwargs collects additional keyword arguments.",
+        "key_points": [
+          "*args is collected as a tuple",
+          "**kwargs is collected as a dictionary",
+          "They allow functions to accept variable numbers of arguments"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["*args", "**kwargs"],
+      "optional_concepts": ["argument unpacking"],
+      "follow_up_questions": [
+        "What is the difference between *args and passing a list?",
+        "How can * and ** be used when calling a function?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functions"],
+      "rag_tags": ["python", "functions", "arguments"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_010",
+      "question_text": "What are default arguments in Python functions, and what problem can occur when using a mutable default argument?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Functions",
+      "concepts": ["default arguments", "mutable defaults", "function state"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Default argument values are evaluated when the function is defined, so using a mutable object as a default can cause state to persist across function calls.",
+        "key_points": [
+          "Default values are evaluated at function definition time",
+          "Mutable defaults can retain modifications",
+          "None is commonly used as a safe default"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["default arguments", "mutable default"],
+      "optional_concepts": ["None pattern", "function objects"],
+      "follow_up_questions": [
+        "How would you safely implement a function with an optional list?",
+        "Why does Python behave this way?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functions", "Debugging"],
+      "rag_tags": ["python", "functions", "default_arguments"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_011",
+      "question_text": "What is a lambda function in Python, and when would you use one?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Functional Programming",
+      "concepts": ["lambda", "anonymous functions"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A lambda is a small anonymous function expression commonly used for short operations or callbacks.",
+        "key_points": [
+          "Lambda functions are anonymous",
+          "They contain a single expression",
+          "They are useful for short callback operations"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["lambda", "anonymous function"],
+      "optional_concepts": ["map", "filter", "sorted"],
+      "follow_up_questions": [
+        "How can lambda be used with sorted()?",
+        "What is a limitation of lambda functions?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functional Programming"],
+      "rag_tags": ["python", "lambda"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_012",
+      "question_text": "What is the difference between map(), filter(), and reduce() in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Functional Programming",
+      "concepts": ["map", "filter", "reduce"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "map transforms elements, filter selects elements satisfying a condition, and reduce combines elements into a single accumulated result.",
+        "key_points": [
+          "map applies a function to each element",
+          "filter keeps elements satisfying a condition",
+          "reduce combines elements",
+          "reduce is available through functools"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["map", "filter", "reduce"],
+      "optional_concepts": ["functools", "iterators"],
+      "follow_up_questions": [
+        "Which operation would you use to calculate the product of all numbers?",
+        "Do map() and filter() immediately create lists?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functional Programming"],
+      "rag_tags": ["python", "map", "filter", "reduce"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_013",
+      "question_text": "What is a Python class, and how is an object created from a class?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["class", "object", "instance"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A class defines the structure and behavior of objects, while an object is an instance created from that class.",
+        "key_points": [
+          "A class acts as a blueprint",
+          "An object is an instance of a class",
+          "Objects are commonly created by calling the class"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["class", "object"],
+      "optional_concepts": ["instance", "__init__"],
+      "follow_up_questions": [
+        "What is the purpose of __init__?",
+        "Can a class have multiple objects?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "classes"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_014",
+      "question_text": "What is the purpose of self in a Python class?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["self", "instance", "methods"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "self refers to the current instance and allows instance methods to access instance attributes and methods.",
+        "key_points": [
+          "self refers to the current object",
+          "It accesses instance attributes",
+          "It accesses other instance methods",
+          "It is explicitly included in instance method definitions"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["self", "instance"],
+      "optional_concepts": ["instance attributes"],
+      "follow_up_questions": [
+        "Why is self explicitly written in method definitions?",
+        "Is self a Python keyword?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "self"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_015",
+      "question_text": "What is inheritance in Python, and why is it useful?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["inheritance", "parent class", "child class"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Inheritance allows a class to derive attributes and behavior from another class, supporting reuse and specialization.",
+        "key_points": [
+          "A child class can inherit from a parent class",
+          "Inherited behavior can be reused",
+          "A child can add or override behavior"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["inheritance", "parent class", "child class"],
+      "optional_concepts": ["method overriding", "super"],
+      "follow_up_questions": [
+        "How can a child class override a parent method?",
+        "What are the advantages and disadvantages of inheritance?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "inheritance"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_016",
+      "question_text": "What is method overriding in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["method overriding", "inheritance", "polymorphism"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Method overriding occurs when a child class provides its own implementation of a method inherited from its parent.",
+        "key_points": [
+          "The child defines a method with the same name",
+          "The child implementation is used for child objects",
+          "Overriding supports polymorphic behavior"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["method overriding", "inheritance"],
+      "optional_concepts": ["polymorphism", "super"],
+      "follow_up_questions": [
+        "How can super() be used when overriding a method?",
+        "What is the difference between overriding and overloading?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "overriding"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_017",
+      "question_text": "What is the difference between instance methods, class methods, and static methods in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["instance method", "class method", "static method"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Instance methods operate on instances, class methods receive the class, and static methods do not automatically receive an instance or class reference.",
+        "key_points": [
+          "Instance methods use self",
+          "Class methods use cls and @classmethod",
+          "Static methods use @staticmethod",
+          "Static methods behave like functions placed inside a class namespace"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["instance method", "class method", "static method"],
+      "optional_concepts": ["decorators", "cls"],
+      "follow_up_questions": [
+        "When would you choose a class method instead of a static method?",
+        "Can a static method access instance attributes directly?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "methods"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_018",
+      "question_text": "What is encapsulation in Python, and how is it commonly implemented?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["encapsulation", "access control", "name mangling"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Encapsulation combines data and behavior while controlling how internal state is accessed or modified.",
+        "key_points": [
+          "Classes combine data and behavior",
+          "Single underscore indicates intended internal use by convention",
+          "Double underscore triggers name mangling",
+          "Properties can control access to attributes"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["encapsulation", "access control"],
+      "optional_concepts": ["name mangling", "property"],
+      "follow_up_questions": [
+        "Does Python have truly private variables?",
+        "How can @property support encapsulation?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "encapsulation"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_019",
+      "question_text": "What is the purpose of super() in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["super", "inheritance", "method resolution order"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "super() provides access to methods or attributes from the next class in the method resolution order, commonly used to invoke inherited implementations.",
+        "key_points": [
+          "super() is commonly used with inheritance",
+          "It can call an inherited method implementation",
+          "It follows the method resolution order",
+          "It is useful with cooperative multiple inheritance"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["super", "inheritance"],
+      "optional_concepts": ["MRO", "multiple inheritance"],
+      "follow_up_questions": [
+        "Why is super() useful in multiple inheritance?",
+        "Does super() always mean the direct parent class?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP"],
+      "rag_tags": ["python", "oop", "super", "mro"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_020",
+      "question_text": "What is multiple inheritance in Python, and how does method resolution order handle it?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Object-Oriented Programming",
+      "concepts": ["multiple inheritance", "MRO", "method lookup"],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "Multiple inheritance allows a class to inherit from multiple base classes, while Python's method resolution order determines the order in which classes are searched for methods.",
+        "key_points": [
+          "A class can have multiple base classes",
+          "MRO determines method lookup order",
+          "Python uses C3 linearization",
+          "MRO helps resolve method conflicts"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["multiple inheritance", "MRO"],
+      "optional_concepts": ["C3 linearization", "diamond problem"],
+      "follow_up_questions": [
+        "How can you inspect the MRO of a Python class?",
+        "What is the diamond problem?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Advanced OOP"],
+      "rag_tags": ["python", "oop", "mro"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_021",
+      "question_text": "What is the difference between local, global, and nonlocal variables in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Variable Scope",
+      "concepts": ["local scope", "global scope", "nonlocal scope", "LEGB"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Local variables belong to a function scope, global variables belong to the module scope, and nonlocal variables refer to variables in an enclosing function scope.",
+        "key_points": [
+          "Local variables belong to the current function",
+          "Global variables belong to module scope",
+          "nonlocal accesses an enclosing function variable",
+          "Python resolves names using LEGB"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["local", "global", "nonlocal"],
+      "optional_concepts": ["LEGB", "closures"],
+      "follow_up_questions": [
+        "When would you use the nonlocal keyword?",
+        "What does LEGB stand for?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functions"],
+      "rag_tags": ["python", "scope", "legb"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_022",
+      "question_text": "What is a closure in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Functions",
+      "concepts": ["closure", "nested functions", "free variables"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A closure is a function that retains access to variables from its enclosing scope even after the enclosing function has finished executing.",
+        "key_points": [
+          "Closures involve nested functions",
+          "The inner function retains access to enclosing variables",
+          "The retained variables are called free variables",
+          "Closures can preserve state"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["closure", "enclosing scope"],
+      "optional_concepts": ["free variables", "nonlocal"],
+      "follow_up_questions": [
+        "How can a closure be used to maintain state?",
+        "How are closures related to decorators?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functions"],
+      "rag_tags": ["python", "closures", "scope"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_023",
+      "question_text": "What is an iterator in Python, and what are __iter__() and __next__() used for?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Iterators",
+      "concepts": ["iterator", "__iter__", "__next__", "iteration protocol"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "An iterator is an object that produces values one at a time and follows Python's iteration protocol using __iter__() and __next__().",
+        "key_points": [
+          "__iter__() returns an iterator",
+          "__next__() returns the next value",
+          "StopIteration signals the end",
+          "Iterators support memory-efficient sequential processing"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["iterator", "__iter__", "__next__"],
+      "optional_concepts": ["StopIteration", "iter()"],
+      "follow_up_questions": [
+        "What happens when __next__() has no more values?",
+        "What is the difference between an iterable and an iterator?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Iterators"],
+      "rag_tags": ["python", "iterators", "iteration"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_024",
+      "question_text": "What is a generator in Python, and how is it different from a normal function?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Generators",
+      "concepts": ["generator", "yield", "lazy evaluation"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A generator is a function that produces values lazily using yield, preserving its execution state between iterations.",
+        "key_points": [
+          "Generators use yield",
+          "Values are produced lazily",
+          "Generator state is preserved between yields",
+          "Generators can reduce memory usage"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["generator", "yield", "lazy evaluation"],
+      "optional_concepts": ["memory efficiency", "generator expression"],
+      "follow_up_questions": [
+        "Why are generators useful for large datasets?",
+        "What happens when a generator function is called?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Generators"],
+      "rag_tags": ["python", "generators", "yield"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_025",
+      "question_text": "What is a decorator in Python, and why is it used?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Decorators",
+      "concepts": ["decorators", "higher-order functions", "function wrapping"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A decorator is a callable that modifies or extends the behavior of another function or class without changing its source code directly.",
+        "key_points": [
+          "Decorators wrap functions or classes",
+          "They can add behavior without modifying the original function",
+          "The @ syntax is commonly used",
+          "Decorators are based on callable objects and higher-order functions"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["decorator", "function wrapping"],
+      "optional_concepts": ["higher-order function", "functools.wraps"],
+      "follow_up_questions": [
+        "How would you create a simple logging decorator?",
+        "Why is functools.wraps useful in decorators?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Functions"],
+      "rag_tags": ["python", "decorators"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_026",
+      "question_text": "What is the difference between an iterable and an iterator in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Iteration",
+      "concepts": ["iterable", "iterator", "iteration protocol"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "An iterable can provide an iterator through __iter__(), while an iterator maintains iteration state and provides values through __next__().",
+        "key_points": [
+          "Lists and strings are examples of iterables",
+          "An iterator implements __next__()",
+          "iter() can obtain an iterator from an iterable",
+          "An iterator maintains iteration state"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["iterable", "iterator"],
+      "optional_concepts": ["__iter__", "__next__", "StopIteration"],
+      "follow_up_questions": [
+        "Is every iterable an iterator?",
+        "What does iter(list_object) return?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Iteration"],
+      "rag_tags": ["python", "iterables", "iterators"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_027",
+      "question_text": "How does exception handling work in Python using try, except, else, and finally?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Exception Handling",
+      "concepts": ["try", "except", "else", "finally", "exceptions"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Python uses try and except to handle exceptions, else for code that runs when no exception occurs, and finally for cleanup that should execute regardless of success or failure.",
+        "key_points": [
+          "try contains potentially failing code",
+          "except handles matching exceptions",
+          "else runs when no exception occurs",
+          "finally runs regardless of whether an exception occurs"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["try", "except", "finally"],
+      "optional_concepts": ["else", "exception hierarchy"],
+      "follow_up_questions": [
+        "When would you use finally?",
+        "What is the purpose of the else block?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Exception Handling"],
+      "rag_tags": ["python", "exceptions"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_028",
+      "question_text": "What is the difference between raising an exception and handling an exception in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Exception Handling",
+      "concepts": ["raise", "exception handling", "error propagation"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Raising an exception signals an error condition, while handling an exception catches and responds to that error.",
+        "key_points": [
+          "raise explicitly triggers an exception",
+          "except handles raised exceptions",
+          "Unhandled exceptions propagate up the call stack",
+          "Custom exceptions can communicate application-specific errors"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["raise", "exception handling"],
+      "optional_concepts": ["custom exceptions", "propagation"],
+      "follow_up_questions": [
+        "How would you define a custom exception?",
+        "What happens to an exception that is not caught?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Exception Handling"],
+      "rag_tags": ["python", "exceptions", "raise"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_029",
+      "question_text": "How do you safely read from and write to a file in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "File Handling",
+      "concepts": ["file handling", "open", "with statement", "file modes"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Python uses open() for file access, and the with statement is recommended because it automatically closes the file.",
+        "key_points": [
+          "open() opens a file",
+          "Modes include r, w, a, and related binary modes",
+          "The with statement manages file cleanup",
+          "read and write methods access file contents"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["open", "with", "file modes"],
+      "optional_concepts": ["encoding", "binary mode"],
+      "follow_up_questions": [
+        "Why is the with statement preferred for file handling?",
+        "What is the difference between w and a modes?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "File Handling"],
+      "rag_tags": ["python", "files", "io"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_030",
+      "question_text": "What is a context manager in Python, and how does the with statement use it?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Context Managers",
+      "concepts": ["context manager", "with", "__enter__", "__exit__"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A context manager controls setup and cleanup around a block of code, and the with statement uses its context management protocol.",
+        "key_points": [
+          "__enter__ handles setup",
+          "__exit__ handles cleanup",
+          "The with statement ensures cleanup occurs",
+          "Context managers are useful for resources such as files and locks"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["context manager", "with"],
+      "optional_concepts": ["__enter__", "__exit__", "contextlib"],
+      "follow_up_questions": [
+        "How would you create a custom context manager?",
+        "What happens if an exception occurs inside the with block?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Resource Management"],
+      "rag_tags": ["python", "context-manager", "with"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_031",
+      "question_text": "What is the difference between a module and a package in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Modules and Packages",
+      "concepts": ["module", "package", "imports"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A module is a Python file containing code, while a package organizes related modules into a directory structure.",
+        "key_points": [
+          "A module is commonly a .py file",
+          "A package groups related modules",
+          "Packages support structured code organization",
+          "Modules and packages can be imported"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["module", "package"],
+      "optional_concepts": ["__init__.py", "import system"],
+      "follow_up_questions": [
+        "What is the purpose of __init__.py?",
+        "How would you import a module from a package?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Software Organization"],
+      "rag_tags": ["python", "modules", "packages"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_032",
+      "question_text": "What is the difference between import module and from module import name in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Modules and Imports",
+      "concepts": ["import", "from import", "namespaces"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "import module binds the module name in the local namespace, while from module import name directly binds a selected name.",
+        "key_points": [
+          "import module requires module.name access",
+          "from module import name directly imports the selected name",
+          "Direct imports can make name origins less explicit",
+          "Both forms load the referenced module according to Python's import system"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["import", "from import"],
+      "optional_concepts": ["namespace", "import alias"],
+      "follow_up_questions": [
+        "What is the purpose of import aliases?",
+        "Why can wildcard imports be problematic?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Modules"],
+      "rag_tags": ["python", "imports", "modules"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_033",
+      "question_text": "What is duck typing in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Python Object Model",
+      "concepts": ["duck typing", "dynamic typing", "interfaces"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Duck typing focuses on whether an object supports the required behavior rather than requiring it to belong to a specific type or class.",
+        "key_points": [
+          "Behavior is more important than explicit type",
+          "Objects can be used if they provide required operations",
+          "Duck typing supports flexible interfaces",
+          "It is associated with Python's dynamic typing style"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["duck typing", "behavior"],
+      "optional_concepts": ["dynamic typing", "protocols"],
+      "follow_up_questions": [
+        "How does duck typing differ from inheritance-based polymorphism?",
+        "Can duck typing be combined with static type hints?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Object Model"],
+      "rag_tags": ["python", "duck-typing", "dynamic-typing"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_034",
+      "question_text": "What is the Global Interpreter Lock (GIL) in CPython?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Python Internals",
+      "concepts": ["GIL", "CPython", "threads", "concurrency"],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "The GIL in traditional CPython implementations allows only one thread at a time to execute Python bytecode within a process, affecting CPU-bound multithreaded workloads.",
+        "key_points": [
+          "The GIL is associated with CPython",
+          "It restricts simultaneous execution of Python bytecode by threads",
+          "It can limit CPU-bound multithreading",
+          "I/O-bound programs can still benefit from threads",
+          "Multiprocessing can provide process-level parallelism"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["GIL", "CPython", "threads"],
+      "optional_concepts": ["CPU-bound", "I/O-bound", "multiprocessing"],
+      "follow_up_questions": [
+        "Why can I/O-bound applications still benefit from threads?",
+        "How can multiprocessing help with CPU-bound workloads?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Concurrency", "Python Internals"],
+      "rag_tags": ["python", "gil", "concurrency"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_035",
+      "question_text": "What is the difference between multiprocessing and multithreading in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Concurrency",
+      "concepts": ["multithreading", "multiprocessing", "concurrency", "parallelism"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Multithreading uses multiple threads within a process, while multiprocessing uses multiple processes; the choice depends on workload and Python implementation constraints.",
+        "key_points": [
+          "Threads share process memory",
+          "Processes have separate memory spaces",
+          "Threads are often useful for I/O-bound work",
+          "Processes can provide CPU parallelism",
+          "Process creation and communication can have higher overhead"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["multithreading", "multiprocessing"],
+      "optional_concepts": ["GIL", "CPU-bound", "I/O-bound"],
+      "follow_up_questions": [
+        "Which approach would you choose for CPU-intensive work in CPython?",
+        "What are the memory implications of using multiple processes?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Concurrency"],
+      "rag_tags": ["python", "threading", "multiprocessing"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_036",
+      "question_text": "How does Python manage memory, and what role does garbage collection play?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Memory Management",
+      "concepts": ["memory management", "reference counting", "garbage collection"],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "CPython primarily uses reference counting for memory management and also has a cyclic garbage collector to handle reference cycles.",
+        "key_points": [
+          "Objects are managed by Python's memory management system",
+          "CPython uses reference counting",
+          "Reference cycles can prevent simple reference counting from reclaiming objects",
+          "The cyclic garbage collector detects and handles cycles"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["memory management", "reference counting", "garbage collection"],
+      "optional_concepts": ["reference cycles", "gc module"],
+      "follow_up_questions": [
+        "Why can reference cycles cause problems for reference counting?",
+        "Can Python guarantee immediate memory release when an object becomes unreachable?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Memory Management"],
+      "rag_tags": ["python", "memory", "garbage-collection"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_037",
+      "question_text": "What is the difference between a set and a dictionary in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Structures",
+      "concepts": ["set", "dictionary", "hashing", "uniqueness"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A set stores unique elements, while a dictionary stores key-value pairs with unique keys.",
+        "key_points": [
+          "Sets store unique values",
+          "Dictionaries store key-value mappings",
+          "Both use hash-based lookup concepts",
+          "Dictionary keys must be hashable"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["set", "dictionary"],
+      "optional_concepts": ["hashing", "keys"],
+      "follow_up_questions": [
+        "Why must dictionary keys be hashable?",
+        "When would a set be more appropriate than a dictionary?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures"],
+      "rag_tags": ["python", "sets", "dictionaries"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_038",
+      "question_text": "What is the average time complexity of dictionary lookup in Python, and why is it efficient?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Structures and Complexity",
+      "concepts": ["dictionary", "hash table", "time complexity", "hashing"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Dictionary lookup is average-case O(1) because dictionaries use hash-based indexing, although worst-case behavior can degrade due to collisions.",
+        "key_points": [
+          "Average lookup is O(1)",
+          "Hashing maps keys to table positions",
+          "Collisions can affect performance",
+          "Worst-case complexity can be higher than O(1)"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["O(1)", "hashing", "dictionary lookup"],
+      "optional_concepts": ["collisions", "hash table"],
+      "follow_up_questions": [
+        "What happens when two keys have the same hash position?",
+        "Why is dictionary lookup not guaranteed to be O(1) in every case?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures", "Complexity Analysis"],
+      "rag_tags": ["python", "dictionary", "hashing", "complexity"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_039",
+      "question_text": "How would you remove duplicate elements from a Python list while preserving their original order?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Structures",
+      "concepts": ["duplicates", "sets", "order preservation", "list processing"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A common approach is to maintain a set of seen elements while iterating through the list and append an element only when it has not been seen before.",
+        "key_points": [
+          "Maintain a set of seen values",
+          "Iterate through the original list",
+          "Append only unseen values",
+          "The original order is preserved"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["duplicate removal", "order preservation"],
+      "optional_concepts": ["set", "time complexity"],
+      "follow_up_questions": [
+        "Why might simply converting the list to a set be insufficient?",
+        "What is the approximate time complexity of the seen-set approach?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Problem Solving"],
+      "rag_tags": ["python", "lists", "sets", "duplicates"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_040",
+      "question_text": "What is the difference between sort() and sorted() in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Sorting",
+      "concepts": ["sort", "sorted", "mutability", "sorting"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "list.sort() sorts a list in place and returns None, while sorted() returns a new sorted list and can accept any iterable.",
+        "key_points": [
+          "sort() modifies the list in place",
+          "sort() returns None",
+          "sorted() creates and returns a new list",
+          "sorted() works with general iterables"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["sort", "sorted", "in-place"],
+      "optional_concepts": ["key function", "reverse"],
+      "follow_up_questions": [
+        "When would you prefer sorted() over sort()?",
+        "Can sorted() sort a tuple?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Sorting"],
+      "rag_tags": ["python", "sorting", "lists"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_041",
+      "question_text": "What is the difference between /, //, and % operators in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Operators",
+      "concepts": ["division", "floor division", "modulo"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "/ performs true division, // performs floor division, and % returns the remainder.",
+        "key_points": [
+          "/ returns a division result",
+          "// performs floor division",
+          "% returns the remainder",
+          "Floor division rounds toward negative infinity"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["/", "//", "%"],
+      "optional_concepts": ["negative numbers", "numeric types"],
+      "follow_up_questions": [
+        "What is the result of -7 // 2 in Python?",
+        "Where can the modulo operator be useful?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Programming Fundamentals"],
+      "rag_tags": ["python", "operators", "division"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_042",
+      "question_text": "What is the difference between pass, break, and continue in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Control Flow",
+      "concepts": ["pass", "break", "continue", "loops"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "pass does nothing, break exits the nearest loop, and continue skips the rest of the current iteration and proceeds to the next iteration.",
+        "key_points": [
+          "pass is a placeholder statement",
+          "break terminates the loop",
+          "continue skips to the next iteration"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["pass", "break", "continue"],
+      "optional_concepts": ["nested loops"],
+      "follow_up_questions": [
+        "Does break terminate all nested loops?",
+        "When would pass be useful?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Control Flow"],
+      "rag_tags": ["python", "loops", "control-flow"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_043",
+      "question_text": "What is the difference between recursion and iteration in Python, and when might recursion be useful?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Algorithms",
+      "concepts": ["recursion", "iteration", "call stack"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Recursion solves a problem through function calls that reference smaller instances of the problem, while iteration repeatedly executes a loop.",
+        "key_points": [
+          "Recursive solutions call themselves",
+          "A base case is required",
+          "Iteration uses loops",
+          "Recursion can naturally represent tree and divide-and-conquer problems",
+          "Deep recursion can cause recursion-depth issues"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["recursion", "iteration", "base case"],
+      "optional_concepts": ["call stack", "recursion depth"],
+      "follow_up_questions": [
+        "What happens if a recursive function has no base case?",
+        "Why can iteration be more memory-efficient for some problems?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Algorithms"],
+      "rag_tags": ["python", "recursion", "iteration"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_044",
+      "question_text": "What is the difference between a list and a deque for queue-like operations in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Structures",
+      "concepts": ["list", "deque", "queue", "time complexity"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A deque is designed for efficient insertion and removal from both ends, while removing from the front of a list generally requires shifting elements.",
+        "key_points": [
+          "deque supports efficient operations at both ends",
+          "list pop(0) requires shifting remaining elements",
+          "collections.deque is appropriate for queue behavior",
+          "Choice of structure depends on access patterns"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["list", "deque", "queue"],
+      "optional_concepts": ["O(1)", "collections.deque"],
+      "follow_up_questions": [
+        "Why is deque more efficient for removing from the left?",
+        "When would you still choose a list?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures", "Complexity Analysis"],
+      "rag_tags": ["python", "deque", "queue"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_045",
+      "question_text": "What is the purpose of type hints in Python?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Type Hints",
+      "concepts": ["type hints", "static analysis", "readability"],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Type hints annotate expected types for variables, parameters, and return values, improving readability and enabling static analysis tools.",
+        "key_points": [
+          "Type hints document expected types",
+          "They help static type checkers",
+          "They improve code readability",
+          "They generally do not enforce types at runtime by themselves"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["type hints", "static analysis"],
+      "optional_concepts": ["mypy", "typing module", "runtime behavior"],
+      "follow_up_questions": [
+        "Do type hints automatically prevent invalid types at runtime?",
+        "How can type hints help in a large project?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Software Engineering"],
+      "rag_tags": ["python", "type-hints", "typing"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_046",
+      "question_text": "What is a dataclass in Python, and when would you use one?",
+      "question_type": "technical",
+      "domain": "Python",
+      "topic": "Data Modeling",
+      "concepts": ["dataclass", "data containers", "generated methods"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A dataclass provides a convenient way to define classes primarily used for storing data while automatically generating methods such as __init__ and __repr__.",
+        "key_points": [
+          "dataclasses reduce boilerplate",
+          "The @dataclass decorator is used",
+          "Common methods can be generated automatically",
+          "They are useful for structured data objects"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["dataclass", "data modeling"],
+      "optional_concepts": ["@dataclass", "frozen", "default_factory"],
+      "follow_up_questions": [
+        "What problem do dataclasses solve compared with regular classes?",
+        "What does frozen=True do?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "OOP", "Data Modeling"],
+      "rag_tags": ["python", "dataclass", "oop"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_047",
+      "question_text": "A Python application becomes slow when processing a very large file. What techniques could you use to reduce memory usage?",
+      "question_type": "scenario",
+      "domain": "Python",
+      "topic": "Performance Optimization",
+      "concepts": ["memory efficiency", "generators", "streaming", "file processing"],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "The application should process the file incrementally instead of loading the entire file into memory, using techniques such as iteration, generators, or chunked reads.",
+        "key_points": [
+          "Avoid loading the entire file at once",
+          "Process data incrementally",
+          "Use generators where appropriate",
+          "Read files in chunks when suitable",
+          "Release unnecessary references"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["incremental processing", "memory efficiency"],
+      "optional_concepts": ["generators", "chunking", "streaming"],
+      "follow_up_questions": [
+        "Why would a generator help in this situation?",
+        "How would you process a CSV file that is larger than available RAM?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Performance Optimization"],
+      "rag_tags": ["python", "performance", "memory", "generators"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_048",
+      "question_text": "A Python program makes many API or database requests and spends most of its time waiting for responses. How would you improve its performance?",
+      "question_type": "scenario",
+      "domain": "Python",
+      "topic": "Concurrency and Performance",
+      "concepts": ["I/O-bound operations", "concurrency", "asyncio", "threading"],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "Because the workload is I/O-bound, concurrency can improve throughput by allowing other work to proceed while requests are waiting, using approaches such as asyncio or appropriate threading.",
+        "key_points": [
+          "The workload is primarily I/O-bound",
+          "Concurrent execution can overlap waiting time",
+          "asyncio can be effective for asynchronous I/O",
+          "Threading can also help with suitable blocking I/O",
+          "The chosen approach should match the libraries and workload"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["I/O-bound", "concurrency"],
+      "optional_concepts": ["asyncio", "threading", "connection pooling"],
+      "follow_up_questions": [
+        "Why might asyncio be preferable to creating a very large number of threads?",
+        "Would multiprocessing be the first choice for this workload?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Concurrency", "Performance"],
+      "rag_tags": ["python", "asyncio", "io", "performance"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_049",
+      "question_text": "A Python function works correctly for small inputs but becomes extremely slow for large inputs. How would you identify and fix the performance problem?",
+      "question_type": "scenario",
+      "domain": "Python",
+      "topic": "Performance Optimization",
+      "concepts": ["profiling", "time complexity", "optimization", "benchmarking"],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "The developer should profile the program to locate the bottleneck, analyze the algorithm's complexity, and optimize the dominant operation rather than guessing.",
+        "key_points": [
+          "Measure performance before optimizing",
+          "Use profiling tools to locate bottlenecks",
+          "Analyze algorithmic time complexity",
+          "Optimize the dominant expensive operation",
+          "Benchmark the revised implementation"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["profiling", "time complexity", "bottleneck"],
+      "optional_concepts": ["cProfile", "benchmarking", "algorithmic optimization"],
+      "follow_up_questions": [
+        "Which Python tools can help identify performance bottlenecks?",
+        "Why should you profile before optimizing?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Performance Optimization", "Problem Solving"],
+      "rag_tags": ["python", "profiling", "optimization"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+
+    {
+      "question_id": "PY_050",
+      "question_text": "You are designing a Python application that must process millions of records efficiently. What factors would you consider when choosing Python data structures and processing techniques?",
+      "question_type": "scenario",
+      "domain": "Python",
+      "topic": "Scalable Data Processing",
+      "concepts": ["data structures", "time complexity", "memory efficiency", "stream processing"],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "The choice should consider access patterns, time complexity, memory consumption, data volume, and whether data can be processed incrementally.",
+        "key_points": [
+          "Choose structures based on access and update patterns",
+          "Consider time complexity of frequent operations",
+          "Consider memory consumption",
+          "Use generators or streaming for large datasets when appropriate",
+          "Avoid unnecessary copies and repeated computations"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.30,
+        "relevance": 0.20,
+        "completeness": 0.15
+      },
+      "required_concepts": ["data structure selection", "time complexity", "memory efficiency"],
+      "optional_concepts": ["generators", "streaming", "caching", "profiling"],
+      "follow_up_questions": [
+        "How would you choose between a list, set, dictionary, and deque?",
+        "How can generators help when processing millions of records?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": ["Python", "Data Structures", "Performance Optimization"],
+      "rag_tags": ["python", "scalability", "performance", "data-structures"],
+      "answer_modes": ["text", "audio", "video"],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    
+  
+    {
+      "question_id": "ML_DL_001",
+      "question_text": "What is the difference between classification and regression?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Supervised Learning",
+      "concepts": [
+        "classification",
+        "regression"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Classification predicts discrete labels, while regression predicts continuous numerical values.",
+        "key_points": [
+          "Classification predicts categorical labels",
+          "Regression predicts continuous values",
+          "Both learn from labeled data"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "classification"
+      ],
+      "optional_concepts": [
+        "regression"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of classification?",
+        "What is an important limitation or trade-off of classification?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Supervised Learning"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "supervised_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_002",
+      "question_text": "What is the bias-variance tradeoff in machine learning?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Model Generalization",
+      "concepts": [
+        "bias",
+        "variance"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Bias reflects overly simple assumptions, while variance reflects sensitivity to training data; good generalization requires balancing them.",
+        "key_points": [
+          "High bias is associated with underfitting",
+          "High variance is associated with overfitting",
+          "The goal is good generalization"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "bias"
+      ],
+      "optional_concepts": [
+        "variance"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of bias?",
+        "What is an important limitation or trade-off of bias?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Model Generalization"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "model_generalization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_003",
+      "question_text": "What is cross-validation, and why is it used?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Model Evaluation",
+      "concepts": [
+        "cross-validation",
+        "folds"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Cross-validation repeatedly splits training data into folds to estimate generalization and support model selection.",
+        "key_points": [
+          "Data is divided into folds",
+          "Each fold is used for validation in turn",
+          "Results are aggregated"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "cross-validation"
+      ],
+      "optional_concepts": [
+        "folds"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of cross-validation?",
+        "What is an important limitation or trade-off of cross-validation?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Model Evaluation"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "model_evaluation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_004",
+      "question_text": "What is the difference between a model parameter and a hyperparameter?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Model Training",
+      "concepts": [
+        "parameter",
+        "hyperparameter"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Parameters are learned from data during training, while hyperparameters are chosen to control the learning process.",
+        "key_points": [
+          "Parameters are learned",
+          "Hyperparameters are configured externally",
+          "Learning rate is a hyperparameter"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "parameter"
+      ],
+      "optional_concepts": [
+        "hyperparameter"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of parameter?",
+        "What is an important limitation or trade-off of parameter?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Model Training"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "model_training"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_005",
+      "question_text": "What is regularization, and how does it help prevent overfitting?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Regularization",
+      "concepts": [
+        "regularization",
+        "overfitting"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Regularization constrains model complexity so the model can generalize better to unseen data.",
+        "key_points": [
+          "It discourages complex models",
+          "It can add a penalty to the objective",
+          "It helps reduce overfitting"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "regularization"
+      ],
+      "optional_concepts": [
+        "overfitting"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of regularization?",
+        "What is an important limitation or trade-off of regularization?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Regularization"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "regularization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_006",
+      "question_text": "What is the difference between L1 and L2 regularization?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Regularization",
+      "concepts": [
+        "L1",
+        "L2"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "L1 penalizes absolute weights and can create sparse models, while L2 penalizes squared weights and generally shrinks weights.",
+        "key_points": [
+          "L1 uses absolute-value penalties",
+          "L1 can produce zero weights",
+          "L2 uses squared penalties"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "L1"
+      ],
+      "optional_concepts": [
+        "L2"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of L1?",
+        "What is an important limitation or trade-off of L1?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Regularization"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "regularization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_007",
+      "question_text": "What is gradient descent, and what does the learning rate control?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Optimization",
+      "concepts": [
+        "gradient descent",
+        "learning rate"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Gradient descent updates parameters opposite the loss gradient, while the learning rate controls the step size.",
+        "key_points": [
+          "Gradients guide parameter updates",
+          "Updates move toward lower loss",
+          "Learning rate controls step size"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "gradient descent"
+      ],
+      "optional_concepts": [
+        "learning rate"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of gradient descent?",
+        "What is an important limitation or trade-off of gradient descent?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Optimization"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "optimization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_008",
+      "question_text": "How does stochastic gradient descent differ from batch gradient descent?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Optimization",
+      "concepts": [
+        "SGD",
+        "batch gradient descent"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "SGD updates parameters using individual examples, while batch gradient descent uses the full training set; mini-batch lies between them.",
+        "key_points": [
+          "SGD uses one example per update",
+          "Batch uses the full dataset",
+          "Mini-batch uses a subset"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "SGD"
+      ],
+      "optional_concepts": [
+        "batch gradient descent"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of SGD?",
+        "What is an important limitation or trade-off of SGD?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Optimization"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "optimization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_009",
+      "question_text": "What is a loss function, and how is it different from an evaluation metric?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Model Evaluation",
+      "concepts": [
+        "loss function",
+        "evaluation metric"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A loss function is optimized during training, while an evaluation metric measures performance for interpretation or comparison.",
+        "key_points": [
+          "Loss guides optimization",
+          "Metrics measure performance",
+          "They can be different"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "loss function"
+      ],
+      "optional_concepts": [
+        "evaluation metric"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of loss function?",
+        "What is an important limitation or trade-off of loss function?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Model Evaluation"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "model_evaluation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_010",
+      "question_text": "What is data leakage and why is it dangerous?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Data Preparation",
+      "concepts": [
+        "data leakage",
+        "future information"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Data leakage occurs when information unavailable at prediction time improperly enters training or evaluation, producing overly optimistic results.",
+        "key_points": [
+          "Leakage uses forbidden information",
+          "It makes evaluation unreliable",
+          "Preprocessing can also cause leakage"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "data leakage"
+      ],
+      "optional_concepts": [
+        "future information"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of data leakage?",
+        "What is an important limitation or trade-off of data leakage?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Data Preparation"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "data_preparation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_011",
+      "question_text": "Why is feature scaling important for some machine learning algorithms?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Preprocessing",
+      "concepts": [
+        "feature scaling",
+        "standardization"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Scaling puts numerical features on comparable ranges, helping distance calculations and gradient-based optimization.",
+        "key_points": [
+          "Features may have different ranges",
+          "Distance methods are scale-sensitive",
+          "Gradient optimization can benefit"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "feature scaling"
+      ],
+      "optional_concepts": [
+        "standardization"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of feature scaling?",
+        "What is an important limitation or trade-off of feature scaling?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Preprocessing"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "preprocessing"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_012",
+      "question_text": "What is the difference between normalization and standardization?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Preprocessing",
+      "concepts": [
+        "normalization",
+        "standardization"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Normalization commonly maps values to a bounded range, while standardization centers by the mean and scales by standard deviation.",
+        "key_points": [
+          "Normalization can use a fixed range",
+          "Standardization uses mean and standard deviation",
+          "Both scale features"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "normalization"
+      ],
+      "optional_concepts": [
+        "standardization"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of normalization?",
+        "What is an important limitation or trade-off of normalization?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Preprocessing"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "preprocessing"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_013",
+      "question_text": "What is an ensemble method and why can it improve predictions?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Ensemble Learning",
+      "concepts": [
+        "ensemble",
+        "diversity"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "An ensemble combines multiple models so useful diversity can reduce errors and improve robustness.",
+        "key_points": [
+          "Multiple models contribute",
+          "Errors can partially cancel",
+          "Diversity is useful"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "ensemble"
+      ],
+      "optional_concepts": [
+        "diversity"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of ensemble?",
+        "What is an important limitation or trade-off of ensemble?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Ensemble Learning"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "ensemble_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_014",
+      "question_text": "How does a decision tree choose a split?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Decision Trees",
+      "concepts": [
+        "split criterion",
+        "impurity"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "A decision tree evaluates candidate splits using an impurity or loss criterion and chooses the split with the best improvement.",
+        "key_points": [
+          "Candidate features and thresholds are evaluated",
+          "Impurity is measured",
+          "The best improvement is selected"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "split criterion"
+      ],
+      "optional_concepts": [
+        "impurity"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of split criterion?",
+        "What is an important limitation or trade-off of split criterion?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Decision Trees"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "decision_trees"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_015",
+      "question_text": "What is random forest and why does it reduce variance?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Ensemble Learning",
+      "concepts": [
+        "random forest",
+        "bagging"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Random forest combines many randomized decision trees and aggregates their predictions, making the model more robust than one tree.",
+        "key_points": [
+          "Uses many trees",
+          "Uses randomized samples or features",
+          "Aggregation reduces variance"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "random forest"
+      ],
+      "optional_concepts": [
+        "bagging"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of random forest?",
+        "What is an important limitation or trade-off of random forest?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Ensemble Learning"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "ensemble_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_016",
+      "question_text": "What is boosting in machine learning?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Ensemble Learning",
+      "concepts": [
+        "boosting",
+        "weak learners"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Boosting builds models sequentially so later learners focus on errors or difficult examples from earlier learners.",
+        "key_points": [
+          "Learners are sequential",
+          "Later learners focus on errors",
+          "Weak learners form a stronger ensemble"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "boosting"
+      ],
+      "optional_concepts": [
+        "weak learners"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of boosting?",
+        "What is an important limitation or trade-off of boosting?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Ensemble Learning"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "ensemble_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_017",
+      "question_text": "What is PCA and why is it used?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Dimensionality Reduction",
+      "concepts": [
+        "PCA",
+        "explained variance"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "PCA transforms features into orthogonal principal components ordered by explained variance and can reduce dimensionality.",
+        "key_points": [
+          "Creates principal components",
+          "Components capture variance",
+          "It can reduce dimensions"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "PCA"
+      ],
+      "optional_concepts": [
+        "explained variance"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of PCA?",
+        "What is an important limitation or trade-off of PCA?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Dimensionality Reduction"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "dimensionality_reduction"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_018",
+      "question_text": "What is clustering and how is it different from classification?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Unsupervised Learning",
+      "concepts": [
+        "clustering",
+        "classification"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Clustering discovers groups in unlabeled data, while classification learns to assign examples to predefined labeled classes.",
+        "key_points": [
+          "Clustering is generally unsupervised",
+          "It discovers groups",
+          "Classification uses labels"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "clustering"
+      ],
+      "optional_concepts": [
+        "classification"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of clustering?",
+        "What is an important limitation or trade-off of clustering?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Unsupervised Learning"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "unsupervised_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_019",
+      "question_text": "How does k-means clustering work?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Clustering",
+      "concepts": [
+        "k-means",
+        "centroid"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "K-means assigns points to the nearest centroid, recomputes centroids, and repeats until convergence or a stopping condition.",
+        "key_points": [
+          "Choose k clusters",
+          "Assign points to nearest centroid",
+          "Recompute centroids"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "k-means"
+      ],
+      "optional_concepts": [
+        "centroid"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of k-means?",
+        "What is an important limitation or trade-off of k-means?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Clustering"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "clustering"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_020",
+      "question_text": "What is a confusion matrix used for?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Classification Evaluation",
+      "concepts": [
+        "confusion matrix",
+        "precision and recall"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A confusion matrix summarizes predicted versus actual classes and provides counts for metrics such as precision and recall.",
+        "key_points": [
+          "Shows actual versus predicted classes",
+          "Contains TP TN FP FN",
+          "Supports classification metrics"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "confusion matrix"
+      ],
+      "optional_concepts": [
+        "precision and recall"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of confusion matrix?",
+        "What is an important limitation or trade-off of confusion matrix?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Classification Evaluation"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "classification_evaluation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_021",
+      "question_text": "What is the difference between precision and recall?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Classification Evaluation",
+      "concepts": [
+        "precision",
+        "recall"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Precision measures the correctness of predicted positives, while recall measures how many actual positives are detected.",
+        "key_points": [
+          "Precision focuses on false positives",
+          "Recall focuses on false negatives",
+          "Both use TP"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "precision"
+      ],
+      "optional_concepts": [
+        "recall"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of precision?",
+        "What is an important limitation or trade-off of precision?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Classification Evaluation"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "classification_evaluation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_022",
+      "question_text": "What is ROC-AUC and what does a higher value indicate?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Classification Evaluation",
+      "concepts": [
+        "ROC-AUC",
+        "discrimination"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "ROC-AUC summarizes a classifier's ability to rank positives above negatives across thresholds; higher values generally indicate better discrimination.",
+        "key_points": [
+          "ROC uses TPR and FPR",
+          "AUC summarizes the curve",
+          "Higher AUC means better discrimination"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "ROC-AUC"
+      ],
+      "optional_concepts": [
+        "discrimination"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of ROC-AUC?",
+        "What is an important limitation or trade-off of ROC-AUC?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Classification Evaluation"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "classification_evaluation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_023",
+      "question_text": "What is class imbalance and how can it affect evaluation?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Classification",
+      "concepts": [
+        "class imbalance",
+        "minority class"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Class imbalance means classes have different frequencies, so accuracy can hide poor minority-class performance.",
+        "key_points": [
+          "One class can dominate",
+          "Accuracy may mislead",
+          "Precision recall or F1 can be more informative"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "class imbalance"
+      ],
+      "optional_concepts": [
+        "minority class"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of class imbalance?",
+        "What is an important limitation or trade-off of class imbalance?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Classification"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "classification"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_024",
+      "question_text": "What is early stopping and why is it useful?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Model Training",
+      "concepts": [
+        "early stopping",
+        "validation performance"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Early stopping monitors validation performance and stops training when improvement stalls, helping prevent overfitting.",
+        "key_points": [
+          "Monitor validation data",
+          "Use a stopping condition or patience",
+          "Can reduce overfitting"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "early stopping"
+      ],
+      "optional_concepts": [
+        "validation performance"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of early stopping?",
+        "What is an important limitation or trade-off of early stopping?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Model Training"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "model_training"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_025",
+      "question_text": "What is concept drift and why does it matter after deployment?",
+      "question_type": "technical",
+      "domain": "Machine Learning",
+      "topic": "Production ML",
+      "concepts": [
+        "concept drift",
+        "monitoring"
+      ],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "Concept drift occurs when the relationship between inputs and the target changes over time, causing deployed performance to degrade.",
+        "key_points": [
+          "The data-generating relationship can change",
+          "Performance can degrade",
+          "Monitoring and retraining may be needed"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "concept drift"
+      ],
+      "optional_concepts": [
+        "monitoring"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of concept drift?",
+        "What is an important limitation or trade-off of concept drift?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Machine Learning",
+        "Production ML"
+      ],
+      "rag_tags": [
+        "machine_learning",
+        "production_ml"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_026",
+      "question_text": "Why are activation functions used in neural networks?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Networks",
+      "concepts": [
+        "activation function",
+        "nonlinearity"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Activation functions introduce nonlinearity so neural networks can model complex relationships.",
+        "key_points": [
+          "They introduce nonlinearity",
+          "They enable complex functions",
+          "Without them stacked linear layers remain linear"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "activation function"
+      ],
+      "optional_concepts": [
+        "nonlinearity"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of activation function?",
+        "What is an important limitation or trade-off of activation function?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Neural Networks"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "neural_networks"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_027",
+      "question_text": "What is the role of the forward pass in a neural network?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Networks",
+      "concepts": [
+        "forward pass",
+        "weights"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "The forward pass propagates inputs through layers using weights, biases and activations to produce an output.",
+        "key_points": [
+          "Inputs enter the network",
+          "Layers transform activations",
+          "The output is a prediction"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "forward pass"
+      ],
+      "optional_concepts": [
+        "weights"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of forward pass?",
+        "What is an important limitation or trade-off of forward pass?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Neural Networks"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "neural_networks"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_028",
+      "question_text": "What is backpropagation and how does it train a neural network?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Network Training",
+      "concepts": [
+        "backpropagation",
+        "chain rule"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Backpropagation computes gradients of the loss with respect to parameters using the chain rule so an optimizer can update them.",
+        "key_points": [
+          "Gradients are computed",
+          "The chain rule is used",
+          "An optimizer updates parameters"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "backpropagation"
+      ],
+      "optional_concepts": [
+        "chain rule"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of backpropagation?",
+        "What is an important limitation or trade-off of backpropagation?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Neural Network Training"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "neural_network_training"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_029",
+      "question_text": "What is the vanishing-gradient problem?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Network Training",
+      "concepts": [
+        "vanishing gradient",
+        "small gradients"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Vanishing gradients occur when gradients become very small during backpropagation, causing early layers to learn slowly.",
+        "key_points": [
+          "Gradients shrink",
+          "Early layers receive small updates",
+          "Deep networks become harder to train"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "vanishing gradient"
+      ],
+      "optional_concepts": [
+        "small gradients"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of vanishing gradient?",
+        "What is an important limitation or trade-off of vanishing gradient?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Neural Network Training"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "neural_network_training"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_030",
+      "question_text": "What is the exploding-gradient problem and how can it be mitigated?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Network Training",
+      "concepts": [
+        "exploding gradient",
+        "gradient clipping"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Exploding gradients become excessively large and cause unstable updates; gradient clipping and suitable training choices can help.",
+        "key_points": [
+          "Gradients become large",
+          "Training becomes unstable",
+          "Gradient clipping can limit magnitude"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "exploding gradient"
+      ],
+      "optional_concepts": [
+        "gradient clipping"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of exploding gradient?",
+        "What is an important limitation or trade-off of exploding gradient?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Neural Network Training"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "neural_network_training"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_031",
+      "question_text": "What is a CNN and why is it effective for images?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "CNN",
+      "concepts": [
+        "CNN",
+        "convolution"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "A CNN learns convolutional filters over local regions and reuses weights to detect spatial patterns efficiently.",
+        "key_points": [
+          "Filters scan local regions",
+          "Weights are shared",
+          "Deeper layers learn complex patterns"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "CNN"
+      ],
+      "optional_concepts": [
+        "convolution"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of CNN?",
+        "What is an important limitation or trade-off of CNN?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "CNN"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "cnn"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_032",
+      "question_text": "What is the purpose of pooling in a CNN?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "CNN",
+      "concepts": [
+        "pooling",
+        "downsampling"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Pooling downsamples feature maps and summarizes local activations, reducing spatial size and computation.",
+        "key_points": [
+          "Reduces spatial dimensions",
+          "Summarizes neighborhoods",
+          "Can reduce computation"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "pooling"
+      ],
+      "optional_concepts": [
+        "downsampling"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of pooling?",
+        "What is an important limitation or trade-off of pooling?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "CNN"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "cnn"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_033",
+      "question_text": "What is batch normalization and how can it help training?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Neural Network Training",
+      "concepts": [
+        "batch normalization",
+        "training stability"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Batch normalization normalizes intermediate activations using batch statistics during training and can stabilize optimization.",
+        "key_points": [
+          "Normalizes activations",
+          "Uses batch statistics during training",
+          "Can stabilize optimization"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "batch normalization"
+      ],
+      "optional_concepts": [
+        "training stability"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of batch normalization?",
+        "What is an important limitation or trade-off of batch normalization?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Neural Network Training"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "neural_network_training"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_034",
+      "question_text": "What is dropout and how does it reduce overfitting?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Regularization",
+      "concepts": [
+        "dropout",
+        "regularization"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Dropout randomly deactivates a fraction of units during training, reducing reliance on specific activations and acting as regularization.",
+        "key_points": [
+          "Randomly drops units",
+          "Acts as regularization",
+          "Training and inference behavior differ"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "dropout"
+      ],
+      "optional_concepts": [
+        "regularization"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of dropout?",
+        "What is an important limitation or trade-off of dropout?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Regularization"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "regularization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_035",
+      "question_text": "What is transfer learning and why is it useful?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Transfer Learning",
+      "concepts": [
+        "transfer learning",
+        "pretrained model"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Transfer learning reuses representations learned by a pretrained model for a related target task, reducing training and data requirements.",
+        "key_points": [
+          "Starts from pretrained knowledge",
+          "Reuses representations",
+          "Can reduce data and training needs"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "transfer learning"
+      ],
+      "optional_concepts": [
+        "pretrained model"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of transfer learning?",
+        "What is an important limitation or trade-off of transfer learning?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Transfer Learning"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "transfer_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_036",
+      "question_text": "What is fine-tuning of a pretrained neural network?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Transfer Learning",
+      "concepts": [
+        "fine-tuning",
+        "pretrained weights"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Fine-tuning continues training pretrained weights on a target dataset so the representations adapt to the target task.",
+        "key_points": [
+          "Starts from pretrained weights",
+          "Uses target data",
+          "Some or all layers may be updated"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "fine-tuning"
+      ],
+      "optional_concepts": [
+        "pretrained weights"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of fine-tuning?",
+        "What is an important limitation or trade-off of fine-tuning?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Transfer Learning"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "transfer_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_037",
+      "question_text": "What is data augmentation and why is it useful for image classification?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Computer Vision",
+      "concepts": [
+        "data augmentation",
+        "label-preserving transformations"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "Data augmentation creates varied training examples using label-preserving transformations, improving generalization.",
+        "key_points": [
+          "Creates varied examples",
+          "Preserves labels",
+          "Can reduce overfitting"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "data augmentation"
+      ],
+      "optional_concepts": [
+        "label-preserving transformations"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of data augmentation?",
+        "What is an important limitation or trade-off of data augmentation?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Computer Vision"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "computer_vision"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_038",
+      "question_text": "What is an embedding in deep learning and NLP?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Representation Learning",
+      "concepts": [
+        "embedding",
+        "vector representation"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "An embedding maps inputs to dense vectors that capture useful relationships in a continuous representation space.",
+        "key_points": [
+          "Uses dense vectors",
+          "Similar items can be nearby",
+          "Useful for retrieval and similarity"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "embedding"
+      ],
+      "optional_concepts": [
+        "vector representation"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of embedding?",
+        "What is an important limitation or trade-off of embedding?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Representation Learning"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "representation_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_039",
+      "question_text": "What is an RNN and why is it useful for sequential data?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Sequence Models",
+      "concepts": [
+        "RNN",
+        "hidden state"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "An RNN processes sequence elements recurrently while maintaining a hidden state that carries information across time steps.",
+        "key_points": [
+          "Processes sequences",
+          "Maintains hidden state",
+          "Shares parameters across time"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "RNN"
+      ],
+      "optional_concepts": [
+        "hidden state"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of RNN?",
+        "What is an important limitation or trade-off of RNN?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Sequence Models"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "sequence_models"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_040",
+      "question_text": "What is the main idea behind LSTM networks?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Sequence Models",
+      "concepts": [
+        "LSTM",
+        "gates"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "LSTMs use gates and a cell state to control information flow and better preserve useful information over long sequences.",
+        "key_points": [
+          "Uses gates",
+          "Maintains cell state",
+          "Helps with long-term dependencies"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "LSTM"
+      ],
+      "optional_concepts": [
+        "gates"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of LSTM?",
+        "What is an important limitation or trade-off of LSTM?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Sequence Models"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "sequence_models"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_041",
+      "question_text": "What is attention and why is it useful in sequence models?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Transformers",
+      "concepts": [
+        "attention",
+        "query key value"
+      ],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "Attention weights different input positions according to relevance when constructing a context representation.",
+        "key_points": [
+          "Weights positions by relevance",
+          "Uses query-key relationships",
+          "Combines values"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "attention"
+      ],
+      "optional_concepts": [
+        "query key value"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of attention?",
+        "What is an important limitation or trade-off of attention?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Transformers"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "transformers"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_042",
+      "question_text": "What is a Transformer and how does self-attention differ from recurrence?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Transformers",
+      "concepts": [
+        "self-attention",
+        "parallelization"
+      ],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "Transformers use self-attention to relate sequence positions without recurrent step-by-step updates, enabling greater parallelism in training.",
+        "key_points": [
+          "Uses self-attention",
+          "Does not require recurrence for sequence mixing",
+          "Supports parallel training"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "self-attention"
+      ],
+      "optional_concepts": [
+        "parallelization"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of self-attention?",
+        "What is an important limitation or trade-off of self-attention?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Transformers"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "transformers"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_043",
+      "question_text": "What is an autoencoder and what do its encoder and decoder do?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Representation Learning",
+      "concepts": [
+        "autoencoder",
+        "reconstruction"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "An autoencoder maps input to a latent representation with an encoder and reconstructs it with a decoder.",
+        "key_points": [
+          "Encoder creates latent representation",
+          "Decoder reconstructs input",
+          "Training uses reconstruction error"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "autoencoder"
+      ],
+      "optional_concepts": [
+        "reconstruction"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of autoencoder?",
+        "What is an important limitation or trade-off of autoencoder?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Representation Learning"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "representation_learning"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_044",
+      "question_text": "What is batch size in neural-network training?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Optimization",
+      "concepts": [
+        "batch size",
+        "mini-batch"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Batch size is the number of examples used for one parameter update and affects memory use, gradient noise and throughput.",
+        "key_points": [
+          "Defines examples per update",
+          "Larger batches use more memory",
+          "Smaller batches give noisier estimates"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "batch size"
+      ],
+      "optional_concepts": [
+        "mini-batch"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of batch size?",
+        "What is an important limitation or trade-off of batch size?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Optimization"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "optimization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_045",
+      "question_text": "What is the purpose of cross-entropy loss in classification?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Loss Functions",
+      "concepts": [
+        "cross-entropy",
+        "class probabilities"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Cross-entropy measures disagreement between target labels and predicted class probabilities and is commonly optimized for classification.",
+        "key_points": [
+          "Uses predicted probabilities",
+          "Penalizes incorrect confident predictions",
+          "Common for classification"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "cross-entropy"
+      ],
+      "optional_concepts": [
+        "class probabilities"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of cross-entropy?",
+        "What is an important limitation or trade-off of cross-entropy?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Loss Functions"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "loss_functions"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_046",
+      "question_text": "What is Adam and why is it commonly used to train neural networks?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Optimization",
+      "concepts": [
+        "Adam",
+        "adaptive optimization"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Adam is an adaptive optimization algorithm that uses estimates of first and second moments of gradients to adjust parameter updates.",
+        "key_points": [
+          "Tracks gradient moments",
+          "Uses adaptive step sizes",
+          "Often works well for neural-network training"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "Adam"
+      ],
+      "optional_concepts": [
+        "adaptive optimization"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of Adam?",
+        "What is an important limitation or trade-off of Adam?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Optimization"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "optimization"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_047",
+      "question_text": "What is receptive field in a convolutional neural network?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "CNN",
+      "concepts": [
+        "receptive field",
+        "CNN"
+      ],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "The receptive field of a unit is the region of the original input that can influence that unit's activation.",
+        "key_points": [
+          "It describes input influence",
+          "Deeper layers can have larger receptive fields",
+          "Kernel and stride affect it"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "receptive field"
+      ],
+      "optional_concepts": [
+        "CNN"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of receptive field?",
+        "What is an important limitation or trade-off of receptive field?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "CNN"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "cnn"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_048",
+      "question_text": "Why are residual connections used in deep neural networks?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Model Architecture",
+      "concepts": [
+        "residual connection",
+        "skip connection"
+      ],
+      "difficulty": "hard",
+      "expected_answer": {
+        "summary": "Residual connections provide shortcut paths that make gradient flow easier and help train deeper networks.",
+        "key_points": [
+          "Creates shortcut paths",
+          "Improves gradient flow",
+          "Used in residual architectures"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "residual connection"
+      ],
+      "optional_concepts": [
+        "skip connection"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of residual connection?",
+        "What is an important limitation or trade-off of residual connection?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Model Architecture"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "model_architecture"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_049",
+      "question_text": "What is the difference between training loss and validation loss?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Model Evaluation",
+      "concepts": [
+        "training loss",
+        "validation loss"
+      ],
+      "difficulty": "medium",
+      "expected_answer": {
+        "summary": "Training loss is computed on training data, while validation loss is computed on held-out validation data and helps assess generalization during development.",
+        "key_points": [
+          "Training loss uses training data",
+          "Validation loss uses held-out data",
+          "A growing gap can indicate overfitting"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "training loss"
+      ],
+      "optional_concepts": [
+        "validation loss"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of training loss?",
+        "What is an important limitation or trade-off of training loss?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Model Evaluation"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "model_evaluation"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    },
+    {
+      "question_id": "ML_DL_050",
+      "question_text": "Why must preprocessing be consistent between training and inference?",
+      "question_type": "technical",
+      "domain": "Deep Learning",
+      "topic": "Deployment",
+      "concepts": [
+        "preprocessing consistency",
+        "input distribution"
+      ],
+      "difficulty": "easy",
+      "expected_answer": {
+        "summary": "The model expects inputs transformed in the same compatible way as training data; inconsistent preprocessing can reduce prediction quality.",
+        "key_points": [
+          "Use compatible transformations",
+          "Maintain expected input distribution",
+          "Inconsistency can hurt predictions"
+        ]
+      },
+      "evaluation_criteria": {
+        "correctness": 0.35,
+        "concept_coverage": 0.3,
+        "relevance": 0.2,
+        "completeness": 0.15
+      },
+      "required_concepts": [
+        "preprocessing consistency"
+      ],
+      "optional_concepts": [
+        "input distribution"
+      ],
+      "follow_up_questions": [
+        "Can you give an example of preprocessing consistency?",
+        "What is an important limitation or trade-off of preprocessing consistency?"
+      ],
+      "difficulty_transition": {
+        "correct": "increase",
+        "partially_correct": "same",
+        "incorrect": "decrease"
+      },
+      "skills": [
+        "Deep Learning",
+        "Deployment"
+      ],
+      "rag_tags": [
+        "deep_learning",
+        "deployment"
+      ],
+      "answer_modes": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "metadata": {
+        "source": "AURA_question_bank",
+        "validated": false
+      }
+    }
+  ]
+}
