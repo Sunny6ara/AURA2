@@ -41,6 +41,6 @@ def rag_query(
     )
     return {
         "query": payload.query,
-        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_model": "sklearn-hashing-384 (lexical retrieval; not MiniLM)",
         "results": results,
     }

@@ -1,8 +1,7 @@
-"""Pre-caches sentence-transformers/all-MiniLM-L6-v2 during Render build."""
-from app.ml.embedder import get_embedder
+"""Render Free build hook: intentionally does not preload ML models.
 
-
+AURA uses a lightweight sklearn hashing encoder at runtime. The trained Random
+Forest and TF-IDF artifacts are loaded lazily on the first evaluation request.
+"""
 if __name__ == "__main__":
-    embedder = get_embedder()
-    _ = embedder.encode(["AURA warmup"], show_progress_bar=False)
-    print("Pre-cached embedding model successfully.")
+    print("AURA lightweight build: skipped PyTorch/MiniLM model preloading.")

@@ -20,9 +20,9 @@ SECTION_PRIORITY = {
 
 class AuraRagEngine:
     """
-    Persistent local vector-store RAG engine extending 13_rag_resume_screening.ipynb.
-    Stores chunk metadata in JSON and normalized 384-d all-MiniLM-L6-v2 embeddings
-    in a numpy .npy matrix under backend/vector_store/.
+    Persistent local vector-store RAG engine. Stores chunk metadata and normalized
+    384-d memory-light hashing vectors under backend/vector_store/. The vectors are
+    lexical retrieval features, not MiniLM semantic embeddings.
     Indexes both candidate resume evidence chunks and technical knowledge chunks
     from datasets/questions.json.
     """
@@ -40,16 +40,26 @@ class AuraRagEngine:
     def _emb_path(self) -> Path:
         return settings.vector_store_dir / "embeddings.npy"
 
+    @property
+    def _backend_path(self) -> Path:
+        return settings.vector_store_dir / "embedding_backend.txt"
+
     def _get_embedder(self):
         return get_embedder()
 
     def _load_if_exists(self) -> None:
         if self._loaded:
             return
-        if self._meta_path.exists() and self._emb_path.exists():
+        # Old vector stores may contain MiniLM vectors. Do not compare them with
+        # hashing vectors: rebuild the index once when the encoder changes.
+        backend_ok = self._backend_path.exists() and self._backend_path.read_text(encoding="utf-8").strip() == "hashing-384-v1"
+        if backend_ok and self._meta_path.exists() and self._emb_path.exists():
             with self._meta_path.open("r", encoding="utf-8") as f:
                 self._chunks = json.load(f)
             self._embeddings = np.load(self._emb_path)
+            if self._embeddings.ndim != 2 or self._embeddings.shape[1] != 384 or len(self._chunks) != len(self._embeddings):
+                self._chunks = []
+                self._embeddings = np.empty((0, 384), dtype=np.float32)
         else:
             self._chunks = []
             self._embeddings = np.empty((0, 384), dtype=np.float32)
@@ -62,6 +72,7 @@ class AuraRagEngine:
             np.save(self._emb_path, np.empty((0, 384), dtype=np.float32))
         else:
             np.save(self._emb_path, self._embeddings.astype(np.float32))
+        self._backend_path.write_text("hashing-384-v1", encoding="utf-8")
 
     def index_candidate_chunks(self, candidate: dict[str, Any]) -> int:
         """

@@ -37,7 +37,7 @@ class HybridAnswerEvaluator:
     """
     Production wrapper around the trained AURA Hybrid Random Forest model
     (models/hybrid/hybrid_evaluator_tuned.pkl + tfidf_vectorizer.pkl) and
-    sentence-transformers/all-MiniLM-L6-v2.
+    the memory-light hashing encoder (not MiniLM).
 
     If the Colab sklearn 1.6.1 Tree pickle cannot be unpickled under the installed
     scikit-learn runtime, deterministically reconstructs the exact tuned estimator
@@ -51,7 +51,7 @@ class HybridAnswerEvaluator:
         self._embedder = None
         self._train_len_mean: float = 0.0
         self._train_len_std: float = 1.0
-        self._model_label: str = "Hybrid Random Forest (hybrid_evaluator_tuned.pkl)"
+        self._model_label: str = "Hybrid Random Forest (lite lexical feature mode; MiniLM benchmark calibration not guaranteed)"
         self._loaded: bool = False
 
     def _ensure_loaded(self) -> None:
@@ -79,7 +79,7 @@ class HybridAnswerEvaluator:
                 self._tfidf = cached["tfidf"]
                 self._train_len_mean = cached["train_len_mean"]
                 self._train_len_std = cached["train_len_std"]
-                self._model_label = "Hybrid Random Forest (rebuilt from best_hyperparameters.json)"
+                self._model_label = "Hybrid Random Forest (rebuilt; lite lexical feature mode)"
             else:
                 self._rebuild_runtime_model(local_cache)
 
@@ -149,7 +149,7 @@ class HybridAnswerEvaluator:
         self._tfidf = tfidf
         self._train_len_mean = mean
         self._train_len_std = std
-        self._model_label = "Hybrid Random Forest (rebuilt from best_hyperparameters.json)"
+        self._model_label = "Hybrid Random Forest (rebuilt; lite lexical feature mode)"
 
         joblib.dump(
             {

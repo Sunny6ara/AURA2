@@ -1,7 +1,5 @@
 from typing import Any
 
-from sentence_transformers import util
-
 from app.ml.embedder import get_embedder
 
 
@@ -63,14 +61,15 @@ class JobMatcher:
             ]
 
         embedder = self._get_embedder()
-        cand_emb = embedder.encode(candidate_skills, convert_to_tensor=True, normalize_embeddings=True)
-        job_emb = embedder.encode(job_skills, convert_to_tensor=True, normalize_embeddings=True)
-        sim_matrix = util.cos_sim(job_emb, cand_emb)
+        cand_emb = embedder.encode(candidate_skills, convert_to_numpy=True, normalize_embeddings=True)
+        job_emb = embedder.encode(job_skills, convert_to_numpy=True, normalize_embeddings=True)
+        # Both matrices are L2-normalized; dot product is cosine similarity.
+        sim_matrix = job_emb @ cand_emb.T
 
         results = []
         for idx, job_skill in enumerate(job_skills):
-            best_idx = int(sim_matrix[idx].argmax().item())
-            best_score = float(sim_matrix[idx][best_idx].item())
+            best_idx = int(sim_matrix[idx].argmax())
+            best_score = float(sim_matrix[idx, best_idx])
             results.append(
                 {
                     "job_skill": job_skill,

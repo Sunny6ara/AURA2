@@ -34,7 +34,7 @@ class Settings(BaseSettings):
     aura_data_dir: str = ""
     aura_database_url: str = ""
     aura_cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
-    aura_embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
+    aura_embedding_model: str = "sklearn-hashing-384 (memory-light lexical representation)"
     aura_qwen_endpoint: str = ""
 
     @property

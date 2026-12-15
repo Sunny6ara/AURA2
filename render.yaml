@@ -4,12 +4,8 @@ services:
     runtime: python
     plan: free
     healthCheckPath: /api/health
-    buildCommand: >-
-      pip install --upgrade pip &&
-      pip install -r backend/requirements-render.txt &&
-      cd backend &&
-      python build_render.py
-    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    buildCommand: pip install --no-cache-dir -r backend/requirements-render.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1 --limit-concurrency 8 --timeout-keep-alive 5
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.11
@@ -17,11 +13,13 @@ services:
         value: production
       - key: AURA_SECRET_KEY
         generateValue: true
-      - key: HF_HOME
-        value: /opt/render/project/src/backend/.hf_cache
       - key: OMP_NUM_THREADS
         value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
       - key: MKL_NUM_THREADS
+        value: "1"
+      - key: NUMEXPR_NUM_THREADS
         value: "1"
       - key: TOKENIZERS_PARALLELISM
         value: "false"
