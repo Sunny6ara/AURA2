@@ -209,7 +209,7 @@ export default function AssessmentSessionPage() {
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2 text-sm font-semibold">
                       <Cpu className="h-4 w-4 text-violet-500" />
-                      <span>Live ML Evaluation ({activeQ.response.evaluator_model})</span>
+                      <span>Live ML Evaluation (Hybrid Random Forest)</span>
                     </div>
                     <span className="text-xl font-bold font-mono text-blue-600 dark:text-blue-400">
                       {activeQ.response.predicted_score.toFixed(2)} / 5.0
