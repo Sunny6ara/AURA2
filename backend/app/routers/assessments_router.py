@@ -17,6 +17,7 @@ from app.models import (
 from app.schemas import AnswerSubmitRequest, AssessmentCreate
 from app.ml.hybrid_evaluator import hybrid_evaluator
 from app.ml.qwen_adapter import evaluate_with_qwen_endpoint
+from app.ml.gemini_evaluator import combine_with_gemini
 
 
 router = APIRouter(prefix="/api", tags=["Assessments & Questions"])
@@ -276,6 +277,13 @@ async def submit_answer(
         expected_answer=question.expected_answer_summary,
         candidate_answer=payload.candidate_answer,
         required_concepts=question.required_concepts or [],
+    )
+    eval_result = await combine_with_gemini(
+        eval_result,
+        question_text=question.question_text,
+        expected_answer=question.expected_answer_summary,
+        required_concepts=question.required_concepts or [],
+        candidate_answer=payload.candidate_answer,
     )
 
     # Optionally run Qwen3-4B-Instruct if an external GPU endpoint is configured

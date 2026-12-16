@@ -15,6 +15,7 @@ from app.models import (
 from app.schemas import InterviewAnswerRequest, InterviewStartRequest
 from app.ml.adaptive_engine import pick_initial_question, pick_next_turn
 from app.ml.hybrid_evaluator import hybrid_evaluator
+from app.ml.gemini_evaluator import combine_with_gemini
 
 
 router = APIRouter(prefix="/api/interviews", tags=["Adaptive Interview"])
@@ -163,7 +164,7 @@ def get_interview(
 
 
 @router.post("/{session_id}/answer")
-def submit_interview_answer(
+async def submit_interview_answer(
     session_id: int,
     payload: InterviewAnswerRequest,
     current_user: User = Depends(get_current_user),
@@ -190,6 +191,13 @@ def submit_interview_answer(
         expected_answer=question.expected_answer_summary,
         candidate_answer=payload.answer,
         required_concepts=question.required_concepts or [],
+    )
+    eval_res = await combine_with_gemini(
+        eval_res,
+        question_text=question.question_text,
+        expected_answer=question.expected_answer_summary,
+        required_concepts=question.required_concepts or [],
+        candidate_answer=payload.answer,
     )
 
     pending_turn.candidate_answer = payload.answer

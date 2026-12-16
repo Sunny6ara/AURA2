@@ -184,6 +184,27 @@ class HybridAnswerEvaluator:
         candidate_answer: str,
         required_concepts: list[str],
     ) -> dict[str, Any]:
+        # Reject empty/trivial submissions before loading or querying the ML model.
+        candidate_answer = (candidate_answer or "").strip()
+        if len(candidate_answer) < 3 or len(candidate_answer.split()) < 2:
+            return {
+                "evaluator_model": "Hybrid evaluator (trivial-answer rejection)",
+                "predicted_score": 0.0,
+                "tfidf_similarity": 0.0,
+                "semantic_similarity": 0.0,
+                "concept_coverage": 0.0,
+                "answer_length": len(candidate_answer.split()),
+                "length_normalized": 0.0,
+                "matched_concepts": [],
+                "missing_concepts": list(required_concepts or []),
+                "dimension_scores": {
+                    "semantic_alignment": 0.0,
+                    "lexical_alignment": 0.0,
+                    "concept_coverage_score": 0.0,
+                },
+                "feedback": "Answer is too short or does not contain enough content to evaluate.",
+            }
+
         self._ensure_loaded()
 
         exp_vec = self._tfidf.transform([expected_answer])
